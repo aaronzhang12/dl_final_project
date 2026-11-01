@@ -6,6 +6,10 @@ import math
 def validate_config(config):
     if config.get("schema_version") != 1:
         raise ValueError("Expected demo schema_version 1.")
+    if "camera_position" in config:
+        position = config["camera_position"]
+        if len(position) != 3 or not all(math.isfinite(value) for value in position) or position[1] <= 0:
+            raise ValueError("Camera position must be a finite 3D coordinate above the ground.")
     for key, low, high in (("image_size", 64, 1024), ("settle_steps", 1, 1000),
                            ("record_every", 1, 100), ("seed", 0, 2 ** 32 - 1)):
         value = config[key]

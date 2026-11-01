@@ -24,6 +24,8 @@ class DemoClothEnv(ClothFoldEnv):
                                 self.settings["bend_stiffness"], self.settings["shear_stiffness"]]
         config["mass"] = self.settings["mass"]
         config["flip_mesh"] = 1
+        if "camera_position" in self.settings:
+            config["camera_params"][config["camera_name"]]["pos"] = list(self.settings["camera_position"])
         return config
 
     def generate_env_variation(self, num_variations=1, **kwargs):
@@ -57,6 +59,24 @@ class DemoClothEnv(ClothFoldEnv):
         self.action_tool.set_picker_pos(starts)
         return starts, ends
 
+    def prepare_probe_grasps(self, kind):
+        dimx, dimy = self.settings["cloth_size"]
+        if kind == "lift":
+            indices = [0, dimx * (dimy - 1)]
+        elif kind == "pull":
+            indices = [dimx * (dimy // 2), dimx * (dimy // 2) + dimx - 1]
+        else:
+            raise ValueError("Unknown probe.")
+        starts = self._get_flat_pos()[indices].copy()
+        starts[:, 1] = 0.025
+        self.action_tool.set_picker_pos(starts)
+        return starts, indices
+
+    def cloth_image(self):
+        image, depth = pyflex.render_cloth()
+        camera = self.camera_params["default_camera"]
+        return image.reshape(camera["height"], camera["width"], 4)[::-1, :, :3].copy()
+
     def step_targets(self, targets, grip):
         targets = np.asarray(targets, dtype=np.float64)
         if targets.shape != (2, 3) or not np.isfinite(targets).all():
@@ -68,7 +88,8 @@ class DemoClothEnv(ClothFoldEnv):
         delta = targets - self.picker_positions()
         if np.max(np.abs(delta)) > 0.010001:
             raise ValueError("Target exceeds the per-axis 0.01 displacement limit.")
-        action = np.column_stack((delta, np.full(2, float(grip)))).astype(np.float32).flatten()
+        grips = np.broadcast_to(np.asarray(grip, dtype=np.float32), (2,))
+        action = np.column_stack((delta, grips)).astype(np.float32).flatten()
         _, reward, done, info = self.step(action)
         return action, reward, info
 

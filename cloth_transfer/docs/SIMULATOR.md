@@ -1,5 +1,9 @@
 # Explore the simulator first
 
+**Current scope:** [two non-folding probes](PROBE_SMOKE.md), now rendered on Oscar.
+Review their [results](../results/probe-smoke-8219255.md) before proceeding to folding
+or models. The trajectory preview below is optional geometry, not the probe test.
+
 For the first cluster session, start with [the Oscar walkthrough](OSCAR_FIRST_RUN.md).
 You do not need to install Linux or Docker on Oscar.
 

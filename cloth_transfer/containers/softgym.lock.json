@@ -2,8 +2,10 @@
   "repository": "https://github.com/Xingyu-Lin/softgym.git",
   "commit": "bb383f64cd488062587714abbae38f27ed9f2457",
   "source_inspected": true,
-  "gpu_smoke_test_passed": false,
+  "gpu_smoke_test_passed": true,
+  "gpu_smoke_test_report": "results/probe-smoke-8219255.md",
   "container_candidate": "xingyu/softgym:latest",
   "verified_container_digest": null,
+  "verified_sif_sha256": "4685e61cd726013f1da6511f2d203427352cdf93078b5903cc14a6e64e412c00",
   "physics_timestep_seconds": 0.01
 }

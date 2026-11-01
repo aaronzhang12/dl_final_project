@@ -149,7 +149,7 @@ Reset to a defined start state before each probe and before folding. Probe execu
 
 Sample 32 RGB frames at fixed relative times covering manipulation and recovery. Store timestamps and known commanded picker targets/grip states. Thirty-two frames do not imply thirty-two physics steps. Render only when needed, while continuing physics steps at the fixed timestep.
 
-Inputs are videos plus known protocol/command metadata. There are no material names, stiffness values, measured forces, hidden particle states, or final folding frames in the material encoder input.
+Material encoder inputs are ordered RGB frames only. Commands, grip states, protocol IDs, and timestamps are recorded for reproducibility and sampling, never concatenated as model features. Use the same fixed probe commands and capture schedule across all cloth materials; do not adapt probes to material identity or observed response. There are no material names, stiffness values, measured forces, hidden particle states, or final folding frames in the material encoder input.
 
 Vary appearance independently of physics, consistently across frames within a clip. Prefer image-space augmentations after rendering. Do not use simulator particle phase changes as a color augmentation; such changes may alter physics. Apply augmentation before feature extraction and identify the augmentation/cache version.
 
@@ -227,11 +227,11 @@ Per clip:
 
 1. Frozen frame features: `[batch, 32, 1920]` for the chosen checkpoint.
 2. Trainable linear projection to 64 values, LayerNorm, and GELU.
-3. Concatenate normalized known command features, one-hot probe type, and relative time.
+3. Pass the ordered 64-dimensional visual features directly to the GRU; do not append command, probe-type, or time features.
 4. One-layer unidirectional GRU with hidden size 64.
 5. Linear projection of its final hidden state to an 8-dimensional clip embedding.
 
-Define command metadata precisely in the implementation. A suitable two-picker format is a commanded 3D target and grip flag per picker, two probe-type flags, and relative time: 11 metadata values. If the verified interface differs, version and document the actual schema. Apply source-derived normalization without leaking physical coefficients.
+Record the two commanded 3D picker targets and grip flags, protocol ID, and timestamps in a separate reproducibility manifest. Keep these records and all privileged diagnostics out of the material encoder input loader. Version and hash the fixed command sequence so consistency across materials can be checked before collection.
 
 The GRU is the temporal component. It reads ordered deformation and recovery observations; DINOv2 itself is a frame encoder. No explicit future-state prediction is used.
 
@@ -396,7 +396,7 @@ Save machine-readable per-query predictions, actions, actual component metrics, 
 Run only after the core pipeline and evaluation are complete and the remaining budget is known:
 
 - One probe versus both probes, with appropriate training/input handling and reported acquisition cost.
-- Ordered versus shuffled frames with aligned metadata, or a matched trained mean-pooling encoder, to isolate temporal structure more directly. Shuffling only at inference is a sensitivity test, not an equally trained baseline.
+- Ordered versus shuffled RGB frames, or a matched trained mean-pooling encoder, to isolate temporal structure more directly. Shuffling only at inference is a sensitivity test, not an equally trained baseline.
 - Correct versus shuffled material embeddings at evaluation, using the same predictor and candidate sets.
 - Latent dimension 8 versus 16, keeping the rest fixed.
 - Smaller nested source folding datasets, initially with a fixed disclosed probe corpus. Retrain each predictor and report that probe data are held constant; this measures folding-label efficiency, not unconditional total-data efficiency.

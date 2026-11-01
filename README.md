@@ -8,6 +8,10 @@ in [cloth_transfer/](cloth_transfer/README.md); the specification stays at the r
 
 ## Start here
 
+**Current step:** [non-folding probe smoke tests](cloth_transfer/docs/PROBE_SMOKE.md)
+in SoftGym only. We are validating lift-release and lateral pull-release before
+folding control, model training, or larger pilot collection.
+
 For the team's initial Git push, personal Oscar clones and first GPU access check,
 follow [TEAM_ONBOARDING.md](cloth_transfer/docs/TEAM_ONBOARDING.md) in order.
 The commands below are for your **local computer**, not a SoftGym installation on Oscar.
@@ -25,8 +29,9 @@ python -m unittest discover -s tests -v
 The initial scaffold uses Python 3.9+ and the standard library. GPU learning and
 legacy SoftGym environments are separate and still need verified dependency pins.
 The simulator baseline includes a source-pinned adapter, candidate Linux/GPU setup,
-visual demo runner, and local geometry preview. GPU physics remains unverified;
-training and evaluation are not implemented yet.
+visual demo runner, and local geometry preview. Two non-folding GPU probes passed
+on Oscar; see the [measured smoke-test report](cloth_transfer/results/probe-smoke-8219255.md).
+Training and evaluation are not implemented yet.
 
 To see trajectory geometry on any machine, without installing dependencies:
 

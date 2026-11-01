@@ -81,7 +81,7 @@ function animate(now) {
 }
 draw();requestAnimationFrame(animate);
 </script></html>"""
-    Path(path).write_text(page.replace("STYLE", STYLE).replace("DATA", data))
+    Path(path).write_text(page.replace("STYLE", STYLE).replace("DATA", data), encoding="utf-8")
 
 
 def write_replay(path, frames):
@@ -102,4 +102,4 @@ function advance(){const current=Number(slider.value);if(current>=frames.length-
 timer=setTimeout(()=>{slider.value=current+1;show();advance();},1000*(frames[current+1].time-frames[current].time));}
 slider.oninput=()=>{stop();show();};button.onclick=()=>{if(timer!==null){stop();return;}if(Number(slider.value)>=frames.length-1)slider.value=0;show();button.textContent='Pause';advance();};show();
 </script></html>"""
-    Path(path).write_text(page.replace("STYLE", STYLE).replace("DATA", data))
+    Path(path).write_text(page.replace("STYLE", STYLE).replace("DATA", data), encoding="utf-8")

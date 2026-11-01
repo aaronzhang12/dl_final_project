@@ -45,3 +45,12 @@ class TrajectoryTests(unittest.TestCase):
         for change in ({"cloth_size": [47, 32]}, {"bend_stiffness": math.nan}, {"record_every": 0}):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 validate_config(dict(self.settings, **change))
+
+    def test_camera_validation_and_visual_config_preserve_physics(self):
+        visual = json.loads((Path(__file__).resolve().parents[1] / "configs/probe_visual.json").read_text())
+        validate_config(visual)
+        for key in ("cloth_size", "stretch_stiffness", "bend_stiffness", "shear_stiffness", "mass", "settle_steps"):
+            self.assertEqual(visual[key], self.settings[key])
+        for position in ([0, 0], [0, math.nan, 1], [0, -1, 1]):
+            with self.assertRaises(ValueError):
+                validate_config(dict(self.settings, camera_position=position))

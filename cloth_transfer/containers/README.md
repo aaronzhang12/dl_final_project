@@ -5,9 +5,11 @@
 the Docker/host-install instructions below are for a generic Linux workstation,
 not instructions to install system software on Oscar.
 
-The source is pinned in `softgym.lock.json`. The build recipe is a **candidate**:
-we inspected upstream code, but have not compiled PyFlex or run physics on a GPU.
-Do not treat the dependency versions or container as a validated environment yet.
+The source is pinned in `softgym.lock.json`. PyFlex compiled and two non-folding
+probes rendered on Oscar; see [the measured report](../results/probe-smoke-8219255.md).
+Use [the probe-only Oscar recipe](../docs/PROBE_SMOKE.md) for this validated path.
+The generic Docker recipe below and other GPU models are not covered by that test;
+the environment YAML is not a full resolved dependency lock.
 
 ## Hardware boundary
 
@@ -16,7 +18,7 @@ Do not treat the dependency versions or container as a validated environment yet
 - macOS/Apple Silicon: run the local trajectory preview and inspect downloaded replays.
   Docker Desktop does not supply the NVIDIA FleX backend on a Mac.
 - Oscar: use Slurm GPU allocations and Apptainer as described in the walkthrough.
-  The SoftGym container/build still needs verification on the allocated hardware.
+  Other hardware/driver combinations still need their own smoke tests.
 
 ## 1. Fetch the inspected source (any host)
 
