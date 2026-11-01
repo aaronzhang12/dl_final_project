@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Xingyu-Lin/softgym.git",
+  "commit": "bb383f64cd488062587714abbae38f27ed9f2457",
+  "source_inspected": true,
+  "gpu_smoke_test_passed": false,
+  "container_candidate": "xingyu/softgym:latest",
+  "verified_container_digest": null,
+  "physics_timestep_seconds": 0.01
+}

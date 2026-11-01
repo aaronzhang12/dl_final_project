@@ -1,0 +1,9 @@
+config_version: 1
+enabled: false
+requires_completed_core: true
+studies:
+  single_probe: false
+  temporal_order: false
+  shuffled_material_embeddings: false
+  latent_dimension_16: false
+  source_fold_efficiency: false

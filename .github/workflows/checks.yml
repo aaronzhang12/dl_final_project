@@ -1,0 +1,15 @@
+name: Scaffold checks
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e ./cloth_transfer
+      - run: python -m unittest discover -s cloth_transfer/tests -v
+      - run: cloth-transfer doctor
+      - run: bash -n cloth_transfer/scripts/softgym.sh cloth_transfer/scripts/container_shell.sh
+      - run: cloth-transfer preview

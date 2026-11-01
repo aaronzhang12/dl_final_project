@@ -1,0 +1,28 @@
+config_version: 1
+study: pilot
+dataset_version: pilot-v0
+synthetic: false
+seeds: [0]
+collection:
+  temporary_materials: 6
+  max_fold_episodes: 60
+  probe_types: [lift_release, lateral_pull_release]
+  frames_per_clip: 32
+simulator:
+  backend: softgym
+  commit: null
+  container: null
+  timestep: null
+  physical_ranges: null
+  trajectory_bounds: null
+model:
+  backbone: dinov2_vits14
+  frame_feature_dim: 1920
+  projection_dim: 64
+  gru_hidden_dim: 64
+  material_dim: 8
+evaluation:
+  practice_budgets: [0, 2, 5]
+  candidate_count: 256
+  success_thresholds: null
+external_comparison_enabled: false

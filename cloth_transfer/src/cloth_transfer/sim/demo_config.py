@@ -1,0 +1,24 @@
+"""Validation for exploratory demos, not calibrated physical ranges."""
+
+import math
+
+
+def validate_config(config):
+    if config.get("schema_version") != 1:
+        raise ValueError("Expected demo schema_version 1.")
+    for key, low, high in (("image_size", 64, 1024), ("settle_steps", 1, 1000),
+                           ("record_every", 1, 100), ("seed", 0, 2 ** 32 - 1)):
+        value = config[key]
+        if type(value) is not int or not low <= value <= high:
+            raise ValueError("Invalid demo setting: " + key)
+    size = config["cloth_size"]
+    if len(size) != 2 or any(type(value) is not int or not 8 <= value <= 64 for value in size) or size[0] % 2:
+        raise ValueError("Demo cloth dimensions must be 8..64; fold dimension must be even.")
+    for key in ("stretch_stiffness", "bend_stiffness", "shear_stiffness"):
+        if not math.isfinite(config[key]) or not 0 < config[key] <= 1:
+            raise ValueError("Demo stiffness must be in (0, 1]: " + key)
+    if not math.isfinite(config["mass"]) or not 0 < config["mass"] <= 2:
+        raise ValueError("Demo mass must be in (0, 2].")
+    if not math.isfinite(config["lift_height"]) or not 0 < config["lift_height"] <= 0.3:
+        raise ValueError("Demo lift height must be in (0, 0.3].")
+    return config

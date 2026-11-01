@@ -1,0 +1,23 @@
+config_version: 1
+study: main
+dataset_version: null
+requires_completed_pilot: true
+seeds: [0, 1]
+collection:
+  source_materials: 24
+  validation_materials: 6
+  test_materials: 8
+  source_probe_repeats_per_type: 3
+  source_folds_per_material: 25
+  validation_fold_budget: [120, 240]
+  test_probe_clips_per_material: 2
+  test_support_sequences: 2
+  test_support_folds_per_sequence: 5
+  max_test_query_folds: 480
+evaluation:
+  methods: [learned_probe, static_image, pooled_video]
+  practice_budgets: [0, 2, 5]
+  candidate_count: 256
+  query_reset_seeds: [0, 1]
+  success_thresholds: null
+external_comparison_enabled: false
