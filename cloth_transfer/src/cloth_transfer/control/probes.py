@@ -47,3 +47,9 @@ def sampled_steps(total_steps, frame_count=32):
     if total_steps < frame_count - 1 or frame_count < 2:
         raise ValueError("Need enough steps for distinct samples including endpoints.")
     return [round(index * total_steps / (frame_count - 1)) for index in range(frame_count)]
+
+
+def observation_commands(starts, kind, observation_seconds):
+    if observation_seconds not in (1.8, 3.22):
+        raise ValueError("Supported versioned windows are 1.8 and 3.22 seconds.")
+    return probe_commands(starts, kind)[:int(round(observation_seconds / 0.01))]

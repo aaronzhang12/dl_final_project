@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "purpose": "temporary_probe_calibration_not_train_or_test",
+  "base_config": "probe_visual.json",
+  "observation_seconds": 1.8,
+  "cases": [
+    {"name": "baseline", "stiffness": [0.8, 1.0, 0.9]},
+    {"name": "mixed_firm", "stiffness": [0.6, 0.3, 0.6]},
+    {"name": "mixed_mid", "stiffness": [0.4, 0.1, 0.4]},
+    {"name": "mixed_soft", "stiffness": [0.2, 0.03, 0.2]},
+    {"name": "bend_soft", "stiffness": [0.6, 0.03, 0.6]},
+    {"name": "stretch_soft", "stiffness": [0.2, 0.3, 0.6]},
+    {"name": "shear_soft", "stiffness": [0.6, 0.3, 0.2]},
+    {"name": "baseline_repeat", "stiffness": [0.8, 1.0, 0.9]}
+  ]
+}

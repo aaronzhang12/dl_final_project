@@ -3,6 +3,7 @@
 import argparse
 import html
 import json
+import math
 import re
 import subprocess
 import sys
@@ -16,6 +17,8 @@ from cloth_transfer.sim.demo_config import validate_config
 def screen_configs(plan, base):
     if plan.get("schema_version") != 1 or not 2 <= len(plan["cases"]) <= 8:
         raise ValueError("Screen requires 2..8 cases under schema 1.")
+    if plan.get("observation_seconds", 3.22) not in (1.8, 3.22):
+        raise ValueError("Unsupported observation window.")
     names = set()
     configs = []
     for case in plan["cases"]:
@@ -31,15 +34,33 @@ def screen_configs(plan, base):
     return configs
 
 
-def write_gallery(output, rows):
+def select_review_frames(frames, end_time, frame_count):
+    if not math.isfinite(end_time) or end_time <= 0 or type(frame_count) is not int or frame_count < 2:
+        raise ValueError("Require a positive end time and at least two frames.")
+    eligible = [frame for frame in frames if 0 <= frame["time"] <= end_time]
+    if len(eligible) < frame_count:
+        raise ValueError("Not enough recorded frames; never duplicate frames to meet the budget.")
+    return [eligible[round(index * (len(eligible) - 1) / (frame_count - 1))]
+            for index in range(frame_count)]
+
+
+def write_gallery(output, rows, end_time=None, frame_count=32):
+    output_name = "index.html" if end_time is None else "index-short.html"
+    if end_time is not None and ((output / output_name).exists() or (output / "short-selection.json").exists()):
+        raise ValueError("Shortened review exists; preserving the previous output.")
     cards = []
     clips = []
+    selections = []
     for row in rows:
         title = html.escape("{} / {} — S/B/H {}".format(row["case"], row["probe"], row["stiffness"]))
         if row["valid"]:
             relative = "{}/{}".format(row["case"], row["probe"])
             manifest = json.loads((output / relative / "manifest.json").read_text())
-            clips.append([dict(frame, path=relative + "/" + frame["path"]) for frame in manifest["diagnostic_frames"]])
+            frames = manifest["diagnostic_frames"]
+            if end_time is not None:
+                frames = select_review_frames(frames, end_time, frame_count)
+            clips.append([dict(frame, path=relative + "/" + frame["path"]) for frame in frames])
+            selections.append({"case": row["case"], "probe": row["probe"], "frames": clips[-1]})
             cards.append('<section><h2>{}</h2><img id="clip{}"><p><a href="{}/debug.html">Picker debug</a> · <a href="{}/index.html">32 frames</a></p></section>'.format(title, len(clips)-1, relative, relative))
         else:
             cards.append('<section><h2>{}</h2><p>INVALID: {}</p></section>'.format(title, html.escape(row.get("error", "failed"))))
@@ -52,7 +73,15 @@ function show(){const index=Number(slider.value);clips.forEach((frames,clip)=>do
 function stop(){clearTimeout(timer);timer=null;button.textContent='Play';}
 function advance(){const index=Number(slider.value);if(!clips.length||index>=clips[0].length-1){stop();return;}timer=setTimeout(()=>{slider.value=index+1;show();advance();},1000*(clips[0][index+1].time-clips[0][index].time));}
 slider.oninput=()=>{stop();show();};button.onclick=()=>{if(timer!==null){stop();return;}if(Number(slider.value)>=Number(slider.max))slider.value=0;button.textContent='Pause';show();advance();};show();</script>'''
-    (output / "index.html").write_text(page.replace("CARDS", "".join(cards)).replace("DATA", json.dumps(clips).replace("<", "\\u003c")), encoding="utf-8")
+    if clips and any([frame["time"] for frame in clip] != [frame["time"] for frame in clips[0]] for clip in clips):
+        raise ValueError("Comparison requires identical capture times across materials.")
+    if end_time is not None:
+        page = page.replace("<h1>Temporary material calibration — RGB only</h1>",
+                            "<h1>Shortened review: {} frames within {} seconds</h1><p>Original clips and model allowlists are unchanged. Links below open original full-length replays.</p>".format(frame_count, end_time))
+        (output / "short-selection.json").write_text(json.dumps(
+            {"purpose": "review_only", "requested_end_seconds": end_time, "frame_count": frame_count,
+             "sampling": "evenly_spaced_indices_of_existing_frames_within_window", "selections": selections}, indent=2), encoding="utf-8")
+    (output / output_name).write_text(page.replace("CARDS", "".join(cards)).replace("DATA", json.dumps(clips).replace("<", "\\u003c")), encoding="utf-8")
 
 
 def summarize(output, rows):
@@ -81,8 +110,16 @@ def summarize(output, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--plan", type=Path, default=PROJECT / "configs/material_screen.json")
+    parser.add_argument("--review-existing", action="store_true", help="Create a separate shortened gallery without simulation")
+    parser.add_argument("--end-time", type=float, default=1.8)
+    parser.add_argument("--frame-count", type=int, default=32)
     args = parser.parse_args()
-    plan_path = PROJECT / "configs/material_screen.json"
+    if args.review_existing:
+        rows = json.loads((args.output / "summary.json").read_text())
+        write_gallery(args.output, rows, args.end_time, args.frame_count)
+        return
+    plan_path = args.plan
     plan = json.loads(plan_path.read_text())
     base = json.loads((PROJECT / "configs" / plan["base_config"]).read_text())
     configs = screen_configs(plan, base)
@@ -101,6 +138,7 @@ def main():
                 try:
                     result = subprocess.run(["bash", str(PROJECT / "scripts/softgym.sh"), "probe",
                                              "--probe", probe, "--config", str(config_path),
+                                             "--observation-seconds", str(plan.get("observation_seconds", 3.22)),
                                              "--output", str(case_root / probe)], stdout=log, stderr=subprocess.STDOUT,
                                             timeout=180)
                     exit_code = result.returncode

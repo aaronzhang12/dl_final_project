@@ -149,6 +149,8 @@ Reset to a defined start state before each probe and before folding. Probe execu
 
 Sample 32 RGB frames at fixed relative times covering manipulation and recovery. Store timestamps and known commanded picker targets/grip states. Thirty-two frames do not imply thirty-two physics steps. Render only when needed, while continuing physics steps at the fixed timestep.
 
+The next dataset's agreed observation window is 0–1.8 seconds, fixed across materials. Existing 3.22-second calibration recordings remain unchanged; their shortened review uses existing frames up to 1.79 seconds. Version the final capture schedule before new dataset collection. Frame count/rate is an optional validation-selected ablation at fixed duration, not a material-dependent trimming rule.
+
 Material encoder inputs are ordered RGB frames only. Commands, grip states, protocol IDs, and timestamps are recorded for reproducibility and sampling, never concatenated as model features. Use the same fixed probe commands and capture schedule across all cloth materials; do not adapt probes to material identity or observed response. There are no material names, stiffness values, measured forces, hidden particle states, or final folding frames in the material encoder input.
 
 Vary appearance independently of physics, consistently across frames within a clip. Prefer image-space augmentations after rendering. Do not use simulator particle phase changes as a color augmentation; such changes may alter physics. Apply augmentation before feature extraction and identify the augmentation/cache version.
@@ -159,7 +161,7 @@ Vary appearance independently of physics, consistently across frames within a cl
 
 | Partition/activity | Planned size |
 |---|---:|
-| Source training materials | 24 physical coefficient pairs |
+| Source training materials | 24 physical configurations |
 | Training probes | 2 probe types × 3 repeats × 24 materials = 144 clips |
 | Training folds | 25 continuous trajectory samples per material = 600 episodes |
 | Validation materials | 6 separate physical configurations |

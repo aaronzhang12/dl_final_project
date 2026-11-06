@@ -1,6 +1,6 @@
 import unittest
 
-from cloth_transfer.control.probes import probe_commands, sampled_steps
+from cloth_transfer.control.probes import observation_commands, probe_commands, sampled_steps
 
 
 class ProbeTests(unittest.TestCase):
@@ -50,3 +50,16 @@ class ProbeTests(unittest.TestCase):
     def test_commands_are_repeatable_and_do_not_depend_on_material(self):
         for kind in ("lift", "pull"):
             self.assertEqual(probe_commands(self.starts, kind), probe_commands(self.starts, kind))
+
+    def test_short_window_preserves_motion_and_release(self):
+        for kind in ("lift", "pull"):
+            original = probe_commands(self.starts, kind)
+            commands = observation_commands(self.starts, kind, 1.8)
+            self.assertEqual(commands, original[:180])
+            self.assertEqual(commands[-1]["phase"], "recovery")
+            self.assertEqual(commands[-1]["grip"], [False, False])
+            self.assertEqual(observation_commands(self.starts, kind, 3.22), original)
+            self.assertEqual(sampled_steps(len(commands))[-1] * 0.01, 1.8)
+            self.assertEqual(len(set(sampled_steps(len(commands), 55))), 55)
+        with self.assertRaises(ValueError):
+            observation_commands(self.starts, "lift", 1.0)

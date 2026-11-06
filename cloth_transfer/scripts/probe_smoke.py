@@ -13,7 +13,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "src"))
 
 from cloth_transfer.analysis.viewers import write_replay
-from cloth_transfer.control.probes import probe_commands, sampled_steps
+from cloth_transfer.control.probes import observation_commands, sampled_steps
 from cloth_transfer.sim.demo_config import validate_config
 from sim_demo import verify_source
 
@@ -23,6 +23,7 @@ def main():
     parser.add_argument("--probe", required=True, choices=("lift", "pull"))
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--config", type=Path, default=PROJECT / "configs/sim_demo.json")
+    parser.add_argument("--observation-seconds", type=float, choices=(1.8, 3.22), default=3.22)
     args = parser.parse_args()
     if platform.system() != "Linux":
         parser.error("Real SoftGym probes require the Linux/NVIDIA environment.")
@@ -66,12 +67,14 @@ def main():
             raise RuntimeError("Saved-state reset did not reproduce the initial state.")
         record["initial_state_sha256"] = hashlib.sha256(initial.tobytes()).hexdigest()
         starts, expected = environment.prepare_probe_grasps(args.probe)
-        commands = probe_commands(starts.tolist(), args.probe)
+        commands = observation_commands(starts.tolist(), args.probe, args.observation_seconds)
         schedule = set(sampled_steps(len(commands)))
         diagnostic_schedule = set(sampled_steps(len(commands), round(len(commands) * 0.01 * 30) + 1))
         record["commands_sha256"] = hashlib.sha256(json.dumps(commands, sort_keys=True).encode("utf-8")).hexdigest()
-        record["protocol"] = {"version": "probe-smoke-v2-fixed-targets-rgb-only", "motion_seconds": 1.0,
-                              "recovery_seconds": 2.0, "lift_height": 0.15, "pull_distance": 0.04,
+        version = "probe-smoke-v3-1p8-rgb-only" if args.observation_seconds == 1.8 else "probe-smoke-v2-fixed-targets-rgb-only"
+        record["protocol"] = {"version": version, "motion_seconds": 1.0,
+                              "observation_seconds": args.observation_seconds,
+                              "recovery_seconds": round(args.observation_seconds - 1.22, 2), "lift_height": 0.15, "pull_distance": 0.04,
                               "anchor": "left-edge midpoint picker held fixed" if args.probe == "pull" else None,
                               "expected_particles": expected, "frame_count": 32,
                               "diagnostic_frame_count": len(diagnostic_schedule)}

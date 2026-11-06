@@ -39,6 +39,31 @@ class MaterialScreenTests(unittest.TestCase):
     def test_runner_parses_as_python36(self):
         ast.parse((ROOT / "scripts/material_screen.py").read_text(), feature_version=(3, 6))
 
+    def test_second_screen_is_bounded_and_has_six_new_combinations(self):
+        plan = json.loads((ROOT / "configs/material_screen_v2.json").read_text())
+        configs = SCREEN.screen_configs(plan, self.base)
+        self.assertEqual(plan["observation_seconds"], 1.8)
+        self.assertEqual(len(configs), 8)
+        self.assertEqual(configs[0][1], configs[-1][1])
+        original = {tuple(case["stiffness"]) for case in self.plan["cases"]}
+        new = {tuple(case["stiffness"]) for case in plan["cases"]} - original
+        self.assertEqual(len(new), 6)
+        for name, settings in configs:
+            for key in ("mass", "cloth_size", "camera_position", "seed", "settle_steps"):
+                self.assertEqual(settings[key], self.base[key])
+
+    def test_review_selection_is_fixed_unique_and_preserves_source(self):
+        frames = [{"time": step / 100, "path": str(step)} for step in range(0, 323, 3)]
+        selected = SCREEN.select_review_frames(frames, 1.8, 32)
+        self.assertEqual(len(selected), 32)
+        self.assertEqual(len({frame["path"] for frame in selected}), 32)
+        self.assertEqual(selected[0]["time"], 0)
+        self.assertEqual(selected[-1]["time"], 1.8)
+        self.assertGreater(frames[-1]["time"], 3)
+        for end, count in ((0, 32), (float("nan"), 32), (1.8, 1000), (1.8, 1)):
+            with self.assertRaises(ValueError):
+                SCREEN.select_review_frames(frames, end, count)
+
     def test_gallery_escapes_failed_case_and_has_no_external_dependencies(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
