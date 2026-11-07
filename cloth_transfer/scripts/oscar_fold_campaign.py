@@ -13,6 +13,7 @@ from cloth_transfer.analysis.fold_review import write_review
 from fold_pilot import pilot_configs
 
 PLAN = "cloth_transfer/configs/fold_pilot.json"
+PLANS = {"fold-pilot-v1": PLAN, "fold-trajectory-v2": "cloth_transfer/configs/fold_trajectory_v2.json"}
 
 
 def reserve(ledger, repeat):
@@ -23,12 +24,12 @@ def reserve(ledger, repeat):
                  and entries[-1].get("slurm_state", entries[-1]["state"]) == "FAILED"
                  and repeat == entries[-1]["repeat"])
     if repeat not in (0, 1) or len(entries) >= 2 or (any(entry["repeat"] == repeat for entry in entries) and not retry):
-        raise ValueError("Two jobs/32 folds total; no duplicate or automatic retries.")
+        raise ValueError("Two jobs total; no duplicate or automatic retries.")
     if not retry and (repeat != len(entries) or (entries and entries[-1]["state"] != "COLLECTED")):
         raise ValueError("Run repeat 0 first and collect valid results before repeat 1.")
     entry = {"token": "cloth-f-{}-{}".format(ledger["id"], len(entries)), "kind": "fold", "repeat": repeat,
-             "commit": ledger["approved_code"], "plan_path": PLAN, "plan_hash": operations.digest(ledger["plan"]),
-             "episodes": 16, "reserved_gpu_minutes": 10, "memory_gib": 32,
+             "commit": ledger["approved_code"], "plan_path": PLANS[ledger["id"]], "plan_hash": operations.digest(ledger["plan"]),
+             "episodes": 4 * len(ledger["plan"]["trajectories"]), "reserved_gpu_minutes": 10, "memory_gib": 32,
              "created_at": operations.timestamp(), "state": "SUBMISSION_UNKNOWN"}
     if retry:
         entry["retry_of"] = entries[-1]["token"]
@@ -68,7 +69,7 @@ def audit(root, ledger, entry):
     rows = json.loads((screen / "summary.json").read_text())
     configs = pilot_configs(ledger["plan"], json.loads((ROOT / "configs/probe_visual.json").read_text()), entry["repeat"])
     expected = {(material, trajectory): config for material, trajectory, config in configs}
-    if len(rows) != 16 or {(row["material"], row["trajectory"]) for row in rows} != set(expected):
+    if len(rows) != len(expected) or {(row["material"], row["trajectory"]) for row in rows} != set(expected):
         raise ValueError("Incomplete or duplicate fold cells.")
     for row in rows:
         if not row["valid"] or row["exit_code"] or row["repeat"] != entry["repeat"]:
@@ -116,18 +117,19 @@ def main():
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "report", "approve-retry"))
     parser.add_argument("--repeat", type=int, choices=(0, 1))
     parser.add_argument("--approved-by")
+    parser.add_argument("--campaign", choices=tuple(PLANS), default="fold-pilot-v1")
     args = parser.parse_args()
-    directory = ROOT / "runs/campaigns/fold-pilot-v1"
+    directory = ROOT / "runs/campaigns" / args.campaign
     ledger_path = directory / "ledger.json"
     with operations.exclusive(ROOT / "runs/campaigns/.lock"):
         if args.operation == "init":
             if ledger_path.exists() or not args.approved_by or operations.git("status", "--porcelain"):
                 parser.error("Require a fresh campaign, named human approval, and clean committed code.")
-            plan = json.loads((operations.REPOSITORY / PLAN).read_text())
+            plan = json.loads((operations.REPOSITORY / PLANS[args.campaign]).read_text())
             pilot_configs(plan, json.loads((ROOT / "configs/probe_visual.json").read_text()), 0)
-            ledger = {"id": "fold-pilot-v1", "approved_by": args.approved_by, "approved_code": operations.git("rev-parse", "HEAD"),
+            ledger = {"id": args.campaign, "approved_by": args.approved_by, "approved_code": operations.git("rev-parse", "HEAD"),
                       "host": "oscar-login009", "created_at": operations.timestamp(), "plan": plan, "batches": [],
-                      "budget": {"jobs": 2, "episodes": 32, "minutes_per_job": 10, "gpus_per_job": 1, "memory_gib": 32}}
+                      "budget": {"jobs": 2, "episodes": 8 * len(plan["trajectories"]), "minutes_per_job": 10, "gpus_per_job": 1, "memory_gib": 32}}
             directory.mkdir(parents=True, exist_ok=True)
             operations.atomic_json(ledger_path, ledger)
             write_review(directory, ledger)

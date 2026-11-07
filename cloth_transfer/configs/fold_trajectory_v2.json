@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "purpose": "temporary_folding_calibration_not_train_or_test",
+  "base_config": "probe_visual.json",
+  "repeats": 2,
+  "decision_rule": {"minimum_quality_gain": 0.01, "repeat_difference_multiplier": 2.0, "scope": "calibration_diagnostic_not_significance_test"},
+  "cases": [
+    {"name": "firm", "stiffness": [0.8, 1.0, 0.9]},
+    {"name": "bend_soft", "stiffness": [0.8, 0.03, 0.9]},
+    {"name": "stretch_soft", "stiffness": [0.2, 1.0, 0.9]},
+    {"name": "both_soft", "stiffness": [0.2, 0.03, 0.9]}
+  ],
+  "trajectories": [
+    {"name": "medium_slow", "offset1": [0.0, 0.18, 0.0], "offset2": [0.0, 0.18, 0.0], "duration": 2.0, "timing_bias": 0.0},
+    {"name": "early_arc", "offset1": [0.0, 0.26, 0.0], "offset2": [0.0, 0.10, 0.0], "duration": 2.0, "timing_bias": 0.0},
+    {"name": "late_arc", "offset1": [0.0, 0.10, 0.0], "offset2": [0.0, 0.26, 0.0], "duration": 2.0, "timing_bias": 0.0},
+    {"name": "early_timing", "offset1": [0.0, 0.18, 0.0], "offset2": [0.0, 0.18, 0.0], "duration": 2.0, "timing_bias": 1.0},
+    {"name": "late_timing", "offset1": [0.0, 0.18, 0.0], "offset2": [0.0, 0.18, 0.0], "duration": 2.0, "timing_bias": -1.0},
+    {"name": "forward_arc", "offset1": [0.05, 0.18, 0.0], "offset2": [0.05, 0.18, 0.0], "duration": 2.0, "timing_bias": 0.0},
+    {"name": "backward_arc", "offset1": [-0.05, 0.18, 0.0], "offset2": [-0.05, 0.18, 0.0], "duration": 2.0, "timing_bias": 0.0},
+    {"name": "lateral_curve", "offset1": [0.0, 0.18, 0.04], "offset2": [0.0, 0.18, -0.04], "duration": 2.0, "timing_bias": 0.0}
+  ]
+}

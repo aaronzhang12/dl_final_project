@@ -17,8 +17,8 @@ from cloth_transfer.sim.demo_config import validate_config
 def pilot_configs(plan, base, repeat):
     if plan["purpose"] != "temporary_folding_calibration_not_train_or_test" or repeat not in range(plan["repeats"]):
         raise ValueError("Invalid calibration plan or repeat.")
-    if len(plan["cases"]) != 4 or len(plan["trajectories"]) != 4 or plan["repeats"] != 2:
-        raise ValueError("Pilot is bounded to 4 materials x 4 shared trajectories x 2 repeats.")
+    if len(plan["cases"]) != 4 or len(plan["trajectories"]) not in (4, 8) or plan["repeats"] != 2:
+        raise ValueError("Pilot is bounded to 4 materials x 4 or 8 shared trajectories x 2 repeats.")
     rows = []
     for case in plan["cases"]:
         for trajectory in plan["trajectories"]:
@@ -33,15 +33,18 @@ def pilot_configs(plan, base, repeat):
             settings["purpose"] = plan["purpose"]
             settings["trajectory"] = {key: value for key, value in trajectory.items() if key != "name"}
             validate_config(settings)
-            sample_trajectory([[0, 0.025, 0], [0, 0.025, .2]], [[.3, .025, 0], [.3, .025, .2]], settings["trajectory"])
+            path = sample_trajectory([[0, 0.025, 0], [0, 0.025, .2]], [[.3, .025, 0], [.3, .025, .2]], settings["trajectory"])
+            if any(abs(after[picker][axis] - before[picker][axis]) > 0.01
+                   for before, after in zip(path, path[1:]) for picker in range(2) for axis in range(3)):
+                raise ValueError("Trajectory exceeds picker displacement limit.")
             rows.append((case["name"], trajectory["name"], settings))
-    if len({(case, trajectory) for case, trajectory, settings in rows}) != 16:
+    if len({(case, trajectory) for case, trajectory, settings in rows}) != 4 * len(plan["trajectories"]):
         raise ValueError("Duplicate pilot combination.")
     return rows
 
 
-def ranking_summary(rows):
-    if len(rows) != 16 or not all(row["valid"] for row in rows):
+def ranking_summary(rows, expected_count=16):
+    if len(rows) != expected_count or not all(row["valid"] for row in rows):
         return {"status": "incomplete", "note": "Do not compare rankings until all shared cells are valid."}
     materials = sorted({row["material"] for row in rows})
     trajectories = sorted({row["trajectory"] for row in rows})
@@ -97,11 +100,11 @@ def main():
         (args.output / "summary.json").write_text(json.dumps(rows, indent=2, allow_nan=False) + "\n")
         if exit_code in (124, 134, -6, -11):
             break
-    (args.output / "rankings.json").write_text(json.dumps(ranking_summary(rows), indent=2) + "\n")
+    (args.output / "rankings.json").write_text(json.dumps(ranking_summary(rows, len(configs)), indent=2) + "\n")
     cards = ['<li><a href="{}/index.html">{}</a>: {}</li>'.format(html.escape(row["episode"]),
              html.escape(row["episode"]), html.escape(str(row.get("quality", row.get("error"))))) for row in rows]
     (args.output / "index.html").write_text('<!doctype html><meta charset="utf-8"><h1>Folding calibration, not test results</h1><p>Higher quality is better. Success thresholds not calibrated.</p><ul>' + "".join(cards) + "</ul>")
-    if len(rows) != 16 or not all(row["valid"] for row in rows):
+    if len(rows) != len(configs) or not all(row["valid"] for row in rows):
         sys.exit(1)
 
 

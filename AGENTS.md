@@ -35,3 +35,8 @@
 - After launcher failure 8568263, Aaron explicitly approved using the remaining
   folding allocation for a repaired repeat-0 grid. Record approve-retry; retain
   the failure and two-job cap. A second successful repeat needs new approval.
+- Aaron approved one bounded remaining-trajectory diagnostic, fold-trajectory-v2:
+  4 fixed calibration materials x 8 predefined paths x 2 repeats, 64 folds total,
+  two 10-minute single-GPU jobs with 32 GiB each. No automatic retries or expansion.
+  Keep physics/scoring fixed, preserve earlier campaigns, inspect rendered outputs,
+  and apply the predeclared practical-gain/repeat-variation criterion before training.

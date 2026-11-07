@@ -89,6 +89,33 @@ class FoldCampaignTests(unittest.TestCase):
             self.assertIn("fixture-command-nvidia-smi", (output / "nvidia-smi.txt").read_text())
             self.assertTrue((output / "checkout.txt").is_file())
 
+    def test_remaining_trajectory_campaign_has_frozen_64_fold_budget(self):
+        self.ledger["id"] = "fold-trajectory-v2"
+        self.ledger["plan"] = json.loads((ROOT / "configs/fold_trajectory_v2.json").read_text())
+        base = json.loads((ROOT / "configs/probe_visual.json").read_text())
+        configs = CAMPAIGN.pilot_configs(self.ledger["plan"], base, 0)
+        self.assertEqual(len(configs), 32)
+        first = CAMPAIGN.reserve(self.ledger, 0)
+        first["state"] = "COLLECTED"
+        CAMPAIGN.reserve(self.ledger, 1)
+        self.assertEqual(sum(entry["episodes"] for entry in self.ledger["batches"]), 64)
+        self.assertIn("fold_trajectory_v2.json", first["plan_path"])
+        with self.assertRaises(ValueError):
+            CAMPAIGN.reserve(self.ledger, 1)
+
+    def test_practical_gain_gate_rejects_uniform_winner(self):
+        rows = [{"material": "m" + str(material), "trajectory": "t" + str(trajectory),
+                 "valid": True, "quality": -0.01 * material - 0.02 * trajectory}
+                for material in range(4) for trajectory in range(8)]
+        rule = {"minimum_quality_gain": .01, "repeat_difference_multiplier": 2}
+        comparison = compare_repeats([{"rows": rows}, {"rows": rows}], rule, 32)
+        self.assertEqual(comparison["diagnostic"]["qualifying_materials"], [])
+        for row in rows:
+            if row["material"] == "m3" and row["trajectory"] == "t1":
+                row["quality"] = .01
+        comparison = compare_repeats([{"rows": rows}, {"rows": rows}], rule, 32)
+        self.assertEqual(comparison["diagnostic"]["qualifying_materials"], ["m3"])
+
 
 if __name__ == "__main__":
     unittest.main()
