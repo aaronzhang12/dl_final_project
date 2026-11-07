@@ -24,3 +24,11 @@
   simulation is not proof of useful material discrimination.
 - Subagent roles inherit parent permissions. They are workflow boundaries, not
   separate security sandboxes. If delegation is unavailable, execute sequentially.
+- The next phase is authorized for local split/feature/GRU infrastructure and
+  folding-pilot preparation. Keep it separate from calibration-v2; do not use
+  that campaign's remaining reservation to launch folds or neural training.
+  Full dataset collection and any new allocation budget require explicit approval.
+- Aaron approved the proposed folding pilot: two single-GPU allocations, ten
+  minutes and 32 GiB RAM each, 32 folds total (4 materials x 4 paths x 2 repeats).
+  Use scripts/oscar_fold_campaign.py; no automatic retries or budget expansion.
+  Keep watching until collection; provide actual rendered comparisons for review.

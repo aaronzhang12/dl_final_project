@@ -159,10 +159,12 @@ class Remote:
             raise RuntimeError("Remote operation failed: " + result.stderr[-2000:])
         return result.stdout.strip()
 
-    def download(self, job_id, destination):
+    def download(self, job_id, destination, prefix="material-screen"):
         if not re.fullmatch(r"\d+", job_id):
             raise ValueError("Invalid Slurm job ID.")
-        command = 'set -e; tar -C "$HOME/scratch/cloth-transfer/runs" -czf - material-screen-' + job_id
+        if prefix not in ("material-screen", "fold-pilot"):
+            raise ValueError("Unsupported artifact prefix.")
+        command = 'set -e; tar -C "$HOME/scratch/cloth-transfer/runs" -czf - ' + prefix + '-' + job_id
         with destination.open("wb") as output:
             result = subprocess.run(self.command(), input=command.encode(), stdout=output,
                                     stderr=subprocess.PIPE, timeout=300)
@@ -205,6 +207,13 @@ squeue -h -u "$USER" -o '%j|%i|%T'
 
 
 def submission_script(ledger, entry):
+    script_name = "oscar_material_screen.sbatch"
+    extra_environment = ""
+    if entry.get("kind") == "fold":
+        if entry["repeat"] not in (0, 1):
+            raise ValueError("Only two approved folding repeats.")
+        script_name = "oscar_fold_pilot.sbatch"
+        extra_environment = "export CLOTH_FOLD_REPEAT={}\n".format(entry["repeat"])
     return remote_preamble(ledger) + '''
 mkdir -p "$HOME/.cache/cloth-transfer" "$HOME/scratch/cloth-transfer/campaigns"
 exec 9>"$HOME/.cache/cloth-transfer/submit.lock"
@@ -230,8 +239,9 @@ git -C "$repo" worktree add --detach "$snapshot" "$revision"
 mkdir -p "$snapshot/cloth_transfer/external"
 ln -s "$repo/cloth_transfer/external/softgym" "$snapshot/cloth_transfer/external/softgym"
 export CLOTH_PROJECT_ROOT="$snapshot/cloth_transfer"
+''' + extra_environment + '''
 job=$(sbatch --parsable --job-name="$token" --time=00:10:00 --gres=gpu:1 --mem=32G --cpus-per-task=4 \
-    --output="$attempt/slurm-%j.log" "$CLOTH_PROJECT_ROOT/scripts/oscar_material_screen.sbatch" \
+    --output="$attempt/slurm-%j.log" "$CLOTH_PROJECT_ROOT/scripts/''' + script_name + '''" \
     "$snapshot/"''' + shlex.quote(entry["plan_path"]) + ''')
 job="${job%%;*}"
 [[ "$job" =~ ^[0-9]+$ ]]
