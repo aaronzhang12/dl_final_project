@@ -1,5 +1,7 @@
 import importlib.util
 import json
+import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -55,6 +57,24 @@ class FoldCampaignTests(unittest.TestCase):
                 row["quality"] = 10
         comparison = compare_repeats([{"repeat": 0, "rows": rows}, {"repeat": 1, "rows": rows}])
         self.assertEqual(comparison["materials"]["m3"]["best_mean_trajectory"], "t3")
+
+    def test_batch_script_creates_artifacts_before_writing(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            binaries = root / "bin"
+            binaries.mkdir()
+            for name in ("nvidia-smi", "sha256sum", "git", "tar", "bash"):
+                path = binaries / name
+                path.write_text('#!/bin/sh\nprintf "%s\\n" "fixture-command-' + name + '"\n')
+                path.chmod(0o755)
+            environment = dict(os.environ, HOME=str(root), PATH=str(binaries) + ":" + os.environ["PATH"],
+                               CLOTH_PROJECT_ROOT=str(ROOT), CLOTH_FOLD_REPEAT="0", SLURM_JOB_ID="123")
+            result = subprocess.run(["/bin/bash", str(ROOT / "scripts/oscar_fold_pilot.sbatch"), "fixture-plan.json"],
+                                    env=environment, text=True, capture_output=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = root / "scratch/cloth-transfer/runs/fold-pilot-123"
+            self.assertIn("fixture-command-nvidia-smi", (output / "nvidia-smi.txt").read_text())
+            self.assertTrue((output / "checkout.txt").is_file())
 
 
 if __name__ == "__main__":

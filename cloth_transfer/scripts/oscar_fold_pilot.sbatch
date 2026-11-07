@@ -12,7 +12,8 @@ set -euo pipefail
 : "${CLOTH_FOLD_REPEAT:?Missing repeat index}"
 [[ "$CLOTH_FOLD_REPEAT" =~ ^[01]$ ]]
 output_root="$HOME/scratch/cloth-transfer/runs/fold-pilot-$SLURM_JOB_ID"
-mkdir -p "$output_root"+nvidia-smi > "$output_root/nvidia-smi.txt"
+mkdir -p "$output_root"
+nvidia-smi > "$output_root/nvidia-smi.txt"
 sha256sum "$HOME/scratch/cloth-transfer/containers/softgym-candidate.sif" > "$output_root/container.sha256"
 git -C "$CLOTH_PROJECT_ROOT" rev-parse HEAD > "$output_root/checkout.txt"
 git -C "$CLOTH_PROJECT_ROOT" diff > "$output_root/working-tree.patch"
