@@ -27,6 +27,12 @@ case "$operation" in
         test -f "$image_path"
         test -x "$sim_env/bin/python"
         scratch_root="$(cd "$HOME/scratch/cloth-transfer" && pwd -P)"
+        source_flags=()
+        if [ -d "$project_root/external/softgym" ]; then
+            source_root="$(cd "$project_root/external/softgym" && pwd -P)"
+            source_flags=(--bind "$source_root:$source_root:ro")
+            if [ "$operation" = build ]; then source_flags=(--bind "$source_root:$source_root"); fi
+        fi
         runtime_path="$sim_env/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
         gpu_flags=()
         if [ "$operation" = exec ]; then
@@ -40,6 +46,7 @@ case "$operation" in
         apptainer exec --cleanenv "${gpu_flags[@]}" \
             --bind "$project_root:$project_root" --bind "$sim_env:$sim_env" \
             --bind "$scratch_root:$scratch_root" \
+            "${source_flags[@]}" \
             --env "PATH=$runtime_path" \
             --env "CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-}" \
             --env "EGL_GPU=${EGL_GPU:-0}" \

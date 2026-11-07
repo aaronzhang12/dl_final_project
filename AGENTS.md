@@ -1,0 +1,23 @@
+# Shared experiment operations
+
+- Read PROJECT_SPEC.md and cloth_transfer/docs/AUTOMATION.md before experiment work.
+- Edit locally; use reviewed Git commits and pushes. Never scp code into an Oscar
+  development checkout, overwrite a dirty checkout, force-push, or auto-pop stashes.
+- Use the campaign runner for automated submissions. Never bypass its budget,
+  locking, approval, duplicate, or provenance checks with a direct sbatch call.
+- The approved calibration campaign permits at most three single-GPU allocations,
+  ten minutes each, and 48 probe episodes including retries. No automatic expansion.
+- Only calibration stiffness configurations may adapt: stretch/shear [0.1, 1.0],
+  bend [0.01, 1.0]. Keep all other physics, protocol, camera, and sampling fixed.
+- Models receive ordered RGB only; commands and geometry remain diagnostic records.
+- Never use held-out test data to select experiments. Do not start folding/training,
+  change executable code, or modify the simulator inside an adaptive campaign.
+- Use a dedicated campaign branch for config/report commits; no automatic merge to main.
+- Protect credentials. Transfer public keys only. Never disable SSH host checking,
+  automate Duo responses, store tokens in Git, or print private keys/auth files.
+- Run computation in Slurm allocations, not Oscar login nodes. Poll at most once
+  per minute. Resume known jobs rather than resubmit after network interruption.
+- Reviewer must inspect rendered frames as well as numeric validity. Completed
+  simulation is not proof of useful material discrimination.
+- Subagent roles inherit parent permissions. They are workflow boundaries, not
+  separate security sandboxes. If delegation is unavailable, execute sequentially.
