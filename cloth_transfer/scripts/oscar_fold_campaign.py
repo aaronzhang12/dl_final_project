@@ -17,16 +17,43 @@ PLAN = "cloth_transfer/configs/fold_pilot.json"
 
 def reserve(ledger, repeat):
     entries = ledger["batches"]
-    if repeat not in (0, 1) or len(entries) >= 2 or any(entry["repeat"] == repeat for entry in entries):
+    approval = ledger.get("retry_approval", {})
+    retry = bool(entries and approval.get("retry_of") == entries[-1]["token"]
+                 and approval.get("commit") == ledger["approved_code"]
+                 and entries[-1].get("slurm_state", entries[-1]["state"]) == "FAILED"
+                 and repeat == entries[-1]["repeat"])
+    if repeat not in (0, 1) or len(entries) >= 2 or (any(entry["repeat"] == repeat for entry in entries) and not retry):
         raise ValueError("Two jobs/32 folds total; no duplicate or automatic retries.")
-    if repeat != len(entries) or (entries and entries[-1]["state"] != "COLLECTED"):
+    if not retry and (repeat != len(entries) or (entries and entries[-1]["state"] != "COLLECTED")):
         raise ValueError("Run repeat 0 first and collect valid results before repeat 1.")
-    entry = {"token": "cloth-f-{}-{}".format(ledger["id"], repeat), "kind": "fold", "repeat": repeat,
+    entry = {"token": "cloth-f-{}-{}".format(ledger["id"], len(entries)), "kind": "fold", "repeat": repeat,
              "commit": ledger["approved_code"], "plan_path": PLAN, "plan_hash": operations.digest(ledger["plan"]),
              "episodes": 16, "reserved_gpu_minutes": 10, "memory_gib": 32,
              "created_at": operations.timestamp(), "state": "SUBMISSION_UNKNOWN"}
+    if retry:
+        entry["retry_of"] = entries[-1]["token"]
     entries.append(entry)
     return entry
+
+
+def approve_retry(ledger, approver):
+    if not approver or len(ledger["batches"]) != 1 or ledger.get("retry_approval"):
+        raise ValueError("A single explicit approval is required for the remaining allocation.")
+    previous = ledger["batches"][-1]
+    if previous.get("slurm_state", previous["state"]) != "FAILED":
+        raise ValueError("Only a confirmed failure may be retried.")
+    if operations.git("status", "--porcelain"):
+        raise ValueError("Commit the reviewed repair before approval.")
+    revision = operations.git("rev-parse", "HEAD")
+    allowed = {"cloth_transfer/scripts/oscar_fold_pilot.sbatch", "cloth_transfer/scripts/oscar_fold_campaign.py", "AGENTS.md"}
+    changed = operations.git("diff", "--name-only", ledger["approved_code"], revision).splitlines()
+    if any(path not in allowed and not path.startswith(("cloth_transfer/tests/", "cloth_transfer/docs/", "cloth_transfer/results/")) for path in changed):
+        raise ValueError("Retry repair cannot change simulation physics, plans, or scoring.")
+    ledger["retry_approval"] = {"approved_by": approver, "at": operations.timestamp(), "retry_of": previous["token"],
+                                "previous_code": ledger["approved_code"], "commit": revision,
+                                "reason": "User approved the repaired grid using the remaining allocation; no budget expansion."}
+    ledger["approved_code"] = revision
+    previous.update(slurm_state="FAILED", state="REVIEW_REQUIRED", error="Launcher failed before producing artifacts; job log inspected.")
 
 
 def audit(root, ledger, entry):
@@ -86,7 +113,7 @@ def collect(remote, directory, ledger, entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "report"))
+    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "report", "approve-retry"))
     parser.add_argument("--repeat", type=int, choices=(0, 1))
     parser.add_argument("--approved-by")
     args = parser.parse_args()
@@ -108,7 +135,9 @@ def main():
         ledger = json.loads(ledger_path.read_text())
         remote = operations.Remote(ledger["host"])
         try:
-            if args.operation == "submit":
+            if args.operation == "approve-retry":
+                approve_retry(ledger, args.approved_by)
+            elif args.operation == "submit":
                 if operations.git("rev-parse", "HEAD") != ledger["approved_code"]:
                     raise ValueError("Frozen pilot commit changed; do not silently change the experiment.")
                 operations.preflight(ledger, remote)

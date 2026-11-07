@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from cloth_transfer.analysis.fold_review import compare_repeats, write_review
@@ -44,6 +45,18 @@ class FoldCampaignTests(unittest.TestCase):
             root = Path(temporary)
             write_review(root, self.ledger)
             self.assertIn("No collected render", (root / "index.html").read_text())
+
+    def test_explicit_retry_consumes_remaining_budget(self):
+        first = CAMPAIGN.reserve(self.ledger, 0)
+        first["state"] = "FAILED"
+        with patch.object(CAMPAIGN.operations, "git", side_effect=["", "b" * 40, "cloth_transfer/scripts/oscar_fold_pilot.sbatch"]):
+            CAMPAIGN.approve_retry(self.ledger, "Aaron")
+        retry = CAMPAIGN.reserve(self.ledger, 0)
+        self.assertNotEqual(retry["token"], first["token"])
+        self.assertEqual(retry["retry_of"], first["token"])
+        self.assertEqual(len(self.ledger["batches"]), 2)
+        with self.assertRaises(ValueError):
+            CAMPAIGN.reserve(self.ledger, 1)
 
     def test_quality_difference_is_not_ranking_reversal(self):
         rows = [{"material": "m" + str(material), "trajectory": "t" + str(trajectory),

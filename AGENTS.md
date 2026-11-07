@@ -32,3 +32,6 @@
   minutes and 32 GiB RAM each, 32 folds total (4 materials x 4 paths x 2 repeats).
   Use scripts/oscar_fold_campaign.py; no automatic retries or budget expansion.
   Keep watching until collection; provide actual rendered comparisons for review.
+- After launcher failure 8568263, Aaron explicitly approved using the remaining
+  folding allocation for a repaired repeat-0 grid. Record approve-retry; retain
+  the failure and two-job cap. A second successful repeat needs new approval.
