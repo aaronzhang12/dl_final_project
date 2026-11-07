@@ -16,6 +16,20 @@ def write_review(directory, ledger):
             continue
         rows = json.loads((root / "summary.json").read_text())
         summaries.append({"repeat": entry["repeat"], "rows": rows})
+        materials = list(dict.fromkeys(row["material"] for row in rows))
+        trajectories = list(dict.fromkeys(row["trajectory"] for row in rows))
+        scores = {(row["material"], row["trajectory"]): row.get("quality") for row in rows if row["valid"]}
+        table = '<table><tr><th>Material</th>' + ''.join('<th>{}</th>'.format(html.escape(name)) for name in trajectories) + '</tr>'
+        for material in materials:
+            available = [scores[material, name] for name in trajectories if (material, name) in scores]
+            best = max(available) if available else None
+            table += '<tr><th>{}</th>'.format(html.escape(material))
+            for trajectory in trajectories:
+                quality = scores.get((material, trajectory))
+                label = 'FAILED' if quality is None else '{:.4f}{}'.format(quality, ' ★' if quality == best else '')
+                table += '<td style="background:{}">{}</td>'.format('#d4edda' if quality is not None and quality == best else '#fff', label)
+            table += '</tr>'
+        table += '</table><p>★ Best sampled quality for that material; not a calibrated success label.</p>'
         cards = []
         for row in rows:
             episode = root / row["episode"]
@@ -30,11 +44,12 @@ def write_review(directory, ledger):
             link = str((episode / "index.html").relative_to(directory))
             cards.append('<article><strong>{}</strong><p>Q = {} · <a href="{}">individual replay</a></p><img id="clip-{}" alt="{}"><small id="time-{}"></small></article>'.format(
                 html.escape(label), quality, html.escape(link), index, html.escape(label), index))
-        sections.append("<h2>{}</h2><div class=grid>{}</div>".format(html.escape(heading), "".join(cards)))
+        sections.append("<h2>{}</h2>{}<div class=grid>{}</div>".format(html.escape(heading), table, "".join(cards)))
     comparison = compare_repeats(summaries)
     (directory / "comparison.json").write_text(json.dumps(comparison, indent=2) + "\n")
     page = '''<!doctype html><meta charset="utf-8"><title>Folding pilot review</title>
 <style>body{font:15px system-ui;margin:24px;background:#fafafa;color:#222}.grid{display:grid;grid-template-columns:repeat(4,minmax(160px,1fr));gap:12px}article{background:white;border:1px solid #ccc;padding:10px}img{width:100%;aspect-ratio:1;object-fit:contain;background:#ddd}small{display:block}header{position:sticky;top:0;background:#fafafa;padding:12px;z-index:1;border-bottom:1px solid #aaa}pre{white-space:pre-wrap}input{width:45%}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}</style>
+<style>table{border-collapse:collapse;margin:16px 0}td,th{padding:10px;border:1px solid #bbb}</style>
 <h1>Folding pilot: same trajectories across materials</h1>
 <p>Rows are materials; columns are low/medium/high slow arcs and medium fast. Higher Q is better (closer to zero). No success threshold has been calibrated. These are simulated folds, not learned-policy results.</p>
 <header><button id=play>Play</button> <button id=final>Final frames</button> <input id=seek type=range min=0 max=3.22 step=0.01 value=0> <span id=clock></span><p>Playback uses actual seconds; shorter clips hold their final frame. Pickers are shown for debugging, not encoder inputs.</p></header>

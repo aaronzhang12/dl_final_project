@@ -83,6 +83,32 @@ fingerprint before switching the remote to SSH. Follow
 [GitHub's verification instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection).
 Do not use plaintext credential storage or agent forwarding as a shortcut.
 
+Aaron's Oscar project now uses `git@github.com:aaronzhang12/dl_final_project.git`
+with the existing Oscar `~/.ssh/id_rsa` key registered as a GitHub authentication
+key. An actual SSH fetch was verified without the HTTPS credential cache. The
+repo-specific SSH command selects this identity and retains strict host checking.
+No private key was copied off Oscar. The key lives in the shared home directory,
+so it is available across Oscar nodes, unlike the process-local token cache.
+
+For teammates, register your own Oscar public key once at
+[GitHub SSH keys](https://github.com/settings/keys), then verify access before
+changing the remote. Use your own existing key filename (never another user's):
+
+```bash
+# On Oscar, after registering YOUR public key with YOUR GitHub account:
+GIT_SSH_COMMAND='ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes' \
+  git ls-remote git@github.com:aaronzhang12/dl_final_project.git HEAD
+git remote set-url origin git@github.com:aaronzhang12/dl_final_project.git
+git config core.sshCommand 'ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes'
+git fetch origin
+```
+
+Verify any new GitHub host fingerprint against GitHub's official list first.
+SSH avoids the one-hour token-cache expiry; it is not irrevocable or eternal
+access. Removing the key or repository permission revokes access. A protected
+private key may require unlocking through an SSH agent; do not remove its
+passphrase or store a plaintext GitHub token merely to automate authentication.
+
 ## Git and execution
 
 1. Edit and test locally. Use a dedicated campaign branch; commit and push it.
