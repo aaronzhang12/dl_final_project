@@ -126,6 +126,15 @@ class CampaignTests(unittest.TestCase):
                     with runner.exclusive(path):
                         self.fail("Second process acquired lock")
 
+    def test_report_empty_and_reserved_campaign(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            runner.report(root, self.ledger)
+            self.assertIn("0/3 allocations", (root / "index.html").read_text())
+            self.reserve()
+            runner.report(root, self.ledger)
+            self.assertIn("SUBMISSION_UNKNOWN", (root / "index.html").read_text())
+
 
 if __name__ == "__main__":
     unittest.main()

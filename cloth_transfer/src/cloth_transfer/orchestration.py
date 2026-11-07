@@ -376,7 +376,7 @@ def report(directory, ledger):
         cards.append("<section><h2>{}</h2><p>{} · job {}</p><p>{}</p>{}<pre>{}</pre></section>".format(
             html.escape(entry["token"]), html.escape(entry["state"]), html.escape(entry.get("job_id", "unconfirmed")),
             html.escape(entry["rationale"]), link, html.escape(json.dumps(entry.get("review", entry.get("audit_errors", [])), indent=2))))
-    page = '<!doctype html><meta charset="utf-8"><title>Oscar campaign</title><style>body{font:16px system-ui;margin:32px;max-width:1000px}section{border-top:1px solid #ccc;padding:12px}pre{white-space:pre-wrap}</style><h1>Bounded calibration campaign</h1><p>{}/3 allocations reserved; {}/48 episodes reserved. Monitoring requires an active local runner. Simulation completion is not scientific approval.</p>{}'.format(
+    page = '<!doctype html><meta charset="utf-8"><title>Oscar campaign</title><style>body{{font:16px system-ui;margin:32px;max-width:1000px}}section{{border-top:1px solid #ccc;padding:12px}}pre{{white-space:pre-wrap}}</style><h1>Bounded calibration campaign</h1><p>{}/3 allocations reserved; {}/48 episodes reserved. Monitoring requires an active local runner. Simulation completion is not scientific approval.</p>{}'.format(
         len(ledger["batches"]), sum(entry["episodes"] for entry in ledger["batches"]), "".join(cards))
     (directory / "index.html").write_text(page, encoding="utf-8")
 
