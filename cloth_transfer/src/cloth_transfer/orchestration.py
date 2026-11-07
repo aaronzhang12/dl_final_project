@@ -95,11 +95,14 @@ def reserve(ledger, plan, revision, plan_path, rationale, retry_of=None):
     if entries:
         previous = entries[-1]
         if retry_of:
-            if retry_of != previous["token"] or previous.get("slurm_state", previous["state"]) not in INFRASTRUCTURE:
+            repair = ledger.get("repair_approval", {})
+            approved_repair = (repair.get("retry_of") == retry_of and repair.get("commit") == revision
+                               and previous.get("slurm_state", previous["state"]) == "FAILED")
+            if retry_of != previous["token"] or (previous.get("slurm_state", previous["state"]) not in INFRASTRUCTURE and not approved_repair):
                 raise ValueError("Retry requires the last job's confirmed infrastructure failure.")
             if any(entry.get("retry_of") for entry in entries):
                 raise ValueError("Only one infrastructure retry per campaign is allowed.")
-            if previous["plan_hash"] != digest(plan) or previous["commit"] != revision:
+            if previous["plan_hash"] != digest(plan) or (previous["commit"] != revision and not approved_repair):
                 raise ValueError("Infrastructure retry must use the same code and plan.")
         elif previous.get("review", {}).get("decision") != "continue" or previous["state"] != "COLLECTED":
             raise ValueError("Previous batch requires collection and a positive evidence review.")
@@ -115,6 +118,27 @@ def reserve(ledger, plan, revision, plan_path, rationale, retry_of=None):
              "retry_of": retry_of, "created_at": timestamp(), "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
     return entry
+
+
+def approve_repair(ledger, revision, approved_by, rationale):
+    if not approved_by or not rationale.strip() or not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError("Repair approval requires a human approver, rationale, and full commit SHA.")
+    entries = ledger["batches"]
+    if not entries or entries[-1].get("slurm_state", entries[-1]["state"]) != "FAILED":
+        raise ValueError("Repair requires a confirmed failed job.")
+    if ledger.get("repair_approval") or any(entry.get("retry_of") for entry in entries):
+        raise ValueError("The campaign's single repair/retry has already been authorized or used.")
+    allowed = {"cloth_transfer/scripts/softgym.sh", "cloth_transfer/scripts/oscar_runtime.sh",
+               "cloth_transfer/scripts/sim_demo.py", "cloth_transfer/scripts/oscar_material_screen.sbatch",
+               "cloth_transfer/src/cloth_transfer/orchestration.py", "AGENTS.md"}
+    changed = git("diff", "--name-only", ledger["approved_code"], revision).splitlines()
+    if any(path not in allowed and not path.startswith(("cloth_transfer/tests/", "cloth_transfer/docs/", "cloth_transfer/results/"))
+           for path in changed):
+        raise ValueError("Repair may not change simulation physics, protocol, or material plans.")
+    ledger["repair_approval"] = {"approved_by": approved_by, "rationale": rationale, "at": timestamp(),
+                                 "previous_code": ledger["approved_code"], "commit": revision,
+                                 "retry_of": entries[-1]["token"], "changed_files": changed}
+    ledger["approved_code"] = revision
 
 
 class Remote:
@@ -206,7 +230,7 @@ git -C "$repo" worktree add --detach "$snapshot" "$revision"
 mkdir -p "$snapshot/cloth_transfer/external"
 ln -s "$repo/cloth_transfer/external/softgym" "$snapshot/cloth_transfer/external/softgym"
 export CLOTH_PROJECT_ROOT="$snapshot/cloth_transfer"
-job=$(sbatch --parsable --job-name="$token" --time=00:10:00 --gres=gpu:1 \
+job=$(sbatch --parsable --job-name="$token" --time=00:10:00 --gres=gpu:1 --mem=32G --cpus-per-task=4 \
     --output="$attempt/slurm-%j.log" "$CLOTH_PROJECT_ROOT/scripts/oscar_material_screen.sbatch" \
     "$snapshot/"''' + shlex.quote(entry["plan_path"]) + ''')
 job="${job%%;*}"
@@ -383,7 +407,7 @@ def report(directory, ledger):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "preflight", "submit", "status", "collect", "report", "resume", "review"))
+    parser.add_argument("operation", choices=("init", "preflight", "submit", "status", "collect", "report", "resume", "review", "approve-repair"))
     parser.add_argument("--campaign", required=True)
     parser.add_argument("--host", default="oscar")
     parser.add_argument("--approved-by")
@@ -418,7 +442,11 @@ def main(argv=None):
         ledger = json.loads(ledger_path.read_text())
         remote = Remote(ledger["host"])
         try:
-            if args.operation == "preflight":
+            if args.operation == "approve-repair":
+                if git("status", "--porcelain"):
+                    raise ValueError("Commit the reviewed repair before approval.")
+                approve_repair(ledger, args.commit or git("rev-parse", "HEAD"), args.approved_by, args.rationale)
+            elif args.operation == "preflight":
                 print(preflight(ledger, remote))
             elif args.operation == "submit":
                 revision = args.commit or git("rev-parse", "HEAD")

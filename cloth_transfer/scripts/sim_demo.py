@@ -20,7 +20,7 @@ from cloth_transfer.sim.demo_config import validate_config
 
 
 def verify_source():
-    root = (PROJECT / "external" / "softgym").resolve()
+    root = Path(os.environ.get("SOFTGYM_SOURCE_DIR", str(PROJECT / "external" / "softgym"))).resolve()
     lock = json.loads((PROJECT / "containers" / "softgym.lock.json").read_text())
     revision = subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"]).decode().strip()
     changes = subprocess.check_output(["git", "-C", str(root), "status", "--porcelain", "--untracked-files=no"])

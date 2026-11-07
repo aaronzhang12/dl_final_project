@@ -15,6 +15,15 @@ approval. Only one infrastructure retry is allowed, for confirmed NODE_FAIL,
 BOOT_FAIL, or PREEMPTED; it consumes the same budget and repeats the same commit
 and plan. Scientific failures, timeouts, or authentication failures require review.
 
+Aaron additionally authorized a runtime repair and rerun after job 8562895 failed.
+Use `approve-repair --campaign calibration-v2 --approved-by Aaron --rationale ...`
+after committing the reviewed fix, then `submit --retry-of cloth-c-calibration-v2-1`.
+This records the old/new code baselines and consumes the single retry allowance;
+it does not reset the three-job/48-episode budget. Physics and plans cannot change.
+Submissions now explicitly request 32 GiB RAM and four CPUs. SoftGym is mounted
+read-only at `/softgym` to avoid legacy fixed-size asset-path buffers overflowing
+on long worktree paths. Source revision and binary provenance checks still apply.
+
 Fixed: 1.8-second window, probe commands, camera, sampling, mass, geometry, physics,
 and RGB-only model inputs. Adapt only stretch/shear in [0.1, 1] and bend in
 [0.01, 1]. Keep the initial baseline and final baseline repeat. Calibration data

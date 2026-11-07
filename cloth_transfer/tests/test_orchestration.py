@@ -5,7 +5,7 @@ import tarfile
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from cloth_transfer import orchestration as runner
 
@@ -134,6 +134,27 @@ class CampaignTests(unittest.TestCase):
             self.reserve()
             runner.report(root, self.ledger)
             self.assertIn("SUBMISSION_UNKNOWN", (root / "index.html").read_text())
+
+    def test_explicit_repair_preserves_budget_and_plan(self):
+        first = self.reserve()
+        first.update(state="REVIEW_REQUIRED", slurm_state="FAILED")
+        self.ledger["approved_code"] = "a" * 40
+        with patch.object(runner, "git", return_value="cloth_transfer/scripts/softgym.sh"):
+            runner.approve_repair(self.ledger, "b" * 40, "Aaron", "Repair path overflow")
+        second = runner.reserve(self.ledger, self.plan, "b" * 40, runner.FIRST_PLAN,
+                                "Authorized repair", first["token"])
+        self.assertEqual(second["retry_of"], first["token"])
+        self.assertEqual(sum(entry["episodes"] for entry in self.ledger["batches"]), 32)
+        self.assertEqual(self.ledger["repair_approval"]["previous_code"], "a" * 40)
+        with self.assertRaises(ValueError):
+            runner.approve_repair(self.ledger, "c" * 40, "Aaron", "Another repair")
+
+    def test_repair_rejects_physics_changes(self):
+        self.reserve().update(state="FAILED")
+        self.ledger["approved_code"] = "a" * 40
+        with patch.object(runner, "git", return_value="cloth_transfer/configs/probe_visual.json"):
+            with self.assertRaises(ValueError):
+                runner.approve_repair(self.ledger, "b" * 40, "Aaron", "Not authorized")
 
 
 if __name__ == "__main__":

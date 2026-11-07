@@ -12,6 +12,9 @@
 - Models receive ordered RGB only; commands and geometry remain diagnostic records.
 - Never use held-out test data to select experiments. Do not start folding/training,
   change executable code, or modify the simulator inside an adaptive campaign.
+- Exception: Aaron explicitly authorized repairing failed job 8562895 and rerunning
+  with more RAM. Record this through approve-repair; keep physics/material plans
+  unchanged and retain the same total budget, counting the failed allocation.
 - Use a dedicated campaign branch for config/report commits; no automatic merge to main.
 - Protect credentials. Transfer public keys only. Never disable SSH host checking,
   automate Duo responses, store tokens in Git, or print private keys/auth files.

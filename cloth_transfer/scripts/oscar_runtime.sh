@@ -30,7 +30,7 @@ case "$operation" in
         source_flags=()
         if [ -d "$project_root/external/softgym" ]; then
             source_root="$(cd "$project_root/external/softgym" && pwd -P)"
-            source_flags=(--bind "$source_root:$source_root:ro")
+            source_flags=(--bind "$source_root:/softgym:ro" --env SOFTGYM_SOURCE_DIR=/softgym)
             if [ "$operation" = build ]; then source_flags=(--bind "$source_root:$source_root"); fi
         fi
         runtime_path="$sim_env/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"

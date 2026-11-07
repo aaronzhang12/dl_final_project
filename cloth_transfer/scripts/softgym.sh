@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-source_dir="$project_root/external/softgym"
+source_dir="${SOFTGYM_SOURCE_DIR:-$project_root/external/softgym}"
 lock_file="$project_root/containers/softgym.lock.json"
 operation="${1:-help}"
 if [ "$#" -gt 0 ]; then shift; fi
@@ -38,6 +38,10 @@ revision="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["comm
 test "$(git -C "$source_dir" rev-parse HEAD)" = "$revision"
 test -z "$(git -C "$source_dir" status --porcelain --untracked-files=no)"
 export PYFLEXROOT="$source_dir/PyFlex"
+if [ "${#PYFLEXROOT}" -gt 70 ]; then
+    printf '%s\n' 'PYFLEXROOT is too long for legacy asset-path buffers; use oscar_runtime.sh with its /softgym bind.' >&2
+    exit 2
+fi
 export PYTHONPATH="$project_root/src:$source_dir:$PYFLEXROOT/bindings/build${PYTHONPATH:+:$PYTHONPATH}"
 export LD_LIBRARY_PATH="$PYFLEXROOT/external/SDL2-2.0.4/lib/x64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 if [ "$operation" = build ]; then
