@@ -29,8 +29,10 @@ worktrees and submission intent locks, and never replaces earlier ledgers.
 - Four calibration materials: firm (.8, 1, .9), bend_soft (.8, .03, .9),
   stretch_soft (.2, 1, .9), both_soft (.2, .03, .9): stretch/bend/shear.
 - Same 48 x 32 mesh, mass .5, pinned simulator/image, fixed .01s physics steps.
-- Camera [0, .65, .65], 480-square images, frames every .05s; wider than the prior
-  folding camera so raised/hanging cloth fits. Image appearance is diagnostic.
+- First smoke used camera [0, .65, .65]; inspection found a clipped upper picker
+  while hanging. Camera-only correction [0, .8, .65] is recorded in the ledger
+  and verified with a second smoke, consuming the sixth allocation (238 episodes
+  total). Grid/repeats share the corrected camera. 480-square images every .05s.
 - Each family has four shared trajectories. Two repeat seeds; not independent
   real fabrics or a robust uncertainty estimate.
 - Main motion finishes at zero nominal velocity. Raised release means a stopped

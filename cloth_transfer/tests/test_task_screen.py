@@ -17,6 +17,17 @@ from oscar_task_campaign import reserve
 
 
 class TaskScreenTests(unittest.TestCase):
+    def test_camera_smoke_consumes_sixth_job(self):
+        ledger = {"id": "task-screen-v1", "approved_code": "a" * 40,
+                  "budget": {"jobs": 6}, "batches": [], "parallel_after_smoke": True,
+                  "camera_revision": {"evidence": "fixture"}}
+        for batch in ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b"):
+            entry = reserve(ledger, batch)
+            entry.update(state="COLLECTED", reviewed={"evidence": "fixture"})
+        self.assertEqual(sum(entry["episodes"] for entry in ledger["batches"]), 238)
+        with self.assertRaises(ValueError):
+            reserve(ledger, "smoke_camera")
+
     def test_parallel_grid_requires_reviewed_smoke(self):
         ledger = {"id": "task-screen-v1", "approved_code": "a" * 40,
                   "budget": {"jobs": 6}, "batches": [], "parallel_after_smoke": True}

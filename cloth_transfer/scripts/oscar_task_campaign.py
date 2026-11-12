@@ -13,7 +13,7 @@ from cloth_transfer.control.task_screen import batch_plan, settings_for
 from cloth_transfer.analysis.task_review import write_task_review
 
 CAMPAIGN = "task-screen-v1"
-BATCHES = ("smoke", "screen_a", "screen_b", "repeat_a", "repeat_b")
+BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b")
 
 
 def reserve(ledger, batch):
@@ -24,20 +24,22 @@ def reserve(ledger, batch):
     if any(entry["batch"] == batch for entry in entries):
         raise ValueError("Duplicate batch; resume rather than resubmit")
     if entries:
-        smoke = entries[0]
+        smoke = next((entry for entry in entries if entry["batch"] == "smoke_camera"), entries[0])
         if smoke["state"] != "COLLECTED" or not smoke.get("reviewed"):
             raise ValueError("Collect and visually review smoke before queueing the grid")
         if any(entry["state"] in ("SUBMISSION_UNKNOWN", "REVIEW_REQUIRED") for entry in entries):
             raise ValueError("Resolve unknown submissions or failures first")
         if not ledger.get("parallel_after_smoke") and (entries[-1]["state"] != "COLLECTED" or not entries[-1].get("reviewed")):
             raise ValueError("Collect and visually review previous batch first")
-    if batch != BATCHES[len(entries)]:
+    order = BATCHES if ledger.get("camera_revision") else tuple(name for name in BATCHES if name != "smoke_camera")
+    if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
              "batch": batch, "commit": ledger["approved_code"], "plan": plan,
              "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
              "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
              "reserved_gpu_minutes": 20, "memory_gib": 32, "created_at": operations.timestamp(),
+             "camera_position": settings_for({}, plan["cases"][0])["camera_position"],
              "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
     return entry
@@ -66,7 +68,9 @@ def audit(root, entry):
         if not row["valid"]:
             continue
         record = json.loads((episode / "manifest.json").read_text())
-        if record["task_config"] != case or record["settings"] != settings_for(base, case):
+        expected_settings = settings_for(base, case)
+        expected_settings["camera_position"] = entry.get("camera_position", [0.0, 0.65, 0.65])
+        if record["task_config"] != case or record["settings"] != expected_settings:
             raise ValueError("Configuration mismatch")
         if record["softgym_commit"] != lock["commit"] or not record["released"] or not record["valid"]:
             raise ValueError("Runtime provenance/release mismatch")
@@ -100,7 +104,7 @@ def collect(remote, directory, entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report"))
+    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
     parser.add_argument("--batch", choices=BATCHES)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")
@@ -123,7 +127,31 @@ def main():
         ledger = json.loads(path.read_text())
         remote = operations.Remote(ledger["host"])
         try:
-            if args.operation == "submit":
+            if args.operation == "revise-camera":
+                if ledger.get("camera_revision") or len(ledger["batches"]) != 1 or not args.evidence:
+                    raise ValueError("One documented camera correction after the first smoke only")
+                previous = ledger["batches"][0]
+                if previous["state"] != "COLLECTED" or not previous.get("reviewed") or operations.git("status", "--porcelain"):
+                    raise ValueError("Review smoke and commit the camera-only repair first")
+                old = ledger["approved_code"]
+                new = operations.git("rev-parse", "HEAD")
+                module = "cloth_transfer/src/cloth_transfer/control/task_screen.py"
+                before = operations.git("show", old + ":" + module)
+                after = operations.git("show", new + ":" + module)
+                expected = before.replace('if batch == "smoke":', 'if batch in ("smoke", "smoke_camera"):').replace(
+                    "camera_position=[0.0, 0.65, 0.65]", "camera_position=[0.0, 0.8, 0.65]")
+                if after != expected:
+                    raise ValueError("Camera correction must not change material/action settings")
+                allowed = {module, "cloth_transfer/scripts/oscar_task_campaign.py",
+                           "cloth_transfer/src/cloth_transfer/analysis/task_review.py",
+                           "cloth_transfer/configs/task_screen/smoke_camera.json", "AGENTS.md"}
+                changed = operations.git("diff", "--name-only", old, new).splitlines()
+                if any(name not in allowed and not name.startswith(("cloth_transfer/tests/", "cloth_transfer/docs/")) for name in changed):
+                    raise ValueError("Camera correction may not alter simulator, actions, or metrics")
+                ledger["camera_revision"] = {"old_commit": old, "new_commit": new,
+                    "evidence": args.evidence, "at": operations.timestamp(), "budget_unchanged": True}
+                ledger["approved_code"] = new
+            elif args.operation == "submit":
                 if operations.git("rev-parse", "HEAD") != ledger["approved_code"]:
                     raise ValueError("Frozen execution commit changed")
                 operations.preflight(ledger, remote)

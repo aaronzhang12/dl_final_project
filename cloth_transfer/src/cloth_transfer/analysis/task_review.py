@@ -117,7 +117,7 @@ def _compare(clips, unavailable, entries, issues):
     smoke_tokens = set()
     for entry in entries:
         token = str(entry.get("token", ""))
-        if entry.get("batch") == "smoke":
+        if entry.get("batch") in ("smoke", "smoke_camera"):
             smoke_tokens.add(token)
             continue
         plan = entry.get("plan", {})
@@ -228,7 +228,7 @@ def write_task_review(directory, ledger):
                 issue(token, "malformed summary row")
                 continue
             clip = {key: str(row[key]) for key in ("task", "variant", "material", "repeat")}
-            clip.update(token=token, smoke=entry.get("batch") == "smoke", valid=row.get("valid") is True,
+            clip.update(token=token, smoke=entry.get("batch") in ("smoke", "smoke_camera"), valid=row.get("valid") is True,
                         metrics=_clean(row.get("metrics")) if isinstance(row.get("metrics"), dict) else {},
                         error=str(row.get("error", "")), frames=[], warnings=[])
             record = {}

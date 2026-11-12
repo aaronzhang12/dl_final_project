@@ -36,7 +36,7 @@ def variants(task):
 
 
 def batch_plan(batch):
-    if batch == "smoke":
+    if batch in ("smoke", "smoke_camera"):
         return [dict(variants(task)[0], material="firm", stiffness=MATERIALS["firm"], repeat=0) for task in TASKS]
     allowed = {"screen_a": (TASKS[:4], 0), "screen_b": (TASKS[4:], 0),
                "repeat_a": (TASKS[:4], 1), "repeat_b": (TASKS[4:], 1)}
@@ -51,5 +51,5 @@ def settings_for(base, case):
     settings = copy.deepcopy(base)
     settings.update(zip(("stretch_stiffness", "bend_stiffness", "shear_stiffness"), case["stiffness"]))
     settings.update(seed=case["repeat"], purpose="task_screen_not_train_or_test",
-                    camera_position=[0.0, 0.65, 0.65], image_size=480, record_every=5)
+                    camera_position=[0.0, 0.8, 0.65], image_size=480, record_every=5)
     return settings
