@@ -9,7 +9,7 @@ import tempfile
 import unittest
 import zipfile
 
-from cloth_transfer.analysis.task_review import _HTML, export_gallery, write_task_review
+from cloth_transfer.analysis.task_review import _HTML, _card_fields, export_gallery, write_task_review
 
 
 PNG = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
@@ -60,6 +60,26 @@ class TaskReviewTests(unittest.TestCase):
         self.assertEqual(fold['per_material']['m1']['ranking'][0]['variant'], 'v1')
         self.assertNotIn('exploratory_oracle_gain', result)
         self.assertEqual(json.loads((self.root / 'comparison.json').read_text()), result)
+
+    def test_initial_task_prefers_hanging_laydown_with_safe_fallback(self):
+        write_task_review(self.root, self.ledger)
+        self.assertEqual(self.payload()['initial_task'], '')
+        self.write(self.rows())
+        self.assertEqual(self.payload()['initial_task'], 'fold')
+        self.write(self.rows() + self.rows('hanging_laydown'))
+        payload = self.payload()
+        self.assertEqual(payload['initial_task'], 'hanging_laydown')
+        self.assertEqual(len(payload['task_descriptions']), 7)
+        self.assertIn("$('task').value=data.initial_task", (self.root / 'index.html').read_text())
+
+    def test_null_error_does_not_create_spurious_warning(self):
+        rows = self.rows()[:1]
+        rows[0]['error'] = None
+        self.write(rows)
+        self.assertEqual(self.payload()['clips'][0]['error'], '')
+        rows[0]['error'] = 'Actual collection error'
+        self.write(rows)
+        self.assertEqual(self.payload()['clips'][0]['error'], 'Actual collection error')
 
     def test_incomplete_identical_candidate_sets_required(self):
         for rows in (self.rows()[:-1], [r for r in self.rows() if not (r['material']=='m1' and r['variant']=='v1')]):
@@ -255,6 +275,58 @@ assert.equal(frameAt(a,20,false).time,5);assert.equal(frameAt(b,0,true).time,10)
 mode='full';assert.equal(frameAt(a,0,false).time,0);assert.equal(frameAt(b,0,false).time,0);
 assert.equal(frameAt(a,4,false).time,4);assert.equal(frameAt(b,4,false).time,0);
 """
+        result = subprocess.run([shutil.which('node')], input=probe, text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_card_parameters_stiffness_and_normalized_diagnostics(self):
+        rows = self.rows()[:1]
+        self.write(rows)
+        path = self.screen / rows[0]['episode'] / 'manifest.json'
+        record = json.loads(path.read_text())
+        record['task_config'].update(duration=.7, arc=.18, forward=0,
+                                     release_height=.04, stiffness=[.8, 1, .9])
+        record['settings']['bend_stiffness'] = .5
+        record['metrics'] = {'corner_error': .02, 'initial_width': .4, 'footprint_iou': .75}
+        path.write_text(json.dumps(record))
+        write_task_review(self.root, self.ledger)
+        fields = self.payload()['clips'][0]['card_fields']
+        self.assertEqual(fields['duration'], .7)
+        self.assertEqual(fields['forward'], 0)
+        self.assertEqual([fields[k] for k in ('stretch', 'bend', 'shear')], [.8, .5, .9])
+        self.assertAlmostEqual(fields['corner_error_over_width'], .05)
+        self.assertEqual(fields['footprint_iou'], .75)
+        for width in (None, 0, -1, float('nan')):
+            self.assertIsNone(_card_fields({}, {'initial_width': width, 'corner_error': .02})[
+                'corner_error_over_width'])
+        self.assertIsNone(_card_fields({}, {})['duration'])
+        page = (self.root / 'index.html').read_text()
+        self.assertIn('repeat(4,minmax(0,1fr))', page)
+        self.assertIn('repeat(2,minmax(0,1fr))', page)
+        self.assertIn('grid-template-columns:minmax(0,1fr)', page)
+        self.assertIn('id="hide-smoke" type="checkbox" checked', page)
+        self.assertIn("link.target='_blank'", page)
+        self.assertIn("link.setAttribute('href',frame.path)", page)
+
+    @unittest.skipUnless(shutil.which('node'), 'Node needed to execute gallery helpers')
+    def test_smoke_visibility_and_card_labels(self):
+        script = _HTML.split('<script>')[1].split('</script>')[0]
+        helpers = script[script.index('function visibleClips('):script.index('function taskHelp(')]
+        probe = "const assert=require('assert');\n" + helpers + """
+const smoke={smoke:true,material:'firm'}, regular={smoke:false,material:'soft'};
+assert.deepEqual(visibleClips([smoke,regular],true),[regular]);
+assert.deepEqual(visibleClips([smoke,regular],false),[smoke,regular]);
+assert.deepEqual(visibleClips([smoke],true),[smoke]);
+assert.deepEqual(visibleClips([],true),[]);
+const pool=[smoke,regular].filter(c=>c.material==='soft');
+assert.deepEqual(visibleClips(pool,true),[regular]);
+const text=cardText({duration:.7,arc:.18,forward:0,release_height:.04,
+stretch:.8,bend:1,shear:.9,corner_error_over_width:.05,footprint_iou:.75}).join('\n');
+assert(text.includes('forward 0 m'));assert(text.includes('Duration 0.7 s'));
+assert(text.includes('Corner error / width 0.05'));assert(text.includes('footprint IoU 0.75'));
+assert(cardText({}).join(' ').includes('unavailable'));
+"""
+        # Preserve a JavaScript escape inside this Python triple-quoted fixture.
+        probe = probe.replace("join('\n')", "join('\\n')")
         result = subprocess.run([shutil.which('node')], input=probe, text=True, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
 

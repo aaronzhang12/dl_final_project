@@ -111,6 +111,25 @@ def _clean(value):
     return value
 
 
+def _card_fields(record, metrics):
+    """Recorded values only; stiffness ordering matches the ClothFold settings."""
+    config = record.get("task_config", {})
+    settings = record.get("settings", {})
+    config = config if isinstance(config, dict) else {}
+    settings = settings if isinstance(settings, dict) else {}
+    stiffness = config.get("stiffness", [])
+    stiffness = stiffness if isinstance(stiffness, list) else []
+    fields = {key: config.get(key) for key in ("duration", "arc", "forward", "release_height")}
+    for index, name in enumerate(("stretch", "bend", "shear")):
+        fields[name] = settings.get(name + "_stiffness",
+                                    stiffness[index] if index < len(stiffness) else None)
+    width, error = metrics.get("initial_width"), metrics.get("corner_error")
+    fields["corner_error_over_width"] = error / width if (
+        _finite(width) and width > 0 and _finite(error)) else None
+    fields["footprint_iou"] = metrics.get("footprint_iou")
+    return {key: value if _finite(value) else None for key, value in fields.items()}
+
+
 def _compare(clips, unavailable, entries, issues):
     planned = {}
     scopes = {}
@@ -230,7 +249,7 @@ def write_task_review(directory, ledger):
             clip = {key: str(row[key]) for key in ("task", "variant", "material", "repeat")}
             clip.update(token=token, smoke=entry.get("batch") in ("smoke", "smoke_camera"), valid=row.get("valid") is True,
                         metrics=_clean(row.get("metrics")) if isinstance(row.get("metrics"), dict) else {},
-                        error=str(row.get("error", "")), frames=[], warnings=[])
+                        error=str(row.get("error") or ""), frames=[], warnings=[])
             record = {}
             try:
                 episode = _local(screen, row.get("episode"))
@@ -242,6 +261,12 @@ def write_task_review(directory, ledger):
                 clip["warnings"].append("Missing, unsafe or unreadable episode manifest")
             for key in ("setup", "settings", "task_config"):
                 clip[key] = _clean(record.get(key, {}))
+            # Manifest diagnostics can supplement summary metrics without altering
+            # the summary quality used for numerical comparisons.
+            card_metrics = record.get("metrics", {})
+            card_metrics = dict(card_metrics) if isinstance(card_metrics, dict) else {}
+            card_metrics.update(clip["metrics"])
+            clip["card_fields"] = _card_fields(record, card_metrics)
             for source in (row, record):
                 warnings = source.get("warnings", [])
                 if not isinstance(warnings, list):
@@ -286,6 +311,8 @@ def write_task_review(directory, ledger):
             clips.append(clip)
     comparison = _compare(clips, unavailable, ledger.get("batches", []), issues)
     payload = {"clips": clips, "batches": batches, "comparison": comparison, "task_descriptions": _TASKS}
+    payload["initial_task"] = ("hanging_laydown" if "hanging_laydown" in comparison["tasks"]
+                               else next(iter(comparison["tasks"]), ""))
     (directory / "comparison.json").write_text(json.dumps(comparison, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     (directory / "index.html").write_text(_HTML.replace("__PAYLOAD__", _safe_json(payload)), encoding="utf-8")
     return comparison
@@ -328,13 +355,14 @@ _HTML = r'''<!doctype html>
 body{max-width:1600px;margin:auto;padding:24px}h1{font-size:2.2rem;margin:0}h2{margin:12px 0}p{max-width:100ch}.eyebrow{color:#136c75;letter-spacing:.15em;font-size:.8rem;font-weight:700}
 .controls,article,.panel{background:white;border:1px solid #d1dfe6;border-radius:14px;padding:18px;box-shadow:0 3px 14px #19364b08}
 .controls{position:sticky;top:8px;z-index:1;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0}button,select{font:inherit;border:1px solid #aabfc9;border-radius:7px;background:#f5fafb;padding:7px 12px}button{cursor:pointer}#play{background:#176b74;color:white}#seek{flex:1;min-width:140px}#clock{font-variant-numeric:tabular-nums}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:20px 0}article img{width:100%;aspect-ratio:1;object-fit:contain;background:#e9eef2;border-radius:8px}article h3{margin:0}.muted,small{color:#526976}small{display:block}.warn{color:#852e16;background:#fff0e5;border-left:4px solid #c95124;padding:12px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace;background:#f0f5f7;padding:12px;border-radius:8px}summary{cursor:pointer;padding:6px 0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid #dbe5eb}.panel{margin:18px 0;overflow:auto}label{white-space:nowrap}button:focus-visible,select:focus-visible{outline:3px solid #e5b44d}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:20px 0}article img{width:100%;aspect-ratio:1;object-fit:contain;background:#e9eef2;border-radius:8px}article h3{margin:0}.muted,small{color:#526976}small{display:block}.warn{color:#852e16;background:#fff0e5;border-left:4px solid #c95124;padding:12px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace;background:#f0f5f7;padding:12px;border-radius:8px}summary{cursor:pointer;padding:6px 0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid #dbe5eb}.panel{margin:18px 0;overflow:auto}label{white-space:nowrap}button:focus-visible,select:focus-visible{outline:3px solid #e5b44d}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}body{padding:12px}}article{min-width:0;overflow-wrap:anywhere}.params{font-size:13px;background:#f0f5f7;padding:9px;border-radius:8px}article a{display:block}
 </style></head><body>
 <div class="eyebrow">SIMULATION / EXPLORATORY REVIEW</div><h1>Task screen</h1>
 <p id="notice"></p><p class="muted">Offline · recorded RGB frames · 1× wall-clock playback. Choose full setup or synchronize each clip at its recorded task motion start; shorter clips hold their last frame. Up to 200 frames per clip. Setup and commands are diagnostic records.</p>
 <details class="panel"><summary>Collection status & missing artifacts</summary><pre id="status"></pre></details>
-<div class="controls"><label>Task <select id="task"></select></label><label>Repeat <select id="repeat"></select></label><label>Timeline <select id="timeline"><option value="motion">Task motion</option><option value="full">Full setup</option></select></label><button id="play">Play</button><button id="final">Final frames</button><input id="seek" aria-label="Simulation time" type="range" min="0" max="0" step="0.001" value="0"><output id="clock"></output></div>
-<section id="task-help" class="panel"></section><section id="analysis" class="panel"></section><main id="grid" class="grid"></main>
+<div class="controls"><label>Task <select id="task"></select></label><label>Repeat <select id="repeat"></select></label><label>Material <select id="material"></select></label><label><input id="hide-smoke" type="checkbox" checked> Hide smoke</label><label>Timeline <select id="timeline"><option value="motion">Task motion</option><option value="full">Full setup</option></select></label><button id="play">Play</button><button id="final">Final frames</button><input id="seek" aria-label="Simulation time" type="range" min="0" max="0" step="0.001" value="0"><output id="clock"></output></div>
+<p id="filter-note" class="muted"></p><section id="task-help" class="panel"></section><section id="analysis" class="panel"></section><main id="grid" class="grid"></main>
 <script id="review-data" type="application/json">__PAYLOAD__</script>
 <script>
 'use strict';
@@ -349,15 +377,17 @@ function options(select,values){select.replaceChildren();values.forEach(value=>{
 function stop(){playing=false;cancelAnimationFrame(request);$('play').textContent='Play';}
 function offset(clip){return $('timeline').value==='motion'?clip.task_start_time:0;}
 function frameAt(clip,time,final){let frame=clip.frames[0];if(final)return clip.frames[clip.frames.length-1];const target=time+offset(clip);for(const f of clip.frames){if(f.time>target)break;frame=f;}return frame;}
-function show(){const t=Number($('seek').value);$('clock').textContent=finalMode?'Final frames':t.toFixed(2)+' s '+($('timeline').value==='motion'?'from task motion':'from setup');views.forEach(({clip,img,caption})=>{if(!clip.frames.length)return;const frame=frameAt(clip,t,finalMode);if(img.getAttribute('src')!==frame.path){img.hidden=false;img.setAttribute('src',frame.path);}caption.textContent=frame.time.toFixed(3)+' s recorded · '+(frame.time-clip.task_start_time).toFixed(3)+' s from task motion · '+frame.phase;});}
-function taskHelp(){const box=$('task-help');box.replaceChildren();const task=$('task').value,d=data.task_descriptions[task];node('h2',d?d.label:task||'Task context',box);node('p','Custom protocol on the ClothFold scene. These are exploratory task designs; no benefit has been established.',box,'muted');if(d){[['Use case',d.use_case],['Setup',d.setup],['What to inspect',d.pros],['Caveats',d.caveats]].forEach(([label,text])=>node('p',label+': '+text,box));}else node('p','No task-specific description supplied. Review the recorded setup and commands below.',box);}
+function show(){const t=Number($('seek').value);$('clock').textContent=finalMode?'Final frames':t.toFixed(2)+' s '+($('timeline').value==='motion'?'from task motion':'from setup');views.forEach(({clip,img,caption,link})=>{if(!clip.frames.length)return;const frame=frameAt(clip,t,finalMode);if(img.getAttribute('src')!==frame.path){img.hidden=false;img.setAttribute('src',frame.path);link.setAttribute('href',frame.path);}caption.textContent=frame.time.toFixed(3)+' s recorded · '+(frame.time-clip.task_start_time).toFixed(3)+' s from task motion · '+frame.phase;});}
+function visibleClips(pool,hideSmoke){const ordinary=pool.filter(c=>!c.smoke);return hideSmoke&&ordinary.length?ordinary:pool;}
+function cardText(fields){const n=(key,unit='')=>Number.isFinite(fields[key])?String(Number(fields[key].toFixed(4)))+unit:'unavailable';return ['Duration '+n('duration',' s')+' · arc '+n('arc',' m')+' · forward '+n('forward',' m')+' · release height '+n('release_height',' m'),'Stiffness: stretch '+n('stretch')+' · bend '+n('bend')+' · shear '+n('shear'),'Corner error / width '+n('corner_error_over_width')+' · footprint IoU '+n('footprint_iou')];}
+function taskHelp(){const box=$('task-help');box.replaceChildren();const task=$('task').value,d=data.task_descriptions[task];node('h2',d?d.label:task||'Task context',box);node('p','Custom protocol on the ClothFold scene. These are exploratory task designs; no benefit has been established.',box,'muted');node('p','Units: duration in seconds; arc, forward and release height in metres. Stiffness values are dimensionless simulator coefficients. Corner error / initial cloth width is dimensionless (lower is better). Footprint IoU is a dimensionless overlap ratio, 0–1 (higher is better), against this task’s target. Quality is dimensionless and task-specific; do not compare across task families. Missing values are unavailable, never zero. Click a frame to inspect its actual PNG.',box,'muted');if(d){[['Use case',d.use_case],['Setup',d.setup],['What to inspect',d.pros],['Caveats',d.caveats]].forEach(([label,text])=>node('p',label+': '+text,box));}else node('p','No task-specific description supplied. Review the recorded setup and commands below.',box);}
 function details(parent,title,value){const d=node('details',undefined,parent);node('summary',title,d);node('pre',pretty(value),d);}
 function analysis(){const box=$('analysis');box.replaceChildren();node('h2','Within-task candidate comparison',box);const result=data.comparison.tasks[$('task').value];if(!result){node('p','No collected results yet.',box);return;}node('p','Uses all non-smoke repeats for this task, regardless of playback selection. Smoke renders remain visible but never enter comparisons. Equal weight per repeat and material. Ties use lexical order; co-winners are recorded.',box,'muted');if(result.status!=='complete'){node('p','Comparison withheld: candidate grid is incomplete or invalid.',box,'warn');node('pre',result.reasons.join('\n'),box);return;}
 node('p','Best shared candidate: '+result.best_shared_variant+' · exploratory mean oracle gain: '+fmt(result.exploratory_oracle_gain),box);
 const table=node('table',undefined,box),head=node('tr',undefined,node('thead',undefined,table));['Material','Best candidate(s)','Best quality','Shared quality','Oracle gain'].forEach(t=>node('th',t,head));const body=node('tbody',undefined,table);Object.entries(result.per_material).forEach(([material,r])=>{const tr=node('tr',undefined,body);[material,r.best_variants.join(', '),fmt(r.best_quality),fmt(r.shared_quality),fmt(r.exploratory_oracle_gain)].forEach(t=>node('td',t,tr));});details(box,'Candidate rankings & comparison record',result);}
-function render(){stop();finalMode=false;active=clips.filter(c=>c.task===$('task').value&&c.repeat===$('repeat').value);$('grid').replaceChildren();views=[];let duration=0;active.forEach(clip=>{const card=node('article',undefined,$('grid'));node('h3',clip.variant,card);node('p',clip.material+' · repeat '+clip.repeat,card);node('small',clip.token+(clip.smoke?' · SMOKE — visual diagnostic only; excluded from comparisons':''),card);if(clip.error||clip.warnings.length)node('p','Review warnings: '+[clip.error,...clip.warnings].filter(Boolean).join(' · '),card,'warn');node('p',(clip.valid?'Valid numeric row':'INVALID row')+' · quality '+(clip.metrics.quality==null?'unavailable':clip.metrics.quality),card);const img=node('img',undefined,card);img.alt=clip.task+' / '+clip.variant+' / '+clip.material;img.hidden=!clip.frames.length;const caption=node('small',clip.frames.length?'':'No rendered frames available.',card);img.onerror=()=>{img.hidden=true;caption.textContent='Rendered frame unavailable.';};if(clip.frames.length)duration=Math.max(duration,clip.frames[clip.frames.length-1].time-offset(clip));details(card,'Setup',clip.setup);details(card,'Commands / task configuration',clip.task_config);details(card,'Settings & metrics',{settings:clip.settings,metrics:clip.metrics,available_frames:clip.available_frame_count,shown_frames:clip.frames.length,task_start_time:clip.task_start_time});views.push({clip,img,caption});});$('seek').max=duration;$('seek').value=0;taskHelp();analysis();show();}
-function chooseTask(){options($('repeat'),[...new Set(clips.filter(c=>c.task===$('task').value).map(c=>c.repeat))].sort());render();}
-options($('task'),Object.keys(data.comparison.tasks));[...$('task').options].forEach(o=>{const d=data.task_descriptions[o.value];if(d)o.textContent=d.label;});$('task').onchange=chooseTask;$('repeat').onchange=render;$('timeline').onchange=render;
+function render(){stop();finalMode=false;const pool=clips.filter(c=>c.task===$('task').value&&c.repeat===$('repeat').value&&(!$('material').value||c.material===$('material').value));active=visibleClips(pool,$('hide-smoke').checked);$('filter-note').textContent=active.length?(active.every(c=>c.smoke)&&$('hide-smoke').checked?'Showing smoke because no non-smoke clips match these filters.':'Gallery filters affect renders only; comparisons use all eligible materials and repeats.'):'No clips match these filters.';$('grid').replaceChildren();views=[];let duration=0;active.forEach(clip=>{const card=node('article',undefined,$('grid'));node('h3',clip.variant,card);node('p',clip.material+' · repeat '+clip.repeat,card);node('small',clip.token+(clip.smoke?' · SMOKE — visual diagnostic only; excluded from comparisons':''),card);if(clip.error||clip.warnings.length)node('p','Review warnings: '+[clip.error,...clip.warnings].filter(Boolean).join(' · '),card,'warn');node('p',(clip.valid?'Valid numeric row':'INVALID row')+' · quality '+(clip.metrics.quality==null?'unavailable':clip.metrics.quality),card);cardText(clip.card_fields).forEach(text=>node('p',text,card,'params'));const link=node('a',undefined,card);link.target='_blank';link.rel='noopener noreferrer';link.title='Open actual PNG in a new tab';const img=node('img',undefined,link);img.alt=clip.task+' / '+clip.variant+' / '+clip.material;img.hidden=!clip.frames.length;const caption=node('small',clip.frames.length?'':'No rendered frames available.',card);img.onerror=()=>{img.hidden=true;caption.textContent='Rendered frame unavailable.';};if(clip.frames.length)duration=Math.max(duration,clip.frames[clip.frames.length-1].time-offset(clip));details(card,'Setup',clip.setup);details(card,'Commands / task configuration',clip.task_config);details(card,'Settings & metrics',{settings:clip.settings,metrics:clip.metrics,available_frames:clip.available_frame_count,shown_frames:clip.frames.length,task_start_time:clip.task_start_time});views.push({clip,img,caption,link});});$('seek').max=duration;$('seek').value=0;taskHelp();analysis();show();}
+function chooseTask(){const previous=$('material').value;options($('material'),['',...[...new Set(clips.filter(c=>c.task===$('task').value).map(c=>c.material))].sort()]);$('material').options[0].textContent='All';if([...$('material').options].some(o=>o.value===previous))$('material').value=previous;options($('repeat'),[...new Set(clips.filter(c=>c.task===$('task').value).map(c=>c.repeat))].sort());render();}
+options($('task'),Object.keys(data.comparison.tasks));$('task').value=data.initial_task;[...$('task').options].forEach(o=>{const d=data.task_descriptions[o.value];if(d)o.textContent=d.label;});$('task').onchange=chooseTask;$('repeat').onchange=render;$('timeline').onchange=render;$('material').onchange=render;$('hide-smoke').onchange=render;
 $('seek').oninput=()=>{stop();finalMode=false;show();};$('final').onclick=()=>{stop();finalMode=true;$('seek').value=$('seek').max;show();};
 function tick(now){if(!playing)return;const t=Math.min(Number($('seek').max),origin+(now-start)/1000);$('seek').value=t;show();if(t>=Number($('seek').max))stop();else request=requestAnimationFrame(tick);}
 $('play').onclick=()=>{if(playing){stop();return;}if(Number($('seek').max)===0)return;finalMode=false;if(Number($('seek').value)>=Number($('seek').max))$('seek').value=0;origin=Number($('seek').value);start=performance.now();playing=true;$('play').textContent='Pause';request=requestAnimationFrame(tick);};chooseTask();
