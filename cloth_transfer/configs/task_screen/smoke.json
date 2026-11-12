@@ -1,0 +1,131 @@
+{
+  "batch": "smoke",
+  "cases": [
+    {
+      "duration": 2,
+      "arc": 0.18,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "speed_fold",
+      "variant": "slow",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0.18,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "raised_release",
+      "variant": "place",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "slow",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_fold",
+      "variant": "slow",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0.18,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "disturbed_fold",
+      "variant": "anchor",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "spread",
+      "variant": "table_pull",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "duration": 2,
+      "arc": 0.18,
+      "forward": 0,
+      "release_height": 0,
+      "hang_height": 0.35,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "second_fold",
+      "variant": "anchor",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "repeat": 0
+    }
+  ]
+}

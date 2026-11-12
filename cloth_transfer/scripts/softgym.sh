@@ -24,7 +24,7 @@ if [ "$operation" = help ]; then
     printf '%s\n' 'Usage: bash scripts/softgym.sh {fetch|env|build|demo [options]|probe [options]}'
     exit 0
 fi
-case "$operation" in env|build|demo|probe) ;; *) printf 'Unknown operation: %s\n' "$operation" >&2; exit 2 ;; esac
+case "$operation" in env|build|demo|probe|task) ;; *) printf 'Unknown operation: %s\n' "$operation" >&2; exit 2 ;; esac
 if [ "$(uname -s)" != Linux ] || [ "$(uname -m)" != x86_64 ]; then
     printf '%s\n' 'SoftGym needs Linux x86_64/NVIDIA. Use the local geometry preview on this host.' >&2
     exit 2
@@ -50,6 +50,8 @@ if [ "$operation" = build ]; then
     cd "$PYFLEXROOT/bindings/build"
     cmake -DPYBIND11_PYTHON_VERSION=3.6 -DPYTHON_EXECUTABLE="$(command -v python)" ..
     make -j "${BUILD_JOBS:-2}"
+elif [ "$operation" = task ]; then
+    python "$project_root/scripts/task_episode.py" "$@"
 elif [ "$operation" = probe ]; then
     python "$project_root/scripts/probe_smoke.py" "$@"
 else

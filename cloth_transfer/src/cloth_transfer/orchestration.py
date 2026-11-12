@@ -162,7 +162,7 @@ class Remote:
     def download(self, job_id, destination, prefix="material-screen"):
         if not re.fullmatch(r"\d+", job_id):
             raise ValueError("Invalid Slurm job ID.")
-        if prefix not in ("material-screen", "fold-pilot"):
+        if prefix not in ("material-screen", "fold-pilot", "task-screen"):
             raise ValueError("Unsupported artifact prefix.")
         command = 'set -e; tar -C "$HOME/scratch/cloth-transfer/runs" -czf - ' + prefix + '-' + job_id
         with destination.open("wb") as output:
@@ -187,6 +187,13 @@ def check_revision(ledger, revision, plan_path):
     return json.loads(git("show", revision + ":" + plan_path))
 
 
+def parallel_job_names(ledger):
+    if ledger.get("id") != "task-screen-v1" or not ledger.get("parallel_after_smoke"):
+        return set()
+    return {entry["token"] for entry in ledger["batches"]
+            if entry.get("kind") == "task_screen" and str(entry.get("job_id", "")).isdigit()}
+
+
 def preflight(ledger, remote):
     if git("status", "--porcelain"):
         raise ValueError("Local checkout is dirty; commit reviewed changes first.")
@@ -201,7 +208,8 @@ test -f "$HOME/scratch/cloth-transfer/containers/softgym-candidate.sif"
 hostname
 squeue -h -u "$USER" -o '%j|%i|%T'
 ''')
-    if any(line.startswith("cloth-") for line in output.splitlines()):
+    allowed = parallel_job_names(ledger)
+    if any(line.startswith("cloth-") and line.split("|")[0] not in allowed for line in output.splitlines()):
         raise ValueError("Another cloth job is pending/running; wait before submitting.")
     return output
 
@@ -209,6 +217,26 @@ squeue -h -u "$USER" -o '%j|%i|%T'
 def submission_script(ledger, entry):
     script_name = "oscar_material_screen.sbatch"
     extra_environment = ""
+    walltime = "00:10:00"
+    queue_guard = '''if squeue -h -u "$USER" -o '%j' | grep -q '^cloth-'; then
+    echo "Another cloth job is pending/running; submission paused." >&2
+    exit 4
+fi
+'''
+    allowed = parallel_job_names(ledger)
+    if entry.get("kind") == "task_screen" and allowed:
+        queue_guard = '''while IFS= read -r active; do
+    case "$active" in
+        ''' + "|".join(shlex.quote(name) for name in sorted(allowed)) + ''') ;;
+        cloth-*) echo "Unrelated cloth job is active; submission paused." >&2; exit 4 ;;
+    esac
+done < <(squeue -h -u "$USER" -o '%j')
+'''
+    if entry.get("kind") == "task_screen":
+        if entry.get("reserved_gpu_minutes") != 20 or entry.get("memory_gib") != 32:
+            raise ValueError("Task screen resources must match the bounded plan.")
+        script_name = "oscar_task_screen.sbatch"
+        walltime = "00:20:00"
     if entry.get("kind") == "fold":
         if entry["repeat"] not in (0, 1):
             raise ValueError("Only two approved folding repeats.")
@@ -225,10 +253,7 @@ if ! mkdir "$attempt"; then
     echo "Existing submission intent without acknowledgement; reconcile, do not resubmit." >&2
     exit 3
 fi
-if squeue -h -u "$USER" -o '%j' | grep -q '^cloth-'; then
-    echo "Another cloth job is pending/running; submission paused." >&2
-    exit 4
-fi
+''' + queue_guard + '''
 test -z "$(git -C "$repo" status --porcelain)"
 GIT_TERMINAL_PROMPT=0 git -C "$repo" -c credential.helper='cache --timeout=3600' fetch origin
 revision=''' + shlex.quote(entry["commit"]) + '''
@@ -240,7 +265,7 @@ mkdir -p "$snapshot/cloth_transfer/external"
 ln -s "$repo/cloth_transfer/external/softgym" "$snapshot/cloth_transfer/external/softgym"
 export CLOTH_PROJECT_ROOT="$snapshot/cloth_transfer"
 ''' + extra_environment + '''
-job=$(sbatch --parsable --job-name="$token" --time=00:10:00 --gres=gpu:1 --mem=32G --cpus-per-task=4 \
+job=$(sbatch --parsable --job-name="$token" --time=''' + walltime + ''' --gres=gpu:1 --mem=32G --cpus-per-task=4 \
     --output="$attempt/slurm-%j.log" "$CLOTH_PROJECT_ROOT/scripts/''' + script_name + '''" \
     "$snapshot/"''' + shlex.quote(entry["plan_path"]) + ''')
 job="${job%%;*}"

@@ -40,3 +40,8 @@
   two 10-minute single-GPU jobs with 32 GiB each. No automatic retries or expansion.
   Keep physics/scoring fixed, preserve earlier campaigns, inspect rendered outputs,
   and apply the predeclared practical-gain/repeat-variation criterion before training.
+- Aaron approved task-screen-v1: up to six single-GPU jobs, twenty minutes each,
+  32 GiB RAM, and at most 300 episodes including failures; no training. Validate
+  and visually review the smoke batch first, then queue independent frozen-plan
+  batches together. Preserve all locks, budgets, provenance and duplicate checks.
+  No automatic retries or changes to the simulator; review failures explicitly.

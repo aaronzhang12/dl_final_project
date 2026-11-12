@@ -1,0 +1,165 @@
+"""Explicitly bounded task exploration, isolated from previous campaigns."""
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from cloth_transfer import orchestration as operations
+from cloth_transfer.control.task_screen import batch_plan, settings_for
+from cloth_transfer.analysis.task_review import write_task_review
+
+CAMPAIGN = "task-screen-v1"
+BATCHES = ("smoke", "screen_a", "screen_b", "repeat_a", "repeat_b")
+
+
+def reserve(ledger, batch):
+    entries = ledger["batches"]
+    plan = {"batch": batch, "cases": batch_plan(batch)}
+    if len(entries) >= ledger["budget"]["jobs"] or sum(entry["episodes"] for entry in entries) + len(plan["cases"]) > 300:
+        raise ValueError("Task screen budget exhausted")
+    if any(entry["batch"] == batch for entry in entries):
+        raise ValueError("Duplicate batch; resume rather than resubmit")
+    if entries:
+        smoke = entries[0]
+        if smoke["state"] != "COLLECTED" or not smoke.get("reviewed"):
+            raise ValueError("Collect and visually review smoke before queueing the grid")
+        if any(entry["state"] in ("SUBMISSION_UNKNOWN", "REVIEW_REQUIRED") for entry in entries):
+            raise ValueError("Resolve unknown submissions or failures first")
+        if not ledger.get("parallel_after_smoke") and (entries[-1]["state"] != "COLLECTED" or not entries[-1].get("reviewed")):
+            raise ValueError("Collect and visually review previous batch first")
+    if batch != BATCHES[len(entries)]:
+        raise ValueError("Run the predefined batches in order")
+    entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
+             "batch": batch, "commit": ledger["approved_code"], "plan": plan,
+             "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
+             "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
+             "reserved_gpu_minutes": 20, "memory_gib": 32, "created_at": operations.timestamp(),
+             "state": "SUBMISSION_UNKNOWN"}
+    entries.append(entry)
+    return entry
+
+
+def audit(root, entry):
+    if (root / "checkout.txt").read_text().strip() != entry["commit"] or (root / "working-tree.patch").read_text().strip():
+        raise ValueError("Snapshot provenance mismatch")
+    lock = json.loads((ROOT / "containers/softgym.lock.json").read_text())
+    if (root / "container.sha256").read_text().split()[0] != lock["verified_sif_sha256"]:
+        raise ValueError("Container mismatch")
+    screen = root / "screen"
+    if json.loads((screen / "plan.json").read_text()) != entry["plan"]:
+        raise ValueError("Plan mismatch")
+    rows = json.loads((screen / "summary.json").read_text())
+    expected = entry["plan"]["cases"]
+    if len(rows) != len(expected):
+        raise ValueError("Incomplete batch")
+    base = json.loads((ROOT / "configs/probe_visual.json").read_text())
+    for row, case in zip(rows, expected):
+        if any(row[key] != case[key] for key in ("task", "variant", "material", "repeat")):
+            raise ValueError("Cell mismatch")
+        episode = (screen / row["episode"]).resolve()
+        if screen.resolve() not in episode.parents:
+            raise ValueError("Unsafe episode path")
+        if not row["valid"]:
+            continue
+        record = json.loads((episode / "manifest.json").read_text())
+        if record["task_config"] != case or record["settings"] != settings_for(base, case):
+            raise ValueError("Configuration mismatch")
+        if record["softgym_commit"] != lock["commit"] or not record["released"] or not record["valid"]:
+            raise ValueError("Runtime provenance/release mismatch")
+        if record["metrics"] != row["metrics"]:
+            raise ValueError("Metric summary mismatch")
+        for frame in record["frames"]:
+            path = (episode / frame["path"]).resolve()
+            if episode not in path.parents or not path.is_file():
+                raise ValueError("Missing or unsafe frame")
+
+
+def collect(remote, directory, entry):
+    root = directory / "roots" / entry["token"]
+    root.parent.mkdir(exist_ok=True)
+    if not root.exists():
+        stage = directory / (entry["token"] + ".partial")
+        stage.mkdir(exist_ok=True)
+        archive = stage / "download.tar.gz"
+        remote.download(entry["job_id"], archive, prefix="task-screen")
+        operations.safe_extract(archive, stage)
+        (stage / ("task-screen-" + entry["job_id"])).rename(root)
+    entry["slurm_state"] = entry["state"]
+    try:
+        if entry["slurm_state"] != "COMPLETED":
+            raise ValueError("Allocation did not complete")
+        audit(root, entry)
+        entry["state"] = "COLLECTED"
+    except (OSError, ValueError, KeyError) as error:
+        entry.update(state="REVIEW_REQUIRED", error=str(error))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report"))
+    parser.add_argument("--batch", choices=BATCHES)
+    parser.add_argument("--approved-by")
+    parser.add_argument("--evidence")
+    parser.add_argument("--jobs", type=int, choices=(3, 6), default=6)
+    args = parser.parse_args()
+    directory = ROOT / "runs/campaigns" / CAMPAIGN
+    path = directory / "ledger.json"
+    with operations.exclusive(ROOT / "runs/campaigns/.lock"):
+        if args.operation == "init":
+            if path.exists() or not args.approved_by or operations.git("status", "--porcelain"):
+                raise ValueError("Fresh campaign, explicit human approval, clean committed code required")
+            ledger = {"id": CAMPAIGN, "approved_by": args.approved_by,
+                      "approved_code": operations.git("rev-parse", "HEAD"), "host": "oscar-login009",
+                      "batches": [], "parallel_after_smoke": True,
+                      "budget": {"jobs": args.jobs, "minutes_per_job": 20, "episodes": 300,
+                                                 "gpus_per_job": 1, "memory_gib": 32}}
+            directory.mkdir(parents=True, exist_ok=True)
+            operations.atomic_json(path, ledger)
+            return
+        ledger = json.loads(path.read_text())
+        remote = operations.Remote(ledger["host"])
+        try:
+            if args.operation == "submit":
+                if operations.git("rev-parse", "HEAD") != ledger["approved_code"]:
+                    raise ValueError("Frozen execution commit changed")
+                operations.preflight(ledger, remote)
+                entry = reserve(ledger, args.batch)
+                stored = json.loads((operations.REPOSITORY / entry["plan_path"]).read_text())
+                if stored != entry["plan"]:
+                    raise ValueError("Committed plan differs")
+                operations.atomic_json(path, ledger)
+                response = remote.run(operations.submission_script(ledger, entry))
+                job = response.splitlines()[-1] if response else ""
+                if not job.isdigit():
+                    raise ValueError("Ambiguous submission; resume, never resubmit")
+                entry.update(job_id=job, state="SUBMITTED")
+                print("Submitted task job " + job, flush=True)
+            elif args.operation == "review":
+                if not args.evidence or not ledger["batches"] or ledger["batches"][-1]["state"] != "COLLECTED":
+                    raise ValueError("Collect and inspect renders, then provide evidence")
+                ledger["batches"][-1]["reviewed"] = {"at": operations.timestamp(), "evidence": args.evidence}
+            elif args.operation in ("resume", "status"):
+                while True:
+                    for entry in ledger["batches"]:
+                        if entry["state"] in ("COLLECTED", "REVIEW_REQUIRED"):
+                            continue
+                        operations.poll(remote, entry)
+                        if args.operation == "resume" and entry["state"] in operations.TERMINAL:
+                            collect(remote, directory, entry)
+                    operations.atomic_json(path, ledger)
+                    write_task_review(directory, ledger)
+                    print([(entry.get("job_id"), entry["state"]) for entry in ledger["batches"]], flush=True)
+                    if args.operation == "status" or all(entry["state"] in ("COLLECTED", "REVIEW_REQUIRED", "SUBMISSION_UNKNOWN") for entry in ledger["batches"]):
+                        break
+                    time.sleep(60)
+        finally:
+            operations.atomic_json(path, ledger)
+            write_task_review(directory, ledger)
+
+
+if __name__ == "__main__":
+    main()
