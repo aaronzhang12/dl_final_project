@@ -23,12 +23,16 @@ def package(directory, output):
     prefix, remainder = page.split(marker, 1)
     raw, suffix = remainder.split("</script>", 1)
     data = json.loads(raw)
+    layfold = "laydown_fold" in data["comparison"]["tasks"]
+    selection = {"laydown_fold": {"firm": ("center_mid", "retreat_low", "center_high"),
+                                  "both_soft": ("center_mid", "center_low", "center_high")}} if layfold else SELECTION
+    expected_clips = 6 if layfold else 28
     selected = []
     files = set()
     for clip in data["clips"]:
         if clip["smoke"] or clip["repeat"] != "0":
             continue
-        if clip["variant"] not in SELECTION.get(clip["task"], {}).get(clip["material"], ()):
+        if clip["variant"] not in selection.get(clip["task"], {}).get(clip["material"], ()):
             continue
         frames = clip["frames"]
         indices = set(range(0, len(frames), 2)) | {len(frames) - 1}
@@ -45,12 +49,13 @@ def package(directory, output):
                 raise ValueError("Missing or invalid frame")
             files.add(path)
         selected.append(clip)
-    if len(selected) != 28:
-        raise ValueError("Expected all 28 explicitly selected clips, found " + str(len(selected)))
+    if len(selected) != expected_clips:
+        raise ValueError("Expected {} selected clips, found {}".format(expected_clips, len(selected)))
     data["clips"] = selected
     data["comparison"]["notice"] = (
-        "CURATED TEAMMATE PREVIEW: 28 selected repeat-0 clips, approximately 10 displayed frames/s. "
-        "Candidate comparison tables retain the FULL two-repeat grid, not just these selected clips. "
+        "CURATED TEAMMATE PREVIEW: {} selected repeat-0 clips, approximately 10 displayed frames/s. ".format(expected_clips) +
+        ("Only ONE repeat exists for this feasibility pilot. " if layfold else "Two repeats collected. ") +
+        "Candidate comparison tables retain the FULL collected grid, not just these selected clips. "
         "The full gallery contains all four materials and all variants/repeats. "
         "No physics or experimental sampling was changed for this preview. " + data["comparison"]["notice"])
     encoded = json.dumps(data, ensure_ascii=True, allow_nan=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
@@ -58,7 +63,7 @@ def package(directory, output):
     (directory / "highlights.html").write_text(page)
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
         archive.writestr("START_HERE.html", page)
-        archive.writestr("README.txt", "Extract the WHOLE ZIP, then open START_HERE.html in a desktop browser. No installation, login, or server needed. Choose task/material, Play, or Final frames. Click an image for full resolution. Full setup shows preparation; Task motion synchronizes the candidate actions. This is a curated 28-clip preview; score tables use all grid variants and both repeats. Simulation-only, not learned-policy or held-out results.\n")
+        archive.writestr("README.txt", "Extract the WHOLE ZIP, then open START_HERE.html in a desktop browser. No installation, login, or server needed. Choose task/material, Play, or Final frames. Click an image for full resolution. Full setup shows preparation; Task motion synchronizes actions. This is a curated preview; score tables use the full collected grid. Check the page notice for the number of repeats. Simulation-only, not learned-policy or held-out results.\n")
         for path in sorted(files):
             archive.write(path, path.relative_to(directory).as_posix())
     with zipfile.ZipFile(output) as archive:
