@@ -98,7 +98,13 @@ def main():
                     raise ValueError('Frozen executable commit changed')
                 ops.preflight(ledger,remote)
                 if args.stage=='learning':
-                    remote.run('test -x "$HOME/envs/cloth-transfer-learn-v1/bin/python"\ntest -f "$HOME/scratch/cloth-transfer/learning-v1/dinov2_vits14.pth"')
+                    remote.run('''
+module load python/3.11.11-5e66
+test -x "$HOME/envs/cloth-transfer-learn-py311/bin/python"
+test -f "$HOME/scratch/cloth-transfer/learning-v1/dinov2_vits14.pth"
+cd "$HOME/scratch/cloth-transfer/learning-v1/dinov2"
+XFORMERS_DISABLED=1 PYTHONDONTWRITEBYTECODE=1 "$HOME/envs/cloth-transfer-learn-py311/bin/python" -c 'from dinov2.models.vision_transformer import DinoVisionTransformer; print(DinoVisionTransformer.__name__)'
+''')
                 entry=reserve(ledger,args.stage)
                 ops.atomic_json(path,ledger)
                 response=remote.run(ops.submission_script(ledger,entry))

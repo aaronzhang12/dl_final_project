@@ -149,3 +149,14 @@ The separate ledger permits one attempt per stage. A failed Stage A non-collapse
 gate is recorded as skipped GRU for that seed; the already-planned image and pooled
 controls still run. Other payload failures stop the allocation. No automatic
 training retries, new seeds, changed physics, or extra jobs are allowed.
+
+## First execution and prepared compatibility repair
+
+Probe job9016746 completed8/8; learning job9017010 failed before extraction
+because the pinned DINO model implementation uses Python3.10+ annotation syntax.
+The original Python3.9 hub-only import check did not catch its lazy model import.
+See `results/learning-v1.md`. Prepared runtime now uses Python3.11.11 via Oscar
+module `python/3.11.11-5e66` and a separate `cloth-transfer-learn-py311` environment.
+The preflight imports the actual vision-transformer module without constructing
+a model. GPU forward validation still belongs inside an approved allocation.
+No retry has been approved; the original two-job ledger remains exhausted.

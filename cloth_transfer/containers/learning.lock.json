@@ -6,8 +6,10 @@
   "checkpoint_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
   "fold_commit": "c68f3156fdbf8004f6acfa0234242c0011653ca1",
   "fold_summary_sha256": "b920efd0a98f569bad608ee6af22cb5dcfa2989fce006af5a4e728cd95722675",
-  "python": "3.9.21",
+  "python": "3.11.11",
   "torch": "2.5.1+cu124",
   "numpy": "1.26.4",
-  "pillow": "11.0.0"
+  "pillow": "11.0.0",
+  "python_module": "python/3.11.11-5e66",
+  "environment": "cloth-transfer-learn-py311"
 }

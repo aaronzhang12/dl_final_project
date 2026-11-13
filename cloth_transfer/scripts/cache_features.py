@@ -23,6 +23,8 @@ def main():
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--allow-draft", action="store_true")
     args = parser.parse_args()
+    if sys.version_info < (3, 10):
+        parser.error("Pinned DINOv2 requires Python >=3.10; use the Python 3.11 learning environment.")
     import numpy as np
     import torch
     from cloth_transfer.data.features import PREPROCESSING, appearance, cache_key, encode_clip, file_hash

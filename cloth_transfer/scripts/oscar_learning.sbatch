@@ -20,6 +20,7 @@ if [[ "$CLOTH_LEARNING_STAGE" == probes ]]; then
     bash "$CLOTH_PROJECT_ROOT/scripts/oscar_runtime.sh" exec python \
         "$CLOTH_PROJECT_ROOT/scripts/material_screen.py" --plan "$1" --output "$output_root/screen"
 else
-    "$HOME/envs/cloth-transfer-learn-v1/bin/python" "$CLOTH_PROJECT_ROOT/scripts/run_learning_comparison.py" \
+    module load python/3.11.11-5e66
+    "$HOME/envs/cloth-transfer-learn-py311/bin/python" "$CLOTH_PROJECT_ROOT/scripts/run_learning_comparison.py" \
         --probe-job "$CLOTH_PROBE_JOB" --output "$output_root"
 fi
