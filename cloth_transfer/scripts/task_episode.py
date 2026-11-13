@@ -24,7 +24,7 @@ def main():
     lock = verify_source()
     import numpy as np
     import pyflex
-    from PIL import Image
+    from PIL import Image, ImageDraw
     from cloth_transfer.sim.softgym_adapter import DemoClothEnv
     from cloth_transfer.sim.task_metrics import measure_task
 
@@ -45,10 +45,41 @@ def main():
         moving = [corners[0], corners[2]]
         stationary = [corners[1], corners[3]]
         task = case["task"]
+        primary_camera = dict(environment.camera_params["default_camera"])
+        diagnostic_cameras = {
+            "top": {"pos": [0.0, 0.8, 0.0], "angle": [0.0, -np.pi / 2, 0.0], "width": 480, "height": 480},
+            "side": {"pos": [0.0, 0.33, 0.8], "angle": [0.0, -0.2, 0.0], "width": 480, "height": 480}}
+        if task == "laydown_fold":
+            record["diagnostic_cameras"] = diagnostic_cameras
 
         def capture(phase):
             frame = "frames/{:05d}.png".format(step)
-            Image.fromarray(environment.get_image(480, 480)).save(str(args.output / frame))
+            if task == "laydown_fold":
+                canvas = Image.new("RGB", (960, 660), "white")
+                drawing = ImageDraw.Draw(canvas)
+                for column, view in enumerate(("top", "side")):
+                    environment.update_camera("default_camera", diagnostic_cameras[view])
+                    canvas.paste(Image.fromarray(environment.get_image(480, 480)), (column * 480, 30))
+                    drawing.text((column * 480 + 10, 8), "{} VIEW | {} | t={:.2f}s".format(view.upper(), phase, step * .01), fill="black")
+                environment.update_camera("default_camera", primary_camera)
+                drawing.text((330, 535), "COMMAND SCHEMATIC (not measured cloth)", fill="black")
+                drawing.text((330, 555), "Orange: laydown | Blue: fold-over | Dot: picker command", fill="black")
+                drawing.text((330, 575), "Gray: intended supported/folded footprint in x", fill="black")
+                drawing.text((330, 595), "No intermediate reset, contact gate, or cloth-state replanning", fill="black")
+                project = lambda point: (int(150 + point[0] * 600), int(645 - point[1] * 300))
+                drawing.rectangle([project([0, .015, 0]), project([float(canonical[:, 0].max()), 0, 0])], fill="#dddddd")
+                planned = record.get("planned_path", [])
+                for segment in ("laydown", "fold_over"):
+                    points = [project(targets[0]) for label, targets in planned if label == segment]
+                    if len(points) > 1:
+                        drawing.line(points, fill="#da7a15" if segment == "laydown" else "#2867bb", width=2)
+                current = project(environment.picker_positions()[0])
+                drawing.ellipse([current[0]-3, current[1]-3, current[0]+3, current[1]+3], fill="black")
+                drawing.text((12, 517), "y (height)", fill="black")
+                drawing.text((260, 640), "x", fill="black")
+                canvas.save(str(args.output / frame))
+            else:
+                Image.fromarray(environment.get_image(480, 480)).save(str(args.output / frame))
             record["frames"].append({"path": frame, "time": round(step * 0.01, 6), "phase": phase})
 
         def execute(targets, grip, phase):
@@ -122,10 +153,10 @@ def main():
             moving = [dimx * (dimz // 2), dimx * (dimz // 2) + dimx - 1]
         acquire(moving, "initial_grasp")
 
-        if task.startswith("hanging_"):
+        if task.startswith("hanging_") or task == "laydown_fold":
             target = environment.picker_positions().copy()
             target[:, 1] = case["hang_height"]
-            if task == "hanging_laydown":
+            if task in ("hanging_laydown", "laydown_fold"):
                 target[:, 0] = canonical[stationary, 0]
             move(target, 2.0, phase="setup_lift")
             for index in range(100):
@@ -145,7 +176,6 @@ def main():
                                     caveat="Point pickers grasp one particle each, NOT both layers. First-fold state depends on material.")
         task_initial = environment.particles().copy()
         record["task_start_time"] = step * 0.01
-        capture("task_start")
         ends = canonical[stationary].copy()
         if task == "hanging_laydown":
             ends = canonical[moving].copy()
@@ -156,8 +186,27 @@ def main():
                                 canonical_width=float(np.ptp(canonical[:, 0])),
                                 camera_position=settings["camera_position"], dt_seconds=0.01,
                                 setup_seconds=step * 0.01)
-        move(ends, case["duration"], case["arc"], case["forward"],
-             axis=2 if task == "second_fold" else 0)
+        if task == "laydown_fold":
+            from cloth_transfer.control.layfold import layfold_path
+            planned = layfold_path(environment.picker_positions().tolist(), ends.tolist(), case)
+            record["planned_path"] = planned
+            record["phase_boundaries"] = []
+            capture("task_start")
+            grid = np.arange(dimx * dimz).reshape(dimz, dimx)
+            for index, (phase, targets) in enumerate(planned):
+                execute(targets, True, phase)
+                if index == len(planned)-1 or planned[index+1][0] != phase:
+                    positions = environment.particles()
+                    record["phase_boundaries"].append({"phase": phase, "time": step * .01,
+                        "stationary_near_table_fraction": float(np.mean(positions[grid[:, dimx//2:].flatten(), 1] <= .015)),
+                        "moving_near_table_fraction": float(np.mean(positions[grid[:, :dimx//2].flatten(), 1] <= .015)),
+                        "free_edge_positions": positions[stationary].tolist(),
+                        "note": "Diagnostic only; no threshold gates or alters execution."})
+                    capture(phase + "_end")
+        else:
+            capture("task_start")
+            move(ends, case["duration"], case["arc"], case["forward"],
+                 axis=2 if task == "second_fold" else 0)
         execute(environment.picker_positions(), False, "release")
         record["released"] = all(value is None for value in environment.action_tool.picked_particles)
         record["release_time"] = step * 0.01

@@ -19,8 +19,10 @@ BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_
 def reserve(ledger, batch):
     entries = ledger["batches"]
     plan = {"batch": batch, "cases": batch_plan(batch)}
-    if len(entries) >= ledger["budget"]["jobs"] or sum(entry["episodes"] for entry in entries) + len(plan["cases"]) > 300:
+    if len(entries) >= ledger["budget"]["jobs"] or sum(entry["episodes"] for entry in entries) + len(plan["cases"]) > ledger["budget"].get("episodes", 300):
         raise ValueError("Task screen budget exhausted")
+    if ledger["id"] == "layfold-v1" and (entries or batch != "layfold"):
+        raise ValueError("Layfold approval is one allocation / 24 episodes, without retries")
     if any(entry["batch"] == batch for entry in entries):
         raise ValueError("Duplicate batch; resume rather than resubmit")
     if entries:
@@ -32,6 +34,8 @@ def reserve(ledger, batch):
         if not ledger.get("parallel_after_smoke") and (entries[-1]["state"] != "COLLECTED" or not entries[-1].get("reviewed")):
             raise ValueError("Collect and visually review previous batch first")
     order = BATCHES if ledger.get("camera_revision") else tuple(name for name in BATCHES if name != "smoke_camera")
+    if ledger["id"] == "layfold-v1":
+        order = ("layfold",)
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
@@ -76,6 +80,14 @@ def audit(root, entry):
             raise ValueError("Runtime provenance/release mismatch")
         if record["metrics"] != row["metrics"]:
             raise ValueError("Metric summary mismatch")
+        if case["task"] == "laydown_fold":
+            executed = [command for command in record["commands"] if command["phase"] in ("laydown", "fold_over")]
+            if [(command["phase"], command["targets"]) for command in executed] != [tuple(item) for item in record["planned_path"]]:
+                raise ValueError("Executed two-phase path differs from the precomputed plan")
+            if not all(command["grip"] for command in executed) or len(record["phase_boundaries"]) != 2:
+                raise ValueError("Laydown/fold must remain grasped and execute both phases")
+            if any(grasp["expected"] != grasp["actual"] for grasp in record["grasps"]):
+                raise ValueError("Incorrect corner grasp")
         for frame in record["frames"]:
             path = (episode / frame["path"]).resolve()
             if episode not in path.parents or not path.is_file():
@@ -105,21 +117,23 @@ def collect(remote, directory, entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
-    parser.add_argument("--batch", choices=BATCHES)
+    parser.add_argument("--batch", choices=BATCHES + ("layfold",))
+    parser.add_argument("--campaign", choices=(CAMPAIGN, "layfold-v1"), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")
     parser.add_argument("--jobs", type=int, choices=(3, 6), default=6)
     args = parser.parse_args()
-    directory = ROOT / "runs/campaigns" / CAMPAIGN
+    directory = ROOT / "runs/campaigns" / args.campaign
     path = directory / "ledger.json"
     with operations.exclusive(ROOT / "runs/campaigns/.lock"):
         if args.operation == "init":
             if path.exists() or not args.approved_by or operations.git("status", "--porcelain"):
                 raise ValueError("Fresh campaign, explicit human approval, clean committed code required")
-            ledger = {"id": CAMPAIGN, "approved_by": args.approved_by,
+            ledger = {"id": args.campaign, "approved_by": args.approved_by,
                       "approved_code": operations.git("rev-parse", "HEAD"), "host": "oscar-login009",
-                      "batches": [], "parallel_after_smoke": True,
-                      "budget": {"jobs": args.jobs, "minutes_per_job": 20, "episodes": 300,
+                      "batches": [], "parallel_after_smoke": args.campaign == CAMPAIGN,
+                      "budget": {"jobs": 1 if args.campaign == "layfold-v1" else args.jobs,
+                                 "minutes_per_job": 20, "episodes": 24 if args.campaign == "layfold-v1" else 300,
                                                  "gpus_per_job": 1, "memory_gib": 32}}
             directory.mkdir(parents=True, exist_ok=True)
             operations.atomic_json(path, ledger)
@@ -128,7 +142,7 @@ def main():
         remote = operations.Remote(ledger["host"])
         try:
             if args.operation == "revise-camera":
-                if ledger.get("camera_revision") or len(ledger["batches"]) != 1 or not args.evidence:
+                if ledger["id"] != CAMPAIGN or ledger.get("camera_revision") or len(ledger["batches"]) != 1 or not args.evidence:
                     raise ValueError("One documented camera correction after the first smoke only")
                 previous = ledger["batches"][0]
                 if previous["state"] != "COLLECTED" or not previous.get("reviewed") or operations.git("status", "--porcelain"):

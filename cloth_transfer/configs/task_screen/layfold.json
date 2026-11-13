@@ -1,0 +1,509 @@
+{
+  "batch": "layfold",
+  "cases": [
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_mid",
+      "duration": 3.0,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.1,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_low",
+      "duration": 3.0,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.22,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_high",
+      "duration": 3.0,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": -0.04,
+      "transition_height": 0.12,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "retreat_low",
+      "duration": 3.0,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.18,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "tall_fold",
+      "duration": 3.0,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 0.8,
+      "fold_duration": 0.8,
+      "variant": "faster",
+      "duration": 1.6,
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_mid",
+      "duration": 3.0,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.1,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_low",
+      "duration": 3.0,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.22,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_high",
+      "duration": 3.0,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": -0.04,
+      "transition_height": 0.12,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "retreat_low",
+      "duration": 3.0,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.18,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "tall_fold",
+      "duration": 3.0,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 0.8,
+      "fold_duration": 0.8,
+      "variant": "faster",
+      "duration": 1.6,
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_mid",
+      "duration": 3.0,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.1,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_low",
+      "duration": 3.0,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.22,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_high",
+      "duration": 3.0,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": -0.04,
+      "transition_height": 0.12,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "retreat_low",
+      "duration": 3.0,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.18,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "tall_fold",
+      "duration": 3.0,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 0.8,
+      "fold_duration": 0.8,
+      "variant": "faster",
+      "duration": 1.6,
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_mid",
+      "duration": 3.0,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.1,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_low",
+      "duration": 3.0,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.22,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "center_high",
+      "duration": 3.0,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": -0.04,
+      "transition_height": 0.12,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "retreat_low",
+      "duration": 3.0,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.18,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 1.5,
+      "fold_duration": 1.5,
+      "variant": "tall_fold",
+      "duration": 3.0,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    },
+    {
+      "task": "laydown_fold",
+      "hang_height": 0.35,
+      "release_height": 0.0,
+      "settle_seconds": 1.5,
+      "forward": 0.0,
+      "arc": 0.08,
+      "transition_x": 0.0,
+      "transition_height": 0.16,
+      "lay_duration": 0.8,
+      "fold_duration": 0.8,
+      "variant": "faster",
+      "duration": 1.6,
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0
+    }
+  ]
+}

@@ -36,6 +36,10 @@ def variants(task):
 
 
 def batch_plan(batch):
+    if batch == "layfold":
+        from cloth_transfer.control.layfold import layfold_variants
+        return [dict(variant, material=material, stiffness=stiffness, repeat=0)
+                for material, stiffness in MATERIALS.items() for variant in layfold_variants()]
     if batch in ("smoke", "smoke_camera"):
         return [dict(variants(task)[0], material="firm", stiffness=MATERIALS["firm"], repeat=0) for task in TASKS]
     allowed = {"screen_a": (TASKS[:4], 0), "screen_b": (TASKS[4:], 0),

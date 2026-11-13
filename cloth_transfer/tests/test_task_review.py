@@ -69,7 +69,7 @@ class TaskReviewTests(unittest.TestCase):
         self.write(self.rows() + self.rows('hanging_laydown'))
         payload = self.payload()
         self.assertEqual(payload['initial_task'], 'hanging_laydown')
-        self.assertEqual(len(payload['task_descriptions']), 7)
+        self.assertEqual(len(payload['task_descriptions']), 8)
         self.assertIn("$('task').value=data.initial_task", (self.root / 'index.html').read_text())
 
     def test_null_error_does_not_create_spurious_warning(self):
@@ -252,7 +252,7 @@ class TaskReviewTests(unittest.TestCase):
         page = (self.root / 'index.html').read_text()
         self.assertNotIn('</script><img', page)
         descriptions = self.payload()['task_descriptions']
-        self.assertEqual(len(descriptions), 7)
+        self.assertEqual(len(descriptions), 8)
         self.assertIn('ONE-PARTICLE', descriptions['second_fold']['setup'])
         self.assertIn('NOT a multilayer', descriptions['second_fold']['caveats'])
         self.assertIn('before the drop', descriptions['raised_release']['setup'])
@@ -321,7 +321,7 @@ const pool=[smoke,regular].filter(c=>c.material==='soft');
 assert.deepEqual(visibleClips(pool,true),[regular]);
 const text=cardText({duration:.7,arc:.18,forward:0,release_height:.04,
 stretch:.8,bend:1,shear:.9,corner_error_over_width:.05,footprint_iou:.75}).join('\n');
-assert(text.includes('forward 0 m'));assert(text.includes('Duration 0.7 s'));
+assert(text.includes('forward 0 units'));assert(text.includes('Duration 0.7 s'));
 assert(text.includes('Corner error / width 0.05'));assert(text.includes('footprint IoU 0.75'));
 assert(cardText({}).join(' ').includes('unavailable'));
 """

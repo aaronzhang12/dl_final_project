@@ -45,3 +45,8 @@
   and visually review the smoke batch first, then queue independent frozen-plan
   batches together. Preserve all locks, budgets, provenance and duplicate checks.
   No automatic retries or changes to the simulator; review failures explicitly.
+- Aaron authorized implementing/submitting layfold-v1: one 20-minute single-GPU
+  job, 32 GiB RAM, four CPUs, 24 episodes (four calibration materials x six paths).
+  Use the task campaign runner with a separate ledger. Precompute both motion
+  phases; no intermediate resets, contact gates, or cloth-feedback replanning.
+  Record top/side views and phase/contact diagnostics; no training or retries.
