@@ -1,7 +1,8 @@
 # A simple fixed-pickup folding check
 
 **Aaron approved the single-allocation budget below.**
-No simulation or training has been launched by preparing these files.
+Completed job9020089:32/32 valid,12m42s. No training.
+See [the results and visual-review report](../results/layfold-v3.md).
 
 Task: execute the same pickup, hold the cloth hanging, then lay it down folded.
 Every case uses the existing .42 gripper height, two-second pickup and one-second
