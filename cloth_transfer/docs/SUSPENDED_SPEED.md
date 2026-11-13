@@ -1,7 +1,7 @@
 # Final suspended-fold speed check
 
-Prepared; **one new allocation budget awaits Aaron's explicit approval**.
-No simulation, training, or ledger initialization has occurred.
+Aaron explicitly approved this budget with “let's run it” on 2026-11-13.
+Submission and collection are tracked in the separate layfold-speed-v1 ledger.
 
 Question: does a tighter, shared motion deadline make material-dependent path
 selection materially better than one shared path? This is the final bounded
@@ -19,11 +19,11 @@ motion. Timestep remains .01. The unchanged3s cases provide same-job controls.
 Whole-cloth clearance at task start must exceed .015 as in layfold-v3. No contact
 feedback, intermediate resets or replanning.
 
-Proposed budget: **one20-minute single-GPU job,32GiB/four CPUs,48 episodes**:
+Approved budget: **one20-minute single-GPU job,32GiB/four CPUs,48 episodes**:
 four calibration materials x two paths x three speeds x two repeats. No retries,
 training or automatic allocation expansion. Stop if the cap is insufficient.
 Runner: `oscar_task_campaign.py --campaign layfold-speed-v1`, batch
-`suspended_speed`. Use only after budget approval.
+`suspended_speed`.
 
 ## Decision rule frozen before results
 

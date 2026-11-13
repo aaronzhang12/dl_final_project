@@ -74,3 +74,9 @@
   vary only horizontal landing position and transition height. Use the task
   campaign runner and separate ledger; verify whole-cloth start clearance and
   review rendered comparisons. No training, retries, or automatic expansion.
+
+- Aaron approved layfold-speed-v1: one 20-minute single-GPU allocation,
+  32 GiB RAM/four CPUs, 48 episodes (four calibration materials x two fixed
+  low paths x three durations x two repeats). Use the task campaign runner,
+  preserve the frozen per-deadline decision rule in SUSPENDED_SPEED.md, and
+  review actual renders. No training, retries, or automatic budget expansion.
