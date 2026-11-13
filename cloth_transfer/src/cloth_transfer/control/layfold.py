@@ -68,3 +68,12 @@ def suspended_speed_variants():
     return [dict(case, variant=case["variant"] + "_t" + str(round(duration * 100)),
                  duration=duration, lay_duration=duration/2, fold_duration=duration/2)
             for duration in (1.2, 2.0, 3.0) for case in paths]
+
+
+def suspended_timing_variants():
+    """Interior durations for the two unchanged low spatial paths."""
+    paths = [case for case in suspended_fold_variants()
+             if case["variant"] in ("center_low_fixed", "retreat_low_fixed")]
+    return [dict(case, variant=case["variant"] + "_t" + str(round(duration * 100)),
+                 duration=duration, lay_duration=duration/2, fold_duration=duration/2)
+            for duration in (2.2, 2.5, 2.8) for case in paths]

@@ -80,3 +80,11 @@
   low paths x three durations x two repeats). Use the task campaign runner,
   preserve the frozen per-deadline decision rule in SUSPENDED_SPEED.md, and
   review actual renders. No training, retries, or automatic budget expansion.
+
+- Aaron authorized the joint path/duration follow-up with "okay let's run it"
+  after retaining both paths and adding intermediate durations. Bound this as
+  layfold-timing-v1: one 20-minute single-GPU job, 32 GiB/four CPUs, 48 episodes
+  (four calibration materials x two paths x 2.2/2.5/2.8 seconds x two repeats).
+  Reuse existing 2/3-second endpoints with explicit cross-run provenance; follow
+  SUSPENDED_TIMING.md. No retries, training or automatic expansion. Preserve the
+  previous failed fixed-deadline finding; this is a revised joint-selection test.

@@ -15,6 +15,29 @@ from oscar_task_campaign import reserve
 
 
 class LayfoldTests(unittest.TestCase):
+    def test_timing_grid_preserves_geometry_and_respects_picker_limit(self):
+        from cloth_transfer.control.layfold import suspended_timing_variants, suspended_fold_variants
+        old = {c["variant"]: c for c in suspended_fold_variants()}
+        starts = [[.146875, .42, -.096875], [.146875, .42, .096875]]
+        ends = [[.146875, .025, -.096875], [.146875, .025, .096875]]
+        for case in suspended_timing_variants():
+            baseline = old[case["variant"].rsplit("_t",1)[0]]
+            omit = ("variant", "duration", "lay_duration", "fold_duration")
+            self.assertEqual({k:v for k,v in case.items() if k not in omit},
+                             {k:v for k,v in baseline.items() if k not in omit})
+            path = np.asarray([starts]+[point for phase,point in layfold_path(starts,ends,case)])
+            self.assertEqual(len(path)-1,round(case["duration"]*100))
+            self.assertLessEqual(np.max(np.abs(np.diff(path,axis=0))),.01)
+            self.assertTrue(np.allclose(path[-1],ends))
+        ledger = {"id":"layfold-timing-v1","approved_code":"d"*40,
+                  "budget":{"jobs":1,"episodes":48},"batches":[]}
+        entry = reserve(ledger,"suspended_timing")
+        self.assertEqual(entry["episodes"],48)
+        self.assertEqual(entry["reserved_gpu_minutes"],20)
+        self.assertEqual(entry["plan"],json.loads((ROOT.parent/entry["plan_path"]).read_text()))
+        with self.assertRaises(ValueError):
+            reserve(ledger,"suspended_timing")
+
     def test_speed_grid_preserves_geometry_and_respects_picker_limit(self):
         from cloth_transfer.control.layfold import suspended_speed_variants, suspended_fold_variants
         old = {c["variant"]: c for c in suspended_fold_variants()}
