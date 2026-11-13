@@ -15,7 +15,7 @@ from cloth_transfer.analysis.task_review import write_task_review
 
 CAMPAIGN = "task-screen-v1"
 BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b")
-LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32)}
+LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32), "layfold-speed-v1": (1, 48)}
 
 
 def reserve(ledger, batch):
@@ -42,6 +42,8 @@ def reserve(ledger, batch):
         order = ("layfold_refine",)
     elif ledger["id"] == "layfold-v3":
         order = ("suspended_fold",)
+    elif ledger["id"] == "layfold-speed-v1":
+        order = ("suspended_speed",)
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
@@ -86,7 +88,7 @@ def audit(root, entry):
             raise ValueError("Runtime provenance/release mismatch")
         if record["metrics"] != row["metrics"]:
             raise ValueError("Metric summary mismatch")
-        if entry["batch"] == "suspended_fold":
+        if entry["batch"] in ("suspended_fold", "suspended_speed"):
             minimum = record["setup"].get("all_particles_min_height", 0)
             if not math.isfinite(minimum) or minimum <= .015:
                 raise ValueError("Task-invalid suspended start: some cloth is too close to the table")
@@ -127,7 +129,7 @@ def collect(remote, directory, entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
-    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold"))
+    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed"))
     parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")

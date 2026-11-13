@@ -59,3 +59,12 @@ def suspended_fold_variants():
                                ("center_mid_fixed", 0.0, .18),
                                ("retreat_low_fixed", -.04, .12),
                                ("outward_mid", -.04, .18))]
+
+
+def suspended_speed_variants():
+    """Same two spatial paths; equal phase durations under each shared deadline."""
+    paths = [case for case in suspended_fold_variants()
+             if case["variant"] in ("center_low_fixed", "retreat_low_fixed")]
+    return [dict(case, variant=case["variant"] + "_t" + str(round(duration * 100)),
+                 duration=duration, lay_duration=duration/2, fold_duration=duration/2)
+            for duration in (1.2, 2.0, 3.0) for case in paths]

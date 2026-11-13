@@ -24,7 +24,7 @@ def main():
     rows = []
     for case in plan["cases"]:
         name = "-".join(case[key] for key in ("task", "material", "variant"))
-        if plan["batch"] in ("layfold_refine", "suspended_fold"):
+        if plan["batch"] in ("layfold_refine", "suspended_fold", "suspended_speed"):
             name += "-repeat-" + str(case["repeat"])
         config = args.output / (name + ".json")
         config.write_text(json.dumps(case, indent=2))
