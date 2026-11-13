@@ -50,3 +50,9 @@
   Use the task campaign runner with a separate ledger. Precompute both motion
   phases; no intermediate resets, contact gates, or cloth-feedback replanning.
   Record top/side views and phase/contact diagnostics; no training or retries.
+
+- Aaron approved layfold-v2 all in one: one 40-minute single-GPU allocation,
+  32 GiB RAM/four CPUs, 64 episodes (four calibration materials x eight frozen
+  paths x two repeats). Use the task campaign runner and separate ledger; no
+  intermediate tuning, automatic retries, training, or budget expansion. Review
+  actual renders and diagnostics before presenting conclusions.

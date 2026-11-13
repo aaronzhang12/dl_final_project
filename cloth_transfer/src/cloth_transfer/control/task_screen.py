@@ -36,6 +36,12 @@ def variants(task):
 
 
 def batch_plan(batch):
+    if batch == "layfold_refine":
+        return batch_plan("layfold_refine_0") + batch_plan("layfold_refine_1")
+    if batch in ("layfold_refine_0", "layfold_refine_1"):
+        from cloth_transfer.control.layfold import layfold_refinement_variants
+        return [dict(variant, material=material, stiffness=stiffness, repeat=int(batch[-1]))
+                for material, stiffness in MATERIALS.items() for variant in layfold_refinement_variants()]
     if batch == "layfold":
         from cloth_transfer.control.layfold import layfold_variants
         return [dict(variant, material=material, stiffness=stiffness, repeat=0)

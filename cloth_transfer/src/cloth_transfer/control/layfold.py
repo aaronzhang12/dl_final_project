@@ -24,7 +24,28 @@ def layfold_variants():
 def layfold_path(starts, ends, case):
     pivot = [[case["transition_x"], case["transition_height"], point[2]] for point in starts]
     lay = sample_trajectory(starts, pivot, {"duration": case["lay_duration"],
-        "offset1": [0, 0, 0], "offset2": [0, 0, 0], "timing_bias": 0})
+        "offset1": case.get("lay_offset1", [0, 0, 0]),
+        "offset2": case.get("lay_offset2", [0, 0, 0]), "timing_bias": 0})
     fold = sample_trajectory(pivot, ends, {"duration": case["fold_duration"],
         "offset1": [0, case["arc"], 0], "offset2": [0, case["arc"], 0], "timing_bias": 0})
     return [("laydown", point) for point in lay[1:]] + [("fold_over", point) for point in fold[1:]]
+
+
+def layfold_refinement_variants():
+    controls = {case["variant"]: case for case in layfold_variants()}
+    base = controls["center_high"]
+    choices = [("center_high", {}),
+               ("retreat_low", {"transition_x": -0.04, "transition_height": 0.12}),
+               ("clear_hang", {"hang_height": 0.42}),
+               ("outward_high", {"hang_height": 0.42, "transition_x": -0.04}),
+               ("farther_out", {"hang_height": 0.42, "transition_x": -0.08}),
+               ("outward_mid", {"hang_height": 0.42, "transition_x": -0.04, "transition_height": 0.18}),
+               ("outward_slow", {"hang_height": 0.42, "transition_x": -0.04, "lay_duration": 2.5}),
+               ("outward_first", {"hang_height": 0.42, "transition_x": -0.04,
+                                  "lay_offset1": [-0.08, 0.05, 0.0], "lay_offset2": [-0.04, 0.02, 0.0]})]
+    result = []
+    for name, changes in choices:
+        case = dict(base, **changes)
+        case.update(variant=name, duration=case["lay_duration"] + case["fold_duration"], top_camera_height=0.9)
+        result.append(case)
+    return result

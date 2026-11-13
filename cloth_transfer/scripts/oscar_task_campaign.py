@@ -14,6 +14,7 @@ from cloth_transfer.analysis.task_review import write_task_review
 
 CAMPAIGN = "task-screen-v1"
 BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b")
+LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64)}
 
 
 def reserve(ledger, batch):
@@ -36,13 +37,15 @@ def reserve(ledger, batch):
     order = BATCHES if ledger.get("camera_revision") else tuple(name for name in BATCHES if name != "smoke_camera")
     if ledger["id"] == "layfold-v1":
         order = ("layfold",)
+    elif ledger["id"] == "layfold-v2":
+        order = ("layfold_refine",)
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
              "batch": batch, "commit": ledger["approved_code"], "plan": plan,
              "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
              "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
-             "reserved_gpu_minutes": 20, "memory_gib": 32, "created_at": operations.timestamp(),
+             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else 20, "memory_gib": 32, "created_at": operations.timestamp(),
              "camera_position": settings_for({}, plan["cases"][0])["camera_position"],
              "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
@@ -117,8 +120,8 @@ def collect(remote, directory, entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
-    parser.add_argument("--batch", choices=BATCHES + ("layfold",))
-    parser.add_argument("--campaign", choices=(CAMPAIGN, "layfold-v1"), default=CAMPAIGN)
+    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine"))
+    parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")
     parser.add_argument("--jobs", type=int, choices=(3, 6), default=6)
@@ -132,8 +135,8 @@ def main():
             ledger = {"id": args.campaign, "approved_by": args.approved_by,
                       "approved_code": operations.git("rev-parse", "HEAD"), "host": "oscar-login009",
                       "batches": [], "parallel_after_smoke": args.campaign == CAMPAIGN,
-                      "budget": {"jobs": 1 if args.campaign == "layfold-v1" else args.jobs,
-                                 "minutes_per_job": 20, "episodes": 24 if args.campaign == "layfold-v1" else 300,
+                      "budget": {"jobs": LAYFOLD_BUDGETS.get(args.campaign, (args.jobs, 300))[0],
+                                 "minutes_per_job": 40 if args.campaign == "layfold-v2" else 20, "episodes": LAYFOLD_BUDGETS.get(args.campaign, (args.jobs, 300))[1],
                                                  "gpus_per_job": 1, "memory_gib": 32}}
             directory.mkdir(parents=True, exist_ok=True)
             operations.atomic_json(path, ledger)

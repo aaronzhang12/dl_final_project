@@ -47,7 +47,7 @@ def main():
         task = case["task"]
         primary_camera = dict(environment.camera_params["default_camera"])
         diagnostic_cameras = {
-            "top": {"pos": [0.0, 0.8, 0.0], "angle": [0.0, -np.pi / 2, 0.0], "width": 480, "height": 480},
+            "top": {"pos": [0.0, case.get("top_camera_height", 0.8), 0.0], "angle": [0.0, -np.pi / 2, 0.0], "width": 480, "height": 480},
             "side": {"pos": [0.0, 0.33, 0.8], "angle": [0.0, -0.2, 0.0], "width": 480, "height": 480}}
         if task == "laydown_fold":
             record["diagnostic_cameras"] = diagnostic_cameras
@@ -175,6 +175,12 @@ def main():
             record["setup"].update(initialization="physical first half-fold then corner regrasp",
                                     caveat="Point pickers grasp one particle each, NOT both layers. First-fold state depends on material.")
         task_initial = environment.particles().copy()
+        if task == "laydown_fold":
+            free_edge = task_initial[np.arange(dimx - 1, dimx * dimz, dimx)]
+            record["setup"].update(free_edge_min_height=float(free_edge[:, 1].min()),
+                                    free_edge_median_height=float(np.median(free_edge[:, 1])),
+                                    free_edge_near_table_fraction=float(np.mean(free_edge[:, 1] <= .015)),
+                                    setup_diagnostics_only=True)
         record["task_start_time"] = step * 0.01
         ends = canonical[stationary].copy()
         if task == "hanging_laydown":
@@ -201,6 +207,9 @@ def main():
                         "stationary_near_table_fraction": float(np.mean(positions[grid[:, dimx//2:].flatten(), 1] <= .015)),
                         "moving_near_table_fraction": float(np.mean(positions[grid[:, :dimx//2].flatten(), 1] <= .015)),
                         "free_edge_positions": positions[stationary].tolist(),
+                        "free_edge_near_table_fraction": float(np.mean(positions[np.arange(dimx - 1, dimx * dimz, dimx), 1] <= .015)),
+                        "free_band_height_p95": float(np.percentile(positions[grid[:, -8:].flatten(), 1], 95)),
+                        "stationary_displacement": float(np.linalg.norm(positions[grid[:, dimx//2:].flatten()] - canonical[grid[:, dimx//2:].flatten()], axis=1).mean()),
                         "note": "Diagnostic only; no threshold gates or alters execution."})
                     capture(phase + "_end")
         else:

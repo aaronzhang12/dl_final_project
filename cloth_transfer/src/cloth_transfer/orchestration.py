@@ -233,10 +233,13 @@ fi
 done < <(squeue -h -u "$USER" -o '%j')
 '''
     if entry.get("kind") == "task_screen":
-        if entry.get("reserved_gpu_minutes") != 20 or entry.get("memory_gib") != 32:
+        minutes = 40 if ledger["id"] == "layfold-v2" else 20
+        if ledger["id"] == "layfold-v2" and (entry.get("batch") != "layfold_refine" or entry.get("episodes") != 64 or ledger["budget"]["jobs"] != 1):
+            raise ValueError("Layfold refinement permits one fixed 64-episode allocation.")
+        if entry.get("reserved_gpu_minutes") != minutes or entry.get("memory_gib") != 32:
             raise ValueError("Task screen resources must match the bounded plan.")
         script_name = "oscar_task_screen.sbatch"
-        walltime = "00:20:00"
+        walltime = "00:{:02d}:00".format(minutes)
     if entry.get("kind") == "fold":
         if entry["repeat"] not in (0, 1):
             raise ValueError("Only two approved folding repeats.")

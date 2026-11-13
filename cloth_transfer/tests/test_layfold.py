@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from cloth_transfer.control.layfold import layfold_path, layfold_variants
+from cloth_transfer.control.layfold import layfold_path, layfold_variants, layfold_refinement_variants
 from cloth_transfer.control.task_screen import batch_plan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +15,40 @@ from oscar_task_campaign import reserve
 
 
 class LayfoldTests(unittest.TestCase):
+    def test_refinement_single_allocation_and_preserves_old_controls(self):
+        ledger = {"id": "layfold-v2", "approved_code": "b" * 40,
+                  "budget": {"jobs": 1, "episodes": 64}, "batches": []}
+        first = reserve(ledger, "layfold_refine")
+        self.assertEqual(first["reserved_gpu_minutes"], 40)
+        with self.assertRaises(ValueError):
+            reserve(ledger, "layfold_refine")
+        first.update(state="COLLECTED", reviewed={"evidence": "fixture"})
+        self.assertEqual(sum(entry["episodes"] for entry in ledger["batches"]), 64)
+        with self.assertRaises(ValueError):
+            reserve(ledger, "layfold_refine")
+        for entry in ledger["batches"]:
+            self.assertEqual(entry["plan"], json.loads((ROOT.parent / entry["plan_path"]).read_text()))
+        old = {case["variant"]: case for case in layfold_variants()}
+        new = {case["variant"]: case for case in layfold_refinement_variants()}
+        for name in ("center_high", "retreat_low"):
+            self.assertEqual({key: value for key, value in new[name].items() if key != "top_camera_height"}, old[name])
+
+    def test_refinement_paths_are_bounded_and_early_outward_is_not_just_faster(self):
+        cases = {case["variant"]: case for case in layfold_refinement_variants()}
+        ends = [[.146875, .025, -.096875], [.146875, .025, .096875]]
+        for case in cases.values():
+            starts = [[.146875, case["hang_height"], -.096875], [.146875, case["hang_height"], .096875]]
+            path = np.asarray([starts] + [point for phase, point in layfold_path(starts, ends, case)])
+            self.assertLessEqual(np.abs(np.diff(path, axis=0)).max(), .01)
+            self.assertTrue(np.all(path[:, :, 1] >= .025 - 1e-9))
+            self.assertEqual(len(path)-1, round(case["duration"]*100))
+        starts = [[.146875, .42, -.096875], [.146875, .42, .096875]]
+        straight = layfold_path(starts, ends, cases["outward_high"])
+        shaped = layfold_path(starts, ends, cases["outward_first"])
+        self.assertEqual(len(straight), len(shaped))
+        self.assertLess(shaped[74][1][0][0], straight[74][1][0][0])
+        self.assertGreater(shaped[74][1][0][1], straight[74][1][0][1])
+
     def test_one_job_and_exact_plan(self):
         ledger = {"id": "layfold-v1", "approved_code": "a" * 40,
                   "budget": {"jobs": 1, "episodes": 24}, "batches": []}
