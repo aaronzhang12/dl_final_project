@@ -1,7 +1,7 @@
-# Probe-conditioned versus image-only learning: ready infrastructure, pending run
+# Probe-conditioned versus image-only learning: approved bounded first run
 
-No real feature extraction, model training, download of model weights, simulation,
-or GPU submission was performed for this implementation. Local tests use synthetic
+Aaron has approved the bounded two-job run below. Environment preparation and
+submission are tracked separately in the learning-v1 ledger. Local tests use synthetic
 features and a fixture backbone/checkpoint; they are not learning results.
 
 ## Matched methods
@@ -55,7 +55,7 @@ rows, test access, nonfinite values, unsafe paths and mismatched cache hashes.
 Selection evaluates identical complete measured action grids; the oracle only
 reports an upper bound and never chooses the model's action.
 
-## Proposed first run for Aaron's approval
+## Approved first run
 
 The four-material corpus is calibration data already inspected repeatedly.
 Use train={firm,both_soft}, validation={stretch_soft,bend_soft}, no test split.
@@ -70,12 +70,12 @@ provenance. Reuse the 48 existing same-height fold recordings; no new folds.
 Use independent clip-constant appearance augmentation for lift/pull. Reusing a
 probe across fold repeats does not create another independent material sample.
 
-Proposed cap, **not approved or submitted**: one 10-minute GPU allocation for eight
+Approved cap: one 10-minute GPU allocation for eight
 probes, then one 20-minute GPU allocation for feature extraction and both learning
 stages across three methods/two seeds; 32GiB/four CPUs each, no retries. Confirm
 probe validity and the pinned modern learning environment before the second job.
-Stop if the bounded runtime is insufficient. Use a dedicated campaign ledger and
-the guarded runner for any eventual submission; these payload CLIs do not submit.
+Stop if the bounded runtime is insufficient. Use `scripts/oscar_learning_campaign.py` with a dedicated ledger for submission;
+the payload CLIs do not submit.
 The legacy SoftGym environment is separate from the modern learning environment.
 
 Before the full study, collect enough fresh source/validation materials, freeze
@@ -129,3 +129,23 @@ Training artifacts record seed, selected epoch, feature/encoder hashes and all
 normalization statistics. Reusing output directories fails instead of overwriting.
 
 Reference: [official DINOv2 source and pretrained backbone](https://github.com/facebookresearch/dinov2).
+
+## Campaign commands
+
+After the pinned source/checkpoint and modern Python prerequisites are present,
+commit/push a clean snapshot, then run locally:
+
+```bash
+python cloth_transfer/scripts/oscar_learning_campaign.py init --approved-by Aaron
+python cloth_transfer/scripts/oscar_learning_campaign.py submit --stage probes
+python cloth_transfer/scripts/oscar_learning_campaign.py resume
+# Inspect actual probe renders and provenance before recording evidence.
+python cloth_transfer/scripts/oscar_learning_campaign.py review --evidence "ACTUAL FINDINGS"
+python cloth_transfer/scripts/oscar_learning_campaign.py submit --stage learning
+python cloth_transfer/scripts/oscar_learning_campaign.py resume
+```
+
+The separate ledger permits one attempt per stage. A failed Stage A non-collapse
+gate is recorded as skipped GRU for that seed; the already-planned image and pooled
+controls still run. Other payload failures stop the allocation. No automatic
+training retries, new seeds, changed physics, or extra jobs are allowed.

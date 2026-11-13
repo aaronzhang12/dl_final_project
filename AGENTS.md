@@ -56,3 +56,10 @@
   paths x two repeats). Use the task campaign runner and separate ledger; no
   intermediate tuning, automatic retries, training, or budget expansion. Review
   actual renders and diagnostics before presenting conclusions.
+
+- Aaron approved learning-v1: one 10-minute single-GPU job for eight matched
+  probes, then one 20-minute single-GPU learning job; each 32 GiB/four CPUs.
+  Reuse 48 existing same-height layfold-v2 folds, compare image-only, pooled
+  video and frozen probe-GRU across two seeds. Review probes before learning.
+  Calibration debug only; no test data, new folds, retries or budget expansion.
+  Use oscar_learning_campaign.py with separate locks/ledger and pinned source.

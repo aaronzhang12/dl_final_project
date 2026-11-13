@@ -162,7 +162,7 @@ class Remote:
     def download(self, job_id, destination, prefix="material-screen"):
         if not re.fullmatch(r"\d+", job_id):
             raise ValueError("Invalid Slurm job ID.")
-        if prefix not in ("material-screen", "fold-pilot", "task-screen"):
+        if prefix not in ("material-screen", "fold-pilot", "task-screen", "learning"):
             raise ValueError("Unsupported artifact prefix.")
         command = 'set -e; tar -C "$HOME/scratch/cloth-transfer/runs" -czf - ' + prefix + '-' + job_id
         with destination.open("wb") as output:
@@ -240,6 +240,19 @@ done < <(squeue -h -u "$USER" -o '%j')
             raise ValueError("Task screen resources must match the bounded plan.")
         script_name = "oscar_task_screen.sbatch"
         walltime = "00:{:02d}:00".format(minutes)
+    if entry.get("kind") == "learning_comparison":
+        if ledger["id"] != "learning-v1" or entry.get("stage") not in ("probes", "learning"):
+            raise ValueError("Unknown learning approval")
+        expected = 10 if entry["stage"] == "probes" else 20
+        if entry.get("reserved_gpu_minutes") != expected or entry.get("memory_gib") != 32:
+            raise ValueError("Learning resources differ from approved cap")
+        script_name = "oscar_learning.sbatch"
+        walltime = "00:{:02d}:00".format(expected)
+        extra_environment = "export CLOTH_LEARNING_STAGE={}\n".format(entry["stage"])
+        if entry["stage"] == "learning":
+            if not re.fullmatch(r"\d+", entry.get("probe_job", "")):
+                raise ValueError("Missing reviewed probe job")
+            extra_environment += "export CLOTH_PROBE_JOB={}\n".format(entry["probe_job"])
     if entry.get("kind") == "fold":
         if entry["repeat"] not in (0, 1):
             raise ValueError("Only two approved folding repeats.")

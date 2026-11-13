@@ -48,7 +48,7 @@ def main():
                     frames=manifest['frames']
                     if json.loads((directory/'model_frames.json').read_text())!={'rgb_frames':[f['path'] for f in frames]}:
                         raise ValueError('Model RGB allowlist mismatch')
-                    protocol=cache_key(manifest['commands'])
+                    protocol=cache_key([{k:v for k,v in c.items() if k not in ('step','time','action')} for c in manifest['commands']])
                     if protocols.setdefault(probe,protocol)!=protocol:
                         raise ValueError('Probe commands differ across materials')
                     context['probes'][probe]=dict(stiffness=stiffness,protocol_sha256=protocol,appearance_seed=200+repeat*2+n,

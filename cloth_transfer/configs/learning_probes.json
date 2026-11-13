@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "base_config": "probe_visual.json",
+  "observation_seconds": 1.8,
+  "cases": [
+    {
+      "name": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ]
+    },
+    {
+      "name": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ]
+    },
+    {
+      "name": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ]
+    },
+    {
+      "name": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ]
+    }
+  ]
+}
