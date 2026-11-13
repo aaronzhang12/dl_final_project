@@ -1,6 +1,6 @@
 # A simple fixed-pickup folding check
 
-Prepared at Aaron's request; **new allocation budget pending approval**.
+**Aaron approved the single-allocation budget below.**
 No simulation or training has been launched by preparing these files.
 
 Task: execute the same pickup, hold the cloth hanging, then lay it down folded.
@@ -34,10 +34,9 @@ record this whole-cloth minimum at task start; collection rejects a nonfinite or
 check, not a contact-force sensor or an online controller gate. It verifies the
 end of the fixed hold, not uninterrupted clearance throughout the entire lift.
 
-Proposed cap: **one20-minute single-GPU allocation,32GiB RAM/four CPUs,
+Approved cap: **one20-minute single-GPU allocation,32GiB RAM/four CPUs,
 32 episodes** (four calibration materials x four paths x two repeats), no retries.
-Use task campaign runner with `--campaign layfold-v3 --batch suspended_fold` only
-after numeric budget approval. Keep previous campaigns and the shared winner.
+Use task campaign runner with `--campaign layfold-v3 --batch suspended_fold`. Keep previous campaigns and the shared winner.
 
 Review both repeats, actual laydown/final top-side frames, alignment, displacement,
 corner error and footprint together. Require a material-specific improvement over

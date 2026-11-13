@@ -68,3 +68,9 @@
   after failure9017010, with32GiB/four CPUs and Python3.11. Reuse the existing
   reviewed probes and folds unchanged. Record approve-repair, preserve the
   failure, and cap learning-v1 at three total jobs; no further automatic retries.
+
+- Aaron approved layfold-v3: one20-minute single-GPU allocation,32GiB/four CPUs,
+  32 episodes (four materials x four paths x two repeats). Fixed .42 pickup;
+  vary only horizontal landing position and transition height. Use the task
+  campaign runner and separate ledger; verify whole-cloth start clearance and
+  review rendered comparisons. No training, retries, or automatic expansion.
