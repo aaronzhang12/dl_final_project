@@ -13,11 +13,13 @@ CAMPAIGN='learning-v1'
 
 def reserve(ledger, stage):
     entries=ledger['batches']
-    if len(entries)>=2 or stage!=('probes','learning')[len(entries)]:
+    repaired = bool(ledger.get('repair_approval'))
+    order = ('probes','learning','learning') if repaired else ('probes','learning')
+    if len(entries)>=len(order) or stage!=order[len(entries)]:
         raise ValueError('Exactly one probe job then one learning job; no retries')
     if stage=='learning' and (entries[0]['state']!='COLLECTED' or not entries[0].get('reviewed')):
         raise ValueError('Collect and visually review probes before learning')
-    if ledger['budget']!={'jobs':2,'minutes':[10,20],'episodes':8,'memory_gib':32,'gpus_per_job':1}:
+    if ledger['budget']!={'jobs':3 if repaired else 2,'minutes':[10,20,20] if repaired else [10,20],'episodes':8,'memory_gib':32,'gpus_per_job':1}:
         raise ValueError('Budget differs from approval')
     plan_path='cloth_transfer/configs/'+('learning_probes.json' if stage=='probes' else 'learning_comparison.json')
     plan=json.loads((ROOT.parent/plan_path).read_text())
@@ -27,8 +29,25 @@ def reserve(ledger, stage):
                memory_gib=32,state='SUBMISSION_UNKNOWN',created_at=ops.timestamp())
     if stage=='learning':
         entry['probe_job']=entries[0]['job_id']
+    if repaired and len(entries)==2:
+        entry['retry_of']=ledger['repair_approval']['failed_job']
     entries.append(entry)
     return entry
+
+
+def approve_repair(ledger, approved_by, evidence, revision):
+    entries=ledger['batches']
+    if ledger.get('repair_approval') or not approved_by or not evidence or len(entries)!=2:
+        raise ValueError('One explicit repair approval after the original two attempts only')
+    if entries[1].get('job_id')!='9017010' or entries[1]['state']!='REVIEW_REQUIRED' or entries[1].get('slurm_state')!='FAILED':
+        raise ValueError('Approval is specific to failed learning job 9017010')
+    if entries[0]['state']!='COLLECTED' or not entries[0].get('reviewed'):
+        raise ValueError('Preserve reviewed source probes')
+    ledger['repair_approval']=dict(approved_by=approved_by,evidence=evidence,at=ops.timestamp(),
+                                  failed_job='9017010',old_commit=ledger['approved_code'],new_commit=revision,
+                                  original_budget=dict(ledger['budget']),additional_minutes=20)
+    ledger['approved_code']=revision
+    ledger['budget']=dict(jobs=3,minutes=[10,20,20],episodes=8,memory_gib=32,gpus_per_job=1)
 
 
 def collect(remote, directory, entry):
@@ -73,7 +92,7 @@ def collect(remote, directory, entry):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('operation',choices=('init','submit','resume','status','review'))
+    parser.add_argument('operation',choices=('init','submit','resume','status','review','approve-repair'))
     parser.add_argument('--stage',choices=('probes','learning'))
     parser.add_argument('--approved-by')
     parser.add_argument('--evidence')
@@ -93,7 +112,16 @@ def main():
         ledger=json.loads(path.read_text())
         remote=ops.Remote(ledger['host'])
         try:
-            if args.operation=='submit':
+            if args.operation=='approve-repair':
+                if ops.git('status','--porcelain'):
+                    raise ValueError('Commit reviewed repair first')
+                revision=ops.git('rev-parse','HEAD')
+                for filename in ('learning_comparison.json','learning_probes.json'):
+                    name='cloth_transfer/configs/'+filename
+                    if ops.git('show',ledger['approved_code']+':'+name)!=ops.git('show',revision+':'+name):
+                        raise ValueError('Repair may not alter the experiment plan')
+                approve_repair(ledger,args.approved_by,args.evidence,revision)
+            elif args.operation=='submit':
                 if ops.git('rev-parse','HEAD')!=ledger['approved_code']:
                     raise ValueError('Frozen executable commit changed')
                 ops.preflight(ledger,remote)

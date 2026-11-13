@@ -63,3 +63,8 @@
   video and frozen probe-GRU across two seeds. Review probes before learning.
   Calibration debug only; no test data, new folds, retries or budget expansion.
   Use oscar_learning_campaign.py with separate locks/ledger and pinned source.
+
+- Aaron explicitly approved one additional 20-minute single-GPU learning job
+  after failure9017010, with32GiB/four CPUs and Python3.11. Reuse the existing
+  reviewed probes and folds unchanged. Record approve-repair, preserve the
+  failure, and cap learning-v1 at three total jobs; no further automatic retries.
