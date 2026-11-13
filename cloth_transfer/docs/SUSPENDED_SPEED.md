@@ -3,6 +3,12 @@
 Aaron explicitly approved this budget with “let's run it” on 2026-11-13.
 Submission and collection are tracked in the separate layfold-speed-v1 ledger.
 
+Completed: job 9024127, 48/48 valid episodes, 11m36s. Neither faster deadline
+passed the frozen criterion. Stop fixed-deadline spatial-path expansion; see
+[the reviewed results](../results/layfold-speed-v1.md) for renders, repeat-transfer
+comparisons and the separately labeled exploratory duration-selection observation.
+No training or further allocation was launched.
+
 Question: does a tighter, shared motion deadline make material-dependent path
 selection materially better than one shared path? This is the final bounded
 trajectory screen, not permission for another open-ended search.
