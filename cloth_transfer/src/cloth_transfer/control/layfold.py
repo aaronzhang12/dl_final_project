@@ -49,3 +49,13 @@ def layfold_refinement_variants():
         case.update(variant=name, duration=case["lay_duration"] + case["fold_duration"], top_camera_height=0.9)
         result.append(case)
     return result
+
+
+def suspended_fold_variants():
+    """A small 2x2 landing-waypoint grid after the identical .42 pickup."""
+    base = next(case for case in layfold_refinement_variants() if case["variant"] == "outward_mid")
+    return [dict(base, variant=name, transition_x=x, transition_height=y)
+            for name, x, y in (("center_low_fixed", 0.0, .12),
+                               ("center_mid_fixed", 0.0, .18),
+                               ("retreat_low_fixed", -.04, .12),
+                               ("outward_mid", -.04, .18))]

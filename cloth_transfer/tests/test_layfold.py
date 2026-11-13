@@ -15,6 +15,25 @@ from oscar_task_campaign import reserve
 
 
 class LayfoldTests(unittest.TestCase):
+    def test_fixed_suspension_grid_and_single_job_cap(self):
+        from cloth_transfer.control.layfold import suspended_fold_variants
+        variants = suspended_fold_variants()
+        self.assertEqual({(v["transition_x"], v["transition_height"]) for v in variants},
+                         {(0., .12), (0., .18), (-.04, .12), (-.04, .18)})
+        fixed = [{k:v for k,v in case.items() if k not in ("variant", "transition_x", "transition_height")} for case in variants]
+        self.assertTrue(all(case == fixed[0] for case in fixed))
+        self.assertEqual(fixed[0]["hang_height"], .42)
+        control = next(c for c in layfold_refinement_variants() if c["variant"] == "outward_mid")
+        self.assertIn(control, variants)
+        ledger = {"id": "layfold-v3", "approved_code": "c"*40,
+                  "budget": {"jobs": 1, "episodes": 32}, "batches": []}
+        entry = reserve(ledger, "suspended_fold")
+        self.assertEqual(entry["episodes"], 32)
+        self.assertEqual(entry["reserved_gpu_minutes"], 20)
+        self.assertEqual(entry["plan"], json.loads((ROOT.parent/entry["plan_path"]).read_text()))
+        with self.assertRaises(ValueError):
+            reserve(ledger, "suspended_fold")
+
     def test_refinement_single_allocation_and_preserves_old_controls(self):
         ledger = {"id": "layfold-v2", "approved_code": "b" * 40,
                   "budget": {"jobs": 1, "episodes": 64}, "batches": []}

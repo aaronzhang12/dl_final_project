@@ -177,7 +177,8 @@ def main():
         task_initial = environment.particles().copy()
         if task == "laydown_fold":
             free_edge = task_initial[np.arange(dimx - 1, dimx * dimz, dimx)]
-            record["setup"].update(free_edge_min_height=float(free_edge[:, 1].min()),
+            record["setup"].update(all_particles_min_height=float(task_initial[:, 1].min()),
+                                    free_edge_min_height=float(free_edge[:, 1].min()),
                                     free_edge_median_height=float(np.median(free_edge[:, 1])),
                                     free_edge_near_table_fraction=float(np.mean(free_edge[:, 1] <= .015)),
                                     setup_diagnostics_only=True)
