@@ -1,5 +1,8 @@
 # First-pass probes, representation learning, and folding pilot
 
+Historical preparation notes. For the implemented Stage B comparison and current
+proposed run, see [LEARNING_COMPARISON.md](LEARNING_COMPARISON.md).
+
 ## What is implemented, and what is not
 
 Implemented locally: deterministic draft material/episode manifests, material
@@ -139,7 +142,7 @@ evaluations remain to implement before the full study.
 
 After Stage A, freeze the encoder and average the two clip embeddings for each
 material. Stage B will learn fold quality from this vector, the initial image,
-trajectory parameters, and measured outcomes. It is not implemented here.
+trajectory parameters, and measured outcomes. It is now implemented in `scripts/train_predictor.py`; see the comparison guide.
 
 ## Fold execution, after allocation approval
 
