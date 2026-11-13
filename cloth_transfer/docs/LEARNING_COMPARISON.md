@@ -160,3 +160,12 @@ module `python/3.11.11-5e66` and a separate `cloth-transfer-learn-py311` environ
 The preflight imports the actual vision-transformer module without constructing
 a model. GPU forward validation still belongs inside an approved allocation.
 No retry has been approved; the original two-job ledger remains exhausted.
+
+## Approved repair completed
+
+Aaron approved one additional20-minute allocation after9017010. The runner
+records `approve-repair`, retains the original failure, and caps total jobs at
+three. Repaired job9017777 completed: real feature caching and both baseline
+seeds succeeded; both GRU seeds failed the variance gate. See
+[execution report](../results/learning-v1.md) for the numerical and visual review.
+No further retry or collection budget remains.

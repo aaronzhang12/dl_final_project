@@ -1,7 +1,9 @@
 # Learning-v1 execution report
 
-Status: probes successful; first learning allocation failed before feature
-extraction. No model training results and no automatic retry.
+Status: approved repair job9017777 completed. Real DINOv2 features and both
+image-only/pooled-video predictors trained for both seeds. GRU seeds failed the
+variance gate, so their Stage B predictors were skipped. Original failed job
+retained below; no further jobs submitted.
 
 Frozen execution commit: `86afb1e`. Approved cap: two single-GPU allocations,
 10 and20 minutes, 32GiB/four CPUs each, eight physical probes and no new folds.
@@ -58,3 +60,53 @@ not learned predictions. This candidate set offers no mean-quality oracle gain
 over its shared winner. Any future learning run on this set is a wiring check,
 not evidence that probe conditioning is needed. Do not interpret a trained model
 matching the shared winner as a material-adaptation success.
+
+## Approved repair outcome: job9017777
+
+Aaron explicitly authorized one additional20-minute single-GPU job with32GiB
+and four CPUs. `approve-repair` retained job9017010 and its old commit, recorded
+new execution20269fa, and capped the campaign at three total jobs. Job9017777
+completed; collection validated source, dataset/cache and checkpoint hashes.
+Runtime: Python3.11.11, PyTorch2.5.1+cu124, CUDA12.4, NVIDIA L40S.
+
+Actual data: eight physical probe clips, augmented into16 cached clip records
+(two appearance contexts per material); eight initial-image contexts;48 existing
+fold labels (24 train,24 validation). No new folds or held-out test data.
+
+| Method | Seed | Selected epoch | Validation MSE | Selection | Mean measured Q |
+| --- | ---: | ---: | ---: | --- | ---: |
+| image_only | 0 | 25 | 0.001751 | outward_mid in all4 contexts | -0.213576 |
+| pooled_video | 0 | 43 | 0.001999 | outward_mid in all4 contexts | -0.213576 |
+| probe_gru | 0 | — | — | Skipped: variance gate failed | — |
+| image_only | 1 | 21 | 0.001349 | outward_mid in all4 contexts | -0.213576 |
+| pooled_video | 1 | 47 | 0.002002 | outward_mid in all4 contexts | -0.213576 |
+| probe_gru | 1 | — | — | Skipped: variance gate failed | — |
+
+The shared fixed trajectory achieves exactly the same mean Q, with zero regret
+to the measured candidate grid in all four validation contexts. A best candidate
+within this limited grid is not necessarily a good physical fold or an optimized
+continuous trajectory. These are offline selections of recorded outcomes; no
+new model-selected simulation episodes were executed. Validation also selected
+epochs, so these are debugging diagnostics, not unbiased test estimates.
+
+Both Stage A seeds stopped after15 epochs without an eligible checkpoint. The
+maximum observed minimum per-dimension validation std was0.01803 for seed0 and
+0.01200 for seed1, below the0.1 gate. This indicates inadequate variation in at
+least one dimension, not proof that all dimensions are identical. With only two
+training and two validation materials, these results do not establish whether
+the intended GRU representation can work with an adequate source corpus. No
+gate was loosened and no extra training attempts were made.
+
+Reviewed actual saved final top/side frames at7.52s for all selected validation
+folds: bend_soft shows better alignment; stretch_soft has larger layer overhang
+and displacement. No success threshold has been declared. The diagnostic
+composites are review artifacts, not model inputs.
+
+Self-contained visual report: `runs/campaigns/learning-v1/results.html`.
+Raw results and checkpoints: `runs/campaigns/learning-v1/cloth-l-learning-v1-2/`.
+
+Next scientific decision: establish a fixed observable starting setup whose
+trajectory family actually exhibits material-dependent optima before treating
+this as an embedding-benefit experiment. More source materials are needed for
+Stage A, but scaling training alone cannot create an oracle selection gain in
+this fixed six-candidate grid. No further collection/training is authorized.
