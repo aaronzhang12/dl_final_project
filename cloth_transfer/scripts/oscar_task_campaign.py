@@ -146,7 +146,7 @@ def collect(remote, directory, entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
+    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera", "repair-local-submission"))
     parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height"))
     parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
@@ -171,7 +171,37 @@ def main():
         ledger = json.loads(path.read_text())
         remote = operations.Remote(ledger["host"])
         try:
-            if args.operation == "revise-camera":
+            if args.operation == "repair-local-submission":
+                if ledger["id"] != "placement-height-v1" or len(ledger["batches"]) != 1 or ledger.get("local_submission_repair"):
+                    raise ValueError("Only the known pre-Slurm placement resource-check failure may be repaired")
+                entry = ledger["batches"][0]
+                if entry["state"] != "SUBMISSION_UNKNOWN" or entry.get("job_id"):
+                    raise ValueError("Not an unacknowledged local reservation")
+                operations.reconcile(remote, entry)
+                if entry.get("job_id"):
+                    raise ValueError("Existing job found; resume it")
+                remote.run('test ! -e "$HOME/scratch/cloth-transfer/campaigns/cloth-t-placement-height-v1-0"')
+                new = operations.git("rev-parse", "HEAD")
+                changed = operations.git("diff", "--name-only", ledger["approved_code"], new).splitlines()
+                allowed = {"cloth_transfer/src/cloth_transfer/orchestration.py",
+                           "cloth_transfer/scripts/oscar_task_campaign.py", "cloth_transfer/tests/test_placement_height.py",
+                           "cloth_transfer/experiments/placement_v1/HEIGHT_SMOKE.md"}
+                if set(changed) - allowed:
+                    raise ValueError("Local submission repair cannot change episode code or plan")
+                ledger["local_submission_repair"] = dict(old_commit=ledger["approved_code"], new_commit=new,
+                    at=operations.timestamp(), reason="submission_script rejected 10min before Remote.run; no remote intent or job found", budget_unchanged=True)
+                ledger["approved_code"] = new
+                entry["commit"] = new
+                operations.preflight(ledger, remote)
+                script = operations.submission_script(ledger, entry)
+                operations.atomic_json(path, ledger)
+                response = remote.run(script)
+                job = response.splitlines()[-1] if response else ""
+                if not job.isdigit():
+                    raise ValueError("Ambiguous submission; resume only")
+                entry.update(job_id=job, state="SUBMITTED")
+                print("Submitted task job " + job, flush=True)
+            elif args.operation == "revise-camera":
                 if ledger["id"] != CAMPAIGN or ledger.get("camera_revision") or len(ledger["batches"]) != 1 or not args.evidence:
                     raise ValueError("One documented camera correction after the first smoke only")
                 previous = ledger["batches"][0]

@@ -17,5 +17,9 @@ class PlacementHeightTests(unittest.TestCase):
         ledger=dict(id='placement-height-v1',approved_code='a'*40,budget=dict(jobs=1,episodes=8),batches=[])
         e=reserve(ledger,'placement_height')
         self.assertEqual(e['reserved_gpu_minutes'],10)
+        from cloth_transfer.orchestration import submission_script
+        script=submission_script(ledger,e)
+        self.assertIn('--time=00:10:00',script)
+        self.assertIn('--mem=32G',script)
         self.assertEqual(e['plan'],json.loads((ROOT.parent/e['plan_path']).read_text()))
         with self.assertRaises(ValueError):reserve(ledger,'placement_height')

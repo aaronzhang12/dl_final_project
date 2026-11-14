@@ -233,7 +233,7 @@ fi
 done < <(squeue -h -u "$USER" -o '%j')
 '''
     if entry.get("kind") == "task_screen":
-        minutes = 40 if ledger["id"] == "layfold-v2" else 20
+        minutes = 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" else 20)
         if ledger["id"] == "layfold-v2" and (entry.get("batch") != "layfold_refine" or entry.get("episodes") != 64 or ledger["budget"]["jobs"] != 1):
             raise ValueError("Layfold refinement permits one fixed 64-episode allocation.")
         if entry.get("reserved_gpu_minutes") != minutes or entry.get("memory_gib") != 32:

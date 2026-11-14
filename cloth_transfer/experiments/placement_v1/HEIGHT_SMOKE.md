@@ -30,3 +30,11 @@ settling and final renders before interpreting footprint scores. Reuse the new
 triangle-union metric, not folding Q or particle splats. This smoke determines
 whether correcting setup preserves useful outcomes; no robust adaptation claim
 can come from its single replay per cell.
+
+Local submission repair: the first attempt reserved the episode budget but failed
+inside submission_script's resource validation before Remote.run/sbatch. It did
+not create a remote submission intent or allocation. A dedicated one-time
+repair-local-submission operation verifies no job/intent exists, records old/new
+code, limits edits to launcher/tests/documentation, and reuses the same reservation.
+It never deletes the ledger or expands the budget; any ambiguity resumes the
+existing job rather than submitting another.
