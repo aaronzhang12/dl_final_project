@@ -1,0 +1,611 @@
+{
+  "status": "DRAFT_NON_EXECUTABLE_PENDING_SMOKE_AND_BUDGET",
+  "task": "flat_placement_from_suspended_start",
+  "approval": "No new allocation approved or submitted by this draft",
+  "main_episode_count": 48,
+  "proposed_smoke_episode_count": 8,
+  "setup": {
+    "pickup_seconds": 2.0,
+    "hold_seconds": 1.0,
+    "candidate_picker_height": 0.42,
+    "minimum_particle_clearance": 0.015,
+    "dt": 0.01,
+    "settling_seconds": 1.5,
+    "save_restore": "Reuse full particle/velocity/shape/state per material-repeat across actions; seed replay alone not independence",
+    "target": "canonical flat rectangle fixed across all cases",
+    "release_x": -0.146875,
+    "release_z": [
+      -0.096875,
+      0.096875
+    ],
+    "picker_orientation": "not a sphere-picker degree of freedom"
+  },
+  "direct": {
+    "duration_seconds": 2.0,
+    "path": "historical smooth direct approach, adapted to common start"
+  },
+  "sweep": {
+    "duration_seconds": 2.0,
+    "backstroke_initial_distance": 0.0734375,
+    "backstroke_direction": "+x away from -x release point",
+    "old_sweep_not_reused": "-.08 Bezier offset is not a backstroke followed by moving release; old path stops",
+    "release": "nonzero forward motion, no pre-release dwell; timing/control points and actual release telemetry must be frozen after smoke"
+  },
+  "actions": [
+    {
+      "id": "direct_low",
+      "family": "direct",
+      "release_offset": 0.0,
+      "commanded_picker_y": 0.025
+    },
+    {
+      "id": "direct_mid",
+      "family": "direct",
+      "release_offset": 0.04,
+      "commanded_picker_y": 0.065
+    },
+    {
+      "id": "direct_high",
+      "family": "direct",
+      "release_offset": 0.08,
+      "commanded_picker_y": 0.10500000000000001
+    },
+    {
+      "id": "forward_sweep_low",
+      "family": "forward_sweep",
+      "release_offset": 0.0,
+      "commanded_picker_y": 0.025
+    },
+    {
+      "id": "forward_sweep_mid",
+      "family": "forward_sweep",
+      "release_offset": 0.04,
+      "commanded_picker_y": 0.065
+    },
+    {
+      "id": "forward_sweep_high",
+      "family": "forward_sweep",
+      "release_offset": 0.08,
+      "commanded_picker_y": 0.10500000000000001
+    }
+  ],
+  "cases": [
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 0
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 0
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 0
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 0
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 1
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 1
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 1
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 1
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 1
+    },
+    {
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 1
+    },
+    {
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 1
+    },
+    {
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_low",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_mid",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "direct_high",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_low",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_mid",
+      "repeat": 1
+    },
+    {
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "action": "forward_sweep_high",
+      "repeat": 1
+    }
+  ],
+  "smoke": [
+    {
+      "material": "firm",
+      "action": "historical_direct"
+    },
+    {
+      "material": "firm",
+      "action": "historical_raised"
+    },
+    {
+      "material": "firm",
+      "action": "forward_sweep_low"
+    },
+    {
+      "material": "firm",
+      "action": "forward_sweep_high"
+    },
+    {
+      "material": "both_soft",
+      "action": "historical_direct"
+    },
+    {
+      "material": "both_soft",
+      "action": "historical_raised"
+    },
+    {
+      "material": "both_soft",
+      "action": "forward_sweep_low"
+    },
+    {
+      "material": "both_soft",
+      "action": "forward_sweep_high"
+    }
+  ],
+  "blockers": [
+    "Implement and test moving-release command semantics and actual telemetry",
+    "Check all-particle clearance and workspace on firm/soft smoke",
+    "Verify historical direct/raised equivalence to new direct low/high; count distinct anchors if needed",
+    "Freeze motion shape/timing and qualitative usability rubric before scored outcomes",
+    "Obtain explicit allocation/time/episode budget including smoke and anchors"
+  ],
+  "evaluation": {
+    "metrics": [
+      "triangle_union_target_coverage",
+      "triangle_union_outside_fraction",
+      "triangle_union_iou"
+    ],
+    "selection": "shared mean IoU and material-specific IoU chosen on one repeat, evaluated on other; reverse",
+    "practical_baseline": "shared maximum usable count under predeclared blinded qualitative rubric, with ambiguous cases retained",
+    "outcomes": [
+      "go_to_observation_audit_only",
+      "stop_shared_sufficient",
+      "stop_action_family_inadequate",
+      "inconclusive"
+    ],
+    "training": false
+  }
+}
