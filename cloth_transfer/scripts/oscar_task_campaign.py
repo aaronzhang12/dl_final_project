@@ -15,7 +15,7 @@ from cloth_transfer.analysis.task_review import write_task_review
 
 CAMPAIGN = "task-screen-v1"
 BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b")
-LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32), "layfold-speed-v1": (1, 48), "layfold-timing-v1": (1, 48)}
+LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32), "layfold-speed-v1": (1, 48), "layfold-timing-v1": (1, 48), "placement-height-v1": (1, 8)}
 
 
 def reserve(ledger, batch):
@@ -46,13 +46,15 @@ def reserve(ledger, batch):
         order = ("suspended_speed",)
     elif ledger["id"] == "layfold-timing-v1":
         order = ("suspended_timing",)
+    elif ledger["id"] == "placement-height-v1":
+        order = ("placement_height",)
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
              "batch": batch, "commit": ledger["approved_code"], "plan": plan,
              "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
              "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
-             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else 20, "memory_gib": 32, "created_at": operations.timestamp(),
+             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" else 20), "memory_gib": 32, "created_at": operations.timestamp(),
              "camera_position": settings_for({}, plan["cases"][0])["camera_position"],
              "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
@@ -80,6 +82,8 @@ def audit(root, entry):
         if screen.resolve() not in episode.parents:
             raise ValueError("Unsafe episode path")
         if not row["valid"]:
+            if entry["batch"] == "placement_height":
+                raise ValueError("Invalid placement smoke episode")
             continue
         record = json.loads((episode / "manifest.json").read_text())
         expected_settings = settings_for(base, case)
@@ -90,10 +94,22 @@ def audit(root, entry):
             raise ValueError("Runtime provenance/release mismatch")
         if record["metrics"] != row["metrics"]:
             raise ValueError("Metric summary mismatch")
-        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing"):
+        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing", "placement_height"):
             minimum = record["setup"].get("all_particles_min_height", 0)
             if not math.isfinite(minimum) or minimum <= .015:
                 raise ValueError("Task-invalid suspended start: some cloth is too close to the table")
+        if entry["batch"] == "placement_height":
+            import numpy as np
+            shared = screen / ("start-" + case["material"] + ".npz")
+            import hashlib
+            if hashlib.sha256(shared.read_bytes()).hexdigest() != record["setup"]["shared_start_sha256"]:
+                raise ValueError("Shared start hash mismatch")
+            saved = np.load(shared, allow_pickle=False)
+            actual = np.load(episode / "geometry.npz", allow_pickle=False)
+            if not np.array_equal(saved["positions"].reshape(-1,4)[:,:3], actual["task_initial"]):
+                raise ValueError("Placement initial cloth differs from shared saved state")
+            if any("actual_picker_after" not in c for c in record["commands"]):
+                raise ValueError("Missing actual picker telemetry")
         if case["task"] == "laydown_fold":
             executed = [command for command in record["commands"] if command["phase"] in ("laydown", "fold_over")]
             if [(command["phase"], command["targets"]) for command in executed] != [tuple(item) for item in record["planned_path"]]:
@@ -131,7 +147,7 @@ def collect(remote, directory, entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera"))
-    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing"))
+    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height"))
     parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")
@@ -147,7 +163,7 @@ def main():
                       "approved_code": operations.git("rev-parse", "HEAD"), "host": "oscar-login009",
                       "batches": [], "parallel_after_smoke": args.campaign == CAMPAIGN,
                       "budget": {"jobs": LAYFOLD_BUDGETS.get(args.campaign, (args.jobs, 300))[0],
-                                 "minutes_per_job": 40 if args.campaign == "layfold-v2" else 20, "episodes": LAYFOLD_BUDGETS.get(args.campaign, (args.jobs, 300))[1],
+                                 "minutes_per_job": 40 if args.campaign == "layfold-v2" else (10 if args.campaign == "placement-height-v1" else 20), "episodes": LAYFOLD_BUDGETS.get(args.campaign, (args.jobs, 300))[1],
                                                  "gpus_per_job": 1, "memory_gib": 32}}
             directory.mkdir(parents=True, exist_ok=True)
             operations.atomic_json(path, ledger)

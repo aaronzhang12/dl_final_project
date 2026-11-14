@@ -88,3 +88,10 @@
   Reuse existing 2/3-second endpoints with explicit cross-run provenance; follow
   SUSPENDED_TIMING.md. No retries, training or automatic expansion. Preserve the
   previous failed fixed-deadline finding; this is a revised joint-selection test.
+
+- Aaron authorized the corrected-height placement smoke after the historical
+  placement audit. Bound placement-height-v1 to one 10-minute single-GPU job,
+  32 GiB/four CPUs, eight placements (four calibration materials x historical
+  direct/raised release, one replay each). Common .42 pickup, shared exposed
+  suspended state per material, whole-cloth clearance check, top/side renders
+  and actual picker telemetry. No sweep, training, retries or automatic expansion.

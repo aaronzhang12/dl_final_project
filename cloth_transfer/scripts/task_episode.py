@@ -18,6 +18,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--shared-start", type=Path)
     args = parser.parse_args()
     case = json.loads(args.config.read_text())
     settings = settings_for(json.loads((ROOT / "configs/probe_visual.json").read_text()), case)
@@ -49,12 +50,12 @@ def main():
         diagnostic_cameras = {
             "top": {"pos": [0.0, case.get("top_camera_height", 0.8), 0.0], "angle": [0.0, -np.pi / 2, 0.0], "width": 480, "height": 480},
             "side": {"pos": [0.0, 0.33, 0.8], "angle": [0.0, -0.2, 0.0], "width": 480, "height": 480}}
-        if task == "laydown_fold":
+        if task == "laydown_fold" or case.get("placement_height_smoke"):
             record["diagnostic_cameras"] = diagnostic_cameras
 
         def capture(phase):
             frame = "frames/{:05d}.png".format(step)
-            if task == "laydown_fold":
+            if task == "laydown_fold" or case.get("placement_height_smoke"):
                 canvas = Image.new("RGB", (960, 660), "white")
                 drawing = ImageDraw.Draw(canvas)
                 for column, view in enumerate(("top", "side")):
@@ -73,10 +74,15 @@ def main():
                     points = [project(targets[0]) for label, targets in planned if label == segment]
                     if len(points) > 1:
                         drawing.line(points, fill="#da7a15" if segment == "laydown" else "#2867bb", width=2)
-                current = project(environment.picker_positions()[0])
-                drawing.ellipse([current[0]-3, current[1]-3, current[0]+3, current[1]+3], fill="black")
-                drawing.text((12, 517), "y (height)", fill="black")
-                drawing.text((260, 640), "x", fill="black")
+                if case.get("placement_height_smoke"):
+                    drawing.rectangle([0, 510, 960, 660], fill="white")
+                    drawing.text((15, 530), "PLACEMENT HEIGHT SMOKE | actual synchronized top/side renders", fill="black")
+                    drawing.text((15, 555), "Common .42 pickup | historical stopped release | no fold-over phase", fill="black")
+                if not case.get("placement_height_smoke"):
+                    current = project(environment.picker_positions()[0])
+                    drawing.ellipse([current[0]-3, current[1]-3, current[0]+3, current[1]+3], fill="black")
+                    drawing.text((12, 517), "y (height)", fill="black")
+                    drawing.text((260, 640), "x", fill="black")
                 canvas.save(str(args.output / frame))
             else:
                 Image.fromarray(environment.get_image(480, 480)).save(str(args.output / frame))
@@ -84,12 +90,17 @@ def main():
 
         def execute(targets, grip, phase):
             nonlocal step
+            picker_before = environment.picker_positions().copy() if case.get("placement_height_smoke") else None
             action, reward, info = environment.step_targets(targets, grip)
             if not np.isfinite(environment.particles()).all():
                 raise ValueError("Non-finite simulated state")
             step += 1
             record["commands"].append({"step": step, "targets": np.asarray(targets).tolist(),
                                        "grip": bool(grip), "phase": phase})
+            if case.get("placement_height_smoke"):
+                after = environment.picker_positions().copy()
+                record["commands"][-1].update(actual_picker_before=picker_before.tolist(),
+                    actual_picker_after=after.tolist(), actual_interval_velocity=((after-picker_before)/.01).tolist())
             if step % 5 == 0:
                 capture(phase)
 
@@ -174,14 +185,45 @@ def main():
             acquire(moving, "second_grasp")
             record["setup"].update(initialization="physical first half-fold then corner regrasp",
                                     caveat="Point pickers grasp one particle each, NOT both layers. First-fold state depends on material.")
+        if case.get("placement_height_smoke"):
+            if args.shared_start is None:
+                raise ValueError("Placement smoke requires a shared suspended start")
+            getters = {"positions": pyflex.get_positions, "velocities": pyflex.get_velocities,
+                       "shapes": pyflex.get_shape_states, "phases": pyflex.get_phases}
+            if args.shared_start.exists():
+                saved = np.load(str(args.shared_start), allow_pickle=False)
+                if not np.array_equal(saved["canonical"], canonical):
+                    raise ValueError("Canonical geometry differs from shared start")
+                pyflex.set_positions(saved["positions"])
+                pyflex.set_velocities(saved["velocities"])
+                pyflex.set_shape_states(saved["shapes"])
+                pyflex.set_phases(saved["phases"])
+                environment.action_tool.picked_particles = saved["picked"].tolist()
+                environment.action_tool.particle_inv_mass = saved["inverse_mass"].copy()
+                if any(not np.array_equal(getter(), saved[key]) for key, getter in getters.items()):
+                    raise ValueError("Restored exposed state differs")
+                record["setup"]["shared_start_role"] = "restored"
+            else:
+                np.savez_compressed(str(args.shared_start), canonical=canonical,
+                    picked=np.asarray(environment.action_tool.picked_particles, dtype=int),
+                    inverse_mass=environment.action_tool.particle_inv_mass,
+                    **{key: getter() for key, getter in getters.items()})
+                record["setup"]["shared_start_role"] = "created"
+            import hashlib
+            record["setup"]["shared_start_sha256"] = hashlib.sha256(args.shared_start.read_bytes()).hexdigest()
+            record["setup"]["shared_start_note"] = "Restored exposed PyFlex arrays and picker grasp state; internal solver state is not serialized. Deterministic replay, not independent robustness."
         task_initial = environment.particles().copy()
-        if task == "laydown_fold":
+        if task == "laydown_fold" or case.get("placement_height_smoke"):
             free_edge = task_initial[np.arange(dimx - 1, dimx * dimz, dimx)]
             record["setup"].update(all_particles_min_height=float(task_initial[:, 1].min()),
                                     free_edge_min_height=float(free_edge[:, 1].min()),
                                     free_edge_median_height=float(np.median(free_edge[:, 1])),
                                     free_edge_near_table_fraction=float(np.mean(free_edge[:, 1] <= .015)),
                                     setup_diagnostics_only=True)
+        if case.get("placement_height_smoke"):
+            record["setup"]["near_table_fraction"] = float(np.mean(task_initial[:, 1] <= .015))
+            if float(task_initial[:, 1].min()) <= .015:
+                raise ValueError("Placement setup failed whole-cloth clearance")
         record["task_start_time"] = step * 0.01
         ends = canonical[stationary].copy()
         if task == "hanging_laydown":

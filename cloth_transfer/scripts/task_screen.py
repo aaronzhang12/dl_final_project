@@ -27,12 +27,16 @@ def main():
         if plan["batch"] in ("layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing"):
             name += "-repeat-" + str(case["repeat"])
         config = args.output / (name + ".json")
+        extra = []
+        if plan["batch"] == "placement_height":
+            extra = ["--shared-start", str(args.output / ("start-" + case["material"] + ".npz"))]
+
         config.write_text(json.dumps(case, indent=2))
         print("Running " + name, flush=True)
         with (args.output / (name + ".log")).open("w") as handle:
             try:
                 result = subprocess.run(["bash", str(ROOT / "scripts/softgym.sh"), "task",
-                                         "--config", str(config), "--output", str(args.output / name)],
+                                         "--config", str(config), "--output", str(args.output / name)] + extra,
                                         stdout=handle, stderr=subprocess.STDOUT, timeout=120)
                 exit_code = result.returncode
             except subprocess.TimeoutExpired:
@@ -47,6 +51,8 @@ def main():
             row["error"] = str(error)
         rows.append(row)
         (args.output / "summary.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
+        if plan["batch"] == "placement_height" and not row["valid"]:
+            raise RuntimeError("Stop corrected-height smoke after invalid placement")
         if exit_code in (124, 134, -6, -11):
             raise RuntimeError("Fatal runtime failure; stopping batch")
 

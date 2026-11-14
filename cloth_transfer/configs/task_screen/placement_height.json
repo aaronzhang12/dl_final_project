@@ -1,0 +1,165 @@
+{
+  "batch": "placement_height",
+  "cases": [
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.0,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "slow",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.08,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "high_release",
+      "material": "firm",
+      "stiffness": [
+        0.8,
+        1.0,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.0,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "slow",
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.08,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "high_release",
+      "material": "bend_soft",
+      "stiffness": [
+        0.8,
+        0.03,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.0,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "slow",
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.08,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "high_release",
+      "material": "stretch_soft",
+      "stiffness": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.0,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "slow",
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    },
+    {
+      "duration": 2.0,
+      "arc": 0.0,
+      "forward": 0.0,
+      "release_height": 0.08,
+      "hang_height": 0.42,
+      "disturbance": 0.035,
+      "settle_seconds": 1.5,
+      "task": "hanging_laydown",
+      "variant": "high_release",
+      "material": "both_soft",
+      "stiffness": [
+        0.2,
+        0.03,
+        0.9
+      ],
+      "repeat": 0,
+      "top_camera_height": 0.9,
+      "placement_height_smoke": true
+    }
+  ]
+}

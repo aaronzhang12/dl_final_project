@@ -36,6 +36,12 @@ def variants(task):
 
 
 def batch_plan(batch):
+    if batch == "placement_height":
+        return [dict(v, material=m, stiffness=stiffness, repeat=0,
+                     hang_height=.42, top_camera_height=.9, placement_height_smoke=True)
+                for m, stiffness in MATERIALS.items()
+                for v in variants("hanging_laydown") if v["variant"] in ("slow", "high_release")]
+
     if batch == "suspended_timing":
         from cloth_transfer.control.layfold import suspended_timing_variants
         return [dict(variant, material=material, stiffness=stiffness, repeat=repeat)
