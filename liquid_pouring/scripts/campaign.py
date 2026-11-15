@@ -24,7 +24,7 @@ def audit(entry,dest):
   assert all(sum(t['counts'])==1152 for t in record['trace'])
   assert all((dest/'screen'/row['episode']/f['path']).is_file() for f in record['frames'])
 def main():
- p=argparse.ArgumentParser();p.add_argument('operation',choices=['init','submit','status','collect','review']);p.add_argument('--plan');p.add_argument('--evidence');p.add_argument('--retry-of');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('operation',choices=['init','submit','status','collect','review','stop']);p.add_argument('--plan');p.add_argument('--evidence');p.add_argument('--retry-of');a=p.parse_args()
  with op.exclusive(ROOT/'cloth_transfer/runs/campaigns/.lock'):
   BASE.mkdir(exist_ok=True)
   if a.operation=='init':
@@ -34,6 +34,7 @@ def main():
   ledger=json.loads(LEDGER.read_text());remote=op.Remote(ledger['host'])
   try:
    if a.operation=='submit':
+    if ledger.get('closed'):raise ValueError('Pilot closed at feasibility gate; new science requires a separately authorized plan')
     clean();planpath=Path(a.plan);relative=planpath.as_posix()
     if not re.fullmatch(r'liquid_pouring/configs/[a-z0-9_-]+\.json',relative):raise ValueError('Plan must be versioned')
     plan=json.loads((ROOT/relative).read_text());entries=ledger['batches'];n=len(plan['cases'])
@@ -76,6 +77,9 @@ def main():
      assert entry['state']=='COMPLETED';audit(entry,dest);entry['state']='COLLECTED'
     except Exception as e:entry.update(state='REVIEW_REQUIRED',error=repr(e))
     print(entry['state'],dest)
+   elif a.operation=='stop':
+    if not a.evidence or ledger['batches'][-1]['state'] not in ('COLLECTED','REVIEW_REQUIRED'):raise ValueError('Collect and review before closing')
+    ledger['closed']=dict(at=op.timestamp(),decision='fix_feasibility',evidence=a.evidence)
    elif a.operation=='review':
     entry=ledger['batches'][-1]
     if entry['state'] not in ('COLLECTED','REVIEW_REQUIRED') or not a.evidence:raise ValueError('Collected artifacts and actual render evidence required')

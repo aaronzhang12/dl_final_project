@@ -17,7 +17,7 @@ for v,col in zip((2,6,10),('tab:blue','tab:orange','tab:green')):
   if not group:continue
   for ax,key in zip(axes,('receiver','outside')):ax.plot([r['hold'] for r in group],[r[key] for r in group],style,color=col,label='setting {} / replay {}'.format(v,repeat))
 for ax,y in zip(axes,('Delivered dose (% initial fill)','Outside both cups (% initial fill)')):ax.set_xlabel('Hold time (s)');ax.set_ylabel(y);ax.grid(alpha=.3)
-axes[0].axhline(50,color='black',ls=':',label='Target');axes[0].legend(fontsize=7);fig.tight_layout();fig.savefig(str(root/'dose-curves.png'),dpi=180)
+axes[0].axhline(50,color='black',ls=':',label='Target');axes[0].legend(fontsize=7);axes[0].set_ylim(0,55);axes[1].set_ylim(0,max(1,max((r['outside'] for r in rows),default=0)*1.1));fig.suptitle('Measured hold endpoints; connecting lines are guides only');fig.tight_layout();fig.savefig(str(root/'dose-curves.png'),dpi=180)
 report={}
 if {r['repeat'] for r in rows}=={0,1}:
  holds=sorted(set(r['hold'] for r in rows));resolution=100/1152

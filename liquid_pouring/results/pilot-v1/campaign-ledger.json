@@ -1,0 +1,383 @@
+{
+  "id": "liquid-pilot-v1",
+  "host": "oscar",
+  "approved_by": "Aaron: 2026-11-15 liquid pilot and autonomous diagnosed retries",
+  "budget": {
+    "jobs": 8,
+    "episodes": 96,
+    "minutes_per_job": 20,
+    "memory_gib": 32,
+    "gpus": 1,
+    "cpus": 4,
+    "retries": 2
+  },
+  "batches": [
+    {
+      "token": "cloth-liquid-v1-0",
+      "kind": "liquid",
+      "commit": "dda7a3fbb5b9f0b3e357861163c85e4507595bc1",
+      "plan_path": "liquid_pouring/configs/smoke.json",
+      "plan": {
+        "stage": "smoke",
+        "angle": 60,
+        "ramp": 1.5,
+        "settle": 3,
+        "probe_angle": 15,
+        "probe_ramp": 0.5,
+        "cases": [
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          }
+        ]
+      },
+      "plan_hash": "d247d57a6d90a830c7b6d35609fa31366a8f41fa23e7b7dc32eb01d954a3780e",
+      "episodes": 9,
+      "reserved_gpu_minutes": 20,
+      "memory_gib": 32,
+      "created_at": "2026-11-15T21:39:43.859405+00:00",
+      "state": "REVIEW_REQUIRED",
+      "rationale": "Authorized no-training liquid pilot: verify fixed scene, three nonpouring probes and six hold endpoint pours before scored collection.",
+      "retry_of": null,
+      "job_id": "9146166",
+      "exit_code": "1:0",
+      "checked_at": "2026-11-15T21:41:12.464346+00:00",
+      "last_poll_epoch": 1794778872.465135,
+      "slurm_state": "FAILED",
+      "error": "AssertionError()"
+    },
+    {
+      "token": "cloth-liquid-v1-1",
+      "kind": "liquid",
+      "commit": "171b987bac9dfb9a9e2c7e4ee1d3ef40ba8f48ca",
+      "plan_path": "liquid_pouring/configs/smoke.json",
+      "plan": {
+        "stage": "smoke",
+        "angle": 60,
+        "ramp": 1.5,
+        "settle": 3,
+        "probe_angle": 15,
+        "probe_ramp": 0.5,
+        "cases": [
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          }
+        ]
+      },
+      "plan_hash": "d247d57a6d90a830c7b6d35609fa31366a8f41fa23e7b7dc32eb01d954a3780e",
+      "episodes": 9,
+      "reserved_gpu_minutes": 20,
+      "memory_gib": 32,
+      "created_at": "2026-11-15T21:42:16.931172+00:00",
+      "state": "REVIEW_REQUIRED",
+      "rationale": "Job 9146166 failed before simulation: ModuleNotFoundError shapely. Install pinned Shapely 1.8.5.post1 in allocation-local dependency directory; preserve all science settings. User authorized autonomous diagnosed retries.",
+      "retry_of": "cloth-liquid-v1-0",
+      "job_id": "9146203",
+      "exit_code": "1:0",
+      "checked_at": "2026-11-15T21:44:15.831089+00:00",
+      "last_poll_epoch": 1794779055.832008,
+      "slurm_state": "FAILED",
+      "error": "AssertionError()",
+      "reviewed": true,
+      "review_evidence": "Actual initial, peak-probe, and last-pour frames reviewed: surface occluded behind source wall. Probe v2 retained all 1152 particles. Pour rejected at t=.73 s and actual angle .4922 rad. Setup failure, not dose evidence. Raise common source base .30 to .42 and steepen common camera; rerun smoke before scoring."
+    },
+    {
+      "token": "cloth-liquid-v1-2",
+      "kind": "liquid",
+      "commit": "c52cd07d4c36bb9db66cc47024922b70ce031420",
+      "plan_path": "liquid_pouring/configs/smoke_scene.json",
+      "plan": {
+        "stage": "smoke_scene",
+        "angle": 60,
+        "ramp": 1.5,
+        "settle": 3,
+        "probe_angle": 15,
+        "probe_ramp": 0.5,
+        "cases": [
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          }
+        ],
+        "source_y": 0.42,
+        "camera_position": [
+          0.14,
+          1.25,
+          0.9
+        ],
+        "camera_angle": [
+          0,
+          -0.95,
+          0
+        ]
+      },
+      "plan_hash": "ad1c9092cb4e5e076e167c499a556307725fe64bf437054e8f6f171f7e4c0d8a",
+      "episodes": 9,
+      "reserved_gpu_minutes": 20,
+      "memory_gib": 32,
+      "created_at": "2026-11-15T21:46:06.002032+00:00",
+      "state": "COLLECTED",
+      "rationale": "Reviewed scientific setup correction: raise common source base to .42 (conservative lowest cup bound .252 above receiver .22) and steepen fixed camera to reveal surface. Same fixed fill, materials, angle, ramp and holds; no scored outcomes yet.",
+      "retry_of": null,
+      "job_id": "9146281",
+      "exit_code": "0:0",
+      "checked_at": "2026-11-15T21:49:08.318780+00:00",
+      "last_poll_epoch": 1794779348.321005,
+      "slurm_state": "COMPLETED",
+      "reviewed": true,
+      "review_evidence": "Reviewed peak probes, 60-degree hold and final actual frames for all three settings. All 9 valid; probes never left source; actual 60-degree motions accepted; 0 and 2 s holds deliver exactly 0 with no outside liquid. Independent quaternion masks agree at every sample. Camera reveals blue surface but source rim clips top: recenter fixed camera before scoring. Use the single authorized steeper common-angle check at 80 degrees."
+    },
+    {
+      "token": "cloth-liquid-v1-3",
+      "kind": "liquid",
+      "commit": "271d88203e4fd509926b6883a8a6a0d33b2be0a6",
+      "plan_path": "liquid_pouring/configs/smoke_angle.json",
+      "plan": {
+        "stage": "smoke_angle",
+        "angle": 80,
+        "ramp": 1.5,
+        "settle": 3,
+        "probe_angle": 15,
+        "probe_ramp": 0.5,
+        "cases": [
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 2,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 6,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "probe",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 0
+          },
+          {
+            "viscosity": 10,
+            "repeat": 0,
+            "kind": "pour",
+            "hold": 2
+          }
+        ],
+        "source_y": 0.42,
+        "camera_position": [
+          0.14,
+          1.65,
+          0.9
+        ],
+        "camera_angle": [
+          0,
+          -0.95,
+          0
+        ]
+      },
+      "plan_hash": "cba4d0efe43cebcf214ab453f925ff612c0c81c8f676bea35e7136ea5b9a5740",
+      "episodes": 9,
+      "reserved_gpu_minutes": 20,
+      "memory_gib": 32,
+      "created_at": "2026-11-15T21:50:55.647263+00:00",
+      "state": "COLLECTED",
+      "rationale": "All settings retain 100 percent at 60 degrees through both endpoint holds. Predeclared single steeper common angle: 80 degrees, same 1.5 s ramps and 0/2 s endpoints. Recenter fixed camera to keep the complete source rim visible. No scored selection yet.",
+      "retry_of": null,
+      "job_id": "9146370",
+      "exit_code": "0:0",
+      "checked_at": "2026-11-15T21:52:29.132774+00:00",
+      "last_poll_epoch": 1794779549.134475,
+      "slurm_state": "COMPLETED",
+      "reviewed": true,
+      "review_evidence": "Inspected all six 80-degree final frames and probe filmstrips at 0,.75,1.5,1.8,2.2,3 seconds for all three settings. Rims remain framed; blue surface visible; all probes contained. Zero hold delivers 38.19\u201338.80%, 2-second hold 46.27\u201347.40%, nominal outside 0. Independent quaternion audit and stock endpoint counts agree. Boundary +/- .001 gives identical doses. No target bracket after permitted steeper-angle check; stop before scored collection."
+    }
+  ],
+  "closed": {
+    "at": "2026-11-15T21:56:44.790136+00:00",
+    "decision": "fix_feasibility",
+    "evidence": "Decision: fix the common motion dose-range feasibility issue before learning. The tested 60/80-degree smoke endpoints do not bracket target 50 for any setting. Do not execute scored grid, interpolation, feedback or training under this closed pilot."
+  }
+}

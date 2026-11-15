@@ -118,3 +118,8 @@
   liquid_pouring/README.md. Preserve all cloth campaigns. Keep locks, duplicate
   protection, provenance, failure accounting and visual review. No training,
   DINOv2 features, larger campaign or unbounded retry loop.
+- Liquid pilot v1 is now closed at the bracketing gate: 60-degree endpoints gave
+  zero dose; the permitted 80-degree check reached at most 47.40% versus 50%.
+  See liquid_pouring/results/pilot-v1/report.md. No scored grid or training ran.
+  Preserve the closed ledger and failures; do not consume remaining reservation
+  for a new scientific sweep without a newly authorized plan.

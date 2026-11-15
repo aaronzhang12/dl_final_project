@@ -31,3 +31,12 @@ The source fill/geometry is fixed. Independently reconstructed deterministic gri
 are reproducibility checks, not independent randomized trials. Exact exposed states
 are restored without stock set_state's five hidden steps; internal solver state is
 not fully exposed. RGB is unannotated; particle diagnostics are never encoder input.
+
+## Completed pilot disposition
+
+The pilot is closed at its feasibility gate. See
+[the results report](results/pilot-v1/report.md) and
+[actual clips and frames](results/pilot-v1/index.html). The 60-degree endpoints
+transferred nothing; the one permitted 80-degree check delivered 38.19–47.40%
+across tested holds, below the 50% target. No scored grid or training was run.
+The remaining reservation is not authorization to continue a new angle sweep.
