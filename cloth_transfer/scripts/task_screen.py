@@ -3,6 +3,8 @@
 import argparse
 import json
 import subprocess
+import shutil
+import hashlib
 import sys
 from pathlib import Path
 
@@ -21,14 +23,20 @@ def main():
         raise ValueError("Plan differs from predefined batch")
     args.output.mkdir(parents=True, exist_ok=False)
     (args.output / "plan.json").write_text(json.dumps(plan, indent=2))
+    if plan['batch'] == 'placement_completion':
+        source = Path.home() / 'scratch/cloth-transfer/runs/task-screen-9106967/screen/start-bend_soft-r1.npz'
+        expected = json.loads((ROOT / 'configs/task_screen/placement_completion_source.json').read_text())
+        if hashlib.sha256(source.read_bytes()).hexdigest() != expected['start_sha256']:
+            raise ValueError('Original suspended state changed')
+        shutil.copy2(str(source), str(args.output / source.name))
     rows = []
     for case in plan["cases"]:
         name = "-".join(case[key] for key in ("task", "material", "variant"))
-        if plan["batch"] in ("layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_sweep_smoke", "placement_grid"):
+        if plan["batch"] in ("layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_sweep_smoke", "placement_grid", "placement_completion"):
             name += "-repeat-" + str(case["repeat"])
         config = args.output / (name + ".json")
         extra = []
-        if plan["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid"):
+        if plan["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion"):
             extra = ["--shared-start", str(args.output / ("start-" + case["material"] + ("-r" + str(case["repeat"]) if case.get("placement_family") else "") + ".npz"))]
 
         config.write_text(json.dumps(case, indent=2))
@@ -51,7 +59,7 @@ def main():
             row["error"] = str(error)
         rows.append(row)
         (args.output / "summary.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
-        if plan["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid") and not row["valid"]:
+        if plan["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion") and not row["valid"]:
             raise RuntimeError("Stop corrected-height smoke after invalid placement")
         if exit_code in (124, 134, -6, -11):
             raise RuntimeError("Fatal runtime failure; stopping batch")

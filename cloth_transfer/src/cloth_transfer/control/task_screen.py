@@ -36,6 +36,8 @@ def variants(task):
 
 
 def batch_plan(batch):
+    if batch == "placement_completion":
+        return batch_plan("placement_grid")[34:]
     if batch in ("placement_sweep_smoke", "placement_grid"):
         from cloth_transfer.control.placement import placement_variants
         return [dict(v, material=m, stiffness=stiffness, repeat=r)

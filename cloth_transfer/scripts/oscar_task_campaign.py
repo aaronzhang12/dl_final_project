@@ -20,6 +20,10 @@ LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (
 
 def reserve(ledger, batch):
     entries = ledger["batches"]
+    if batch == "placement_completion":
+        if (ledger['id'] != 'placement-grid-v1' or len(entries) != 2
+                or not ledger.get('completion_approval') or entries[-1]['state'] != 'REVIEW_REQUIRED'):
+            raise ValueError('Explicit failed-grid completion approval required')
     plan = {"batch": batch, "cases": batch_plan(batch)}
     if len(entries) >= ledger["budget"]["jobs"] or sum(entry["episodes"] for entry in entries) + len(plan["cases"]) > ledger["budget"].get("episodes", 300):
         raise ValueError("Task screen budget exhausted")
@@ -31,9 +35,9 @@ def reserve(ledger, batch):
         smoke = next((entry for entry in entries if entry["batch"] == "smoke_camera"), entries[0])
         if smoke["state"] != "COLLECTED" or not smoke.get("reviewed"):
             raise ValueError("Collect and visually review smoke before queueing the grid")
-        if any(entry["state"] in ("SUBMISSION_UNKNOWN", "REVIEW_REQUIRED") for entry in entries):
+        if any(entry["state"] in ("SUBMISSION_UNKNOWN", "REVIEW_REQUIRED") for entry in entries) and batch != "placement_completion":
             raise ValueError("Resolve unknown submissions or failures first")
-        if not ledger.get("parallel_after_smoke") and (entries[-1]["state"] != "COLLECTED" or not entries[-1].get("reviewed")):
+        if batch != "placement_completion" and not ledger.get("parallel_after_smoke") and (entries[-1]["state"] != "COLLECTED" or not entries[-1].get("reviewed")):
             raise ValueError("Collect and visually review previous batch first")
     order = BATCHES if ledger.get("camera_revision") else tuple(name for name in BATCHES if name != "smoke_camera")
     if ledger["id"] == "layfold-v1":
@@ -49,14 +53,14 @@ def reserve(ledger, batch):
     elif ledger["id"] == "placement-height-v1":
         order = ("placement_height",)
     elif ledger["id"] == "placement-grid-v1":
-        order = ("placement_sweep_smoke", "placement_grid")
+        order = ("placement_sweep_smoke", "placement_grid", "placement_completion")
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
              "batch": batch, "commit": ledger["approved_code"], "plan": plan,
              "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
              "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
-             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" or batch == "placement_sweep_smoke" else 20), "memory_gib": 32, "created_at": operations.timestamp(),
+             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" or batch in ("placement_sweep_smoke", "placement_completion") else 20), "memory_gib": 32, "created_at": operations.timestamp(),
              "camera_position": settings_for({}, plan["cases"][0])["camera_position"],
              "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
@@ -84,7 +88,7 @@ def audit(root, entry):
         if screen.resolve() not in episode.parents:
             raise ValueError("Unsafe episode path")
         if not row["valid"]:
-            if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid"):
+            if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion"):
                 raise ValueError("Invalid placement smoke episode")
             continue
         record = json.loads((episode / "manifest.json").read_text())
@@ -96,11 +100,11 @@ def audit(root, entry):
             raise ValueError("Runtime provenance/release mismatch")
         if record["metrics"] != row["metrics"]:
             raise ValueError("Metric summary mismatch")
-        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid"):
+        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion"):
             minimum = record["setup"].get("all_particles_min_height", 0)
             if not math.isfinite(minimum) or minimum <= .015:
                 raise ValueError("Task-invalid suspended start: some cloth is too close to the table")
-        if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid"):
+        if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion"):
             import numpy as np
             shared = screen / ("start-" + case["material"] + ("-r" + str(case["repeat"]) if case.get("placement_family") else "") + ".npz")
             import hashlib
@@ -159,8 +163,8 @@ def collect(remote, directory, entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera", "repair-local-submission"))
-    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid"))
+    parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera", "repair-local-submission", "approve-completion"))
+    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid", "placement_completion"))
     parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")
@@ -184,7 +188,28 @@ def main():
         ledger = json.loads(path.read_text())
         remote = operations.Remote(ledger["host"])
         try:
-            if args.operation == "repair-local-submission":
+            if args.operation == "approve-completion":
+                if ledger['id'] != 'placement-grid-v1' or ledger.get('completion_approval') or not args.approved_by or not args.evidence or operations.git('status', '--porcelain'):
+                    raise ValueError('One explicit committed completion approval required')
+                if len(ledger['batches']) != 2 or ledger['batches'][1].get('job_id') != '9106967' or ledger['batches'][1]['state'] != 'REVIEW_REQUIRED':
+                    raise ValueError('Not the known failed placement grid')
+                rows = json.loads((directory/'roots/cloth-t-placement-grid-v1-1/screen/summary.json').read_text())
+                expected = batch_plan('placement_grid')
+                if len(rows) != 35 or not all(r['valid'] for r in rows[:34]) or rows[34]['valid']:
+                    raise ValueError('Unexpected completed cells')
+                for row, case in zip(rows, expected):
+                    if any(row[k] != case[k] for k in ('task','material','variant','repeat')):
+                        raise ValueError('Unexpected cell order')
+                # Scientific execution code and all original settings must remain frozen.
+                frozen = ['cloth_transfer/scripts/task_episode.py', 'cloth_transfer/src/cloth_transfer/control/placement.py', 'cloth_transfer/src/cloth_transfer/control/trajectory.py', 'cloth_transfer/src/cloth_transfer/sim', 'cloth_transfer/containers', 'cloth_transfer/configs/task_screen/placement_grid.json']
+                if operations.git('diff', ledger['approved_code'], 'HEAD', '--', *frozen):
+                    raise ValueError('Completion cannot alter scientific execution')
+                ledger['completion_approval'] = dict(approved_by=args.approved_by, evidence=args.evidence,
+                    old_commit=ledger['approved_code'], new_commit=operations.git('rev-parse','HEAD'),
+                    old_budget=ledger['budget'].copy(), failed_job='9106967', at=operations.timestamp())
+                ledger['approved_code'] = operations.git('rev-parse','HEAD')
+                ledger['budget'].update(jobs=3, episodes=66)
+            elif args.operation == "repair-local-submission":
                 if ledger["id"] != "placement-height-v1" or len(ledger["batches"]) != 1 or ledger.get("local_submission_repair"):
                     raise ValueError("Only the known pre-Slurm placement resource-check failure may be repaired")
                 entry = ledger["batches"][0]

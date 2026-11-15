@@ -32,3 +32,18 @@ class PlacementGridTests(unittest.TestCase):
         self.assertIn('--time=00:20:00',submission_script(ledger,f))
         for x in (e,f):self.assertEqual(x['plan'],json.loads((ROOT.parent/x['plan_path']).read_text()))
         with self.assertRaises(ValueError):reserve(ledger,'placement_grid')
+
+    def test_completion_is_exact_and_bounded(self):
+        plan=batch_plan('placement_completion')
+        self.assertEqual(plan,batch_plan('placement_grid')[34:])
+        self.assertEqual(len(plan),14)
+        ledger=dict(id='placement-grid-v1',approved_code='b'*40,budget=dict(jobs=3,episodes=66),batches=[
+            dict(batch='placement_sweep_smoke',episodes=4,state='COLLECTED',reviewed=True),
+            dict(batch='placement_grid',episodes=48,state='REVIEW_REQUIRED')])
+        with self.assertRaises(ValueError):reserve(ledger,'placement_completion')
+        ledger['completion_approval']={'approved_by':'Aaron'}
+        e=reserve(ledger,'placement_completion')
+        self.assertEqual(e['episodes'],14)
+        self.assertIn('--time=00:10:00',submission_script(ledger,e))
+        self.assertEqual(e['plan'],json.loads((ROOT.parent/e['plan_path']).read_text()))
+        with self.assertRaises(ValueError):reserve(ledger,'placement_completion')

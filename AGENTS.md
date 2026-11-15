@@ -103,3 +103,11 @@
   before the frozen grid. Same .42 start, matched exposed states per material/
   repeat; report flatness, triangle coverage, outside fraction and IoU separately.
   No training, adaptive per-material tuning or automatic budget expansion.
+
+- Aaron explicitly authorized completing the 14 missing placement-grid-v1 outcomes
+  after CUDA initialization failure in job 9106967. Use approve-completion on the
+  same ledger: one additional 10-minute GPU allocation, 32 GiB/four CPUs, exactly
+  original cells 34–47; no automatic retries. Preserve the failed job, original
+  52-episode reservation, and additional 14-episode reservation (66 total).
+  Keep scientific execution unchanged and reuse the hashed bend-soft repeat-1
+  suspended state. Add driver diagnostics inside the allocation only.
