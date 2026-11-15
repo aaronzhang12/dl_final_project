@@ -111,3 +111,10 @@
   52-episode reservation, and additional 14-episode reservation (66 total).
   Keep scientific execution unchanged and reuse the hashed bend-soft repeat-1
   suspended state. Add driver diagnostics inside the allocation only.
+
+- Aaron authorized the liquid-pouring no-training pilot on 2026-11-15 and delegated
+  routine resource choices and diagnosed retries without per-job reconfirmation.
+  Use its separate campaign runner/ledger and the bounded operational ceiling in
+  liquid_pouring/README.md. Preserve all cloth campaigns. Keep locks, duplicate
+  protection, provenance, failure accounting and visual review. No training,
+  DINOv2 features, larger campaign or unbounded retry loop.

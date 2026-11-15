@@ -1,0 +1,64 @@
+{
+  "stage": "smoke",
+  "angle": 60,
+  "ramp": 1.5,
+  "settle": 3,
+  "probe_angle": 15,
+  "probe_ramp": 0.5,
+  "cases": [
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    },
+    {
+      "viscosity": 6,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 6,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 6,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    }
+  ]
+}

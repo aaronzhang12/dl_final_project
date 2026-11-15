@@ -27,3 +27,4 @@ cloth_transfer/runs/*
 *.avi
 wandb/
 cloth_transfer/external/
+liquid_pouring/runs/
