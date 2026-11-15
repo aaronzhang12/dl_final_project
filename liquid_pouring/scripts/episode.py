@@ -43,6 +43,9 @@ def main():
  env.glass_states=state['glass_states'].copy();env.poured_glass_states=state['poured_glass_states'].copy()
  reset_error=float(np.max(np.abs(pyflex.get_positions()-state['particle_pos'])))
  record=dict(case=cfg,config=config,source=provenance,start_sha256=hashlib.sha256(start.read_bytes()).hexdigest(),reset_error=reset_error,frames=[],trace=[],commands=[],valid=False,repeats='deterministic initialization; reproducibility checks',dt=.01,camera={k:(v.tolist() if hasattr(v,'tolist') else v) for k,v in env.camera_params['default_camera'].items()})
+ record['diagnostic_frames']=[]
+ primary_camera=copy.deepcopy(env.camera_params['default_camera'])
+ for view in cfg.get('diagnostic_views',{}):(out/('diagnostic_'+view)).mkdir()
  history=[];shapes=[];step=0;ever_exit=np.zeros(pyflex.get_n_particles(),dtype=bool);return_dose=None
  def membership(pos,source=True,margin=0):
   states=env.glass_states if source else env.poured_glass_states
@@ -62,6 +65,15 @@ def main():
   record['trace'].append(row);history.append(pos[:,:3].copy());shapes.append(pyflex.get_shape_states().reshape(-1,14).copy())
   if capture:
    path='frames/{:05d}.png'.format(step);Image.fromarray(env.get_image(480,480)).save(str(out/path));record['frames'].append(dict(path=path,t=row['t'],phase=phase))
+   saved_render_state=(pyflex.get_positions().copy(),pyflex.get_velocities().copy(),pyflex.get_shape_states().copy())
+   for view,camera in cfg.get('diagnostic_views',{}).items():
+    env.update_camera('default_camera',camera)
+    diagnostic_path='diagnostic_{}/{:05d}.png'.format(view,step)
+    Image.fromarray(env.get_image(480,480)).save(str(out/diagnostic_path))
+    record['diagnostic_frames'].append(dict(view=view,path=diagnostic_path,t=row['t'],phase=phase))
+   if cfg.get('diagnostic_views'):env.update_camera('default_camera',primary_camera)
+   for before,after in zip(saved_render_state,(pyflex.get_positions(),pyflex.get_velocities(),pyflex.get_shape_states())):
+    if not np.array_equal(before,after):raise ValueError('Diagnostic rendering changed simulation state')
   return row
  def run(targets,phase):
   nonlocal step

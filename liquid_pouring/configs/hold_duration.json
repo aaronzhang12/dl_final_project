@@ -1,0 +1,79 @@
+{
+  "stage": "hold_duration",
+  "angle": 80,
+  "ramp": 1.5,
+  "settle": 3,
+  "probe_angle": 15,
+  "probe_ramp": 0.5,
+  "cases": [
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 8
+    },
+    {
+      "viscosity": 6,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    },
+    {
+      "viscosity": 6,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 8
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 2
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 8
+    }
+  ],
+  "source_y": 0.42,
+  "camera_position": [
+    0.14,
+    1.65,
+    0.9
+  ],
+  "camera_angle": [
+    0,
+    -0.95,
+    0
+  ],
+  "diagnostic_views": {
+    "stream": {
+      "pos": [
+        0.24,
+        0.5,
+        0.55
+      ],
+      "angle": [
+        0,
+        -0.3,
+        0
+      ],
+      "width": 480,
+      "height": 480
+    }
+  },
+  "start_source_job": "9146370",
+  "start_hashes": {
+    "start-v2-r0.npz": "c3d4fe8210de395656cd7bec87accc52a0712d90eabb851e2bbcf5284a36ee97",
+    "start-v6-r0.npz": "91399c4a103048126dfcf8cadd7cb988fe37cc9fcc52e8657d223ac7c34e6eb2",
+    "start-v10-r0.npz": "930a48c69503ca44ad603fcfada1f7cbed61df193e347b8598dfc637b252504f"
+  }
+}

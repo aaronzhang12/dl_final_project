@@ -123,3 +123,11 @@
   See liquid_pouring/results/pilot-v1/report.md. No scored grid or training ran.
   Preserve the closed ledger and failures; do not consume remaining reservation
   for a new scientific sweep without a newly authorized plan.
+- Aaron subsequently authorized continuing the liquid diagnostic to distinguish
+  hold duration from angle limits and improve visibility. Bound the continuation
+  to 80 degrees, 2 versus 8 s holds, three settings: six episodes in one 20-minute
+  GPU allocation, 32 GiB/four CPUs. One diagnosed retry may use the already
+  authorized remaining retry allowance; retain total original caps and history.
+  Record approve-continuation in the same ledger; reuse hashed job-9146370 starts.
+  Add side RGB and clearly labeled particle cutaways without altering cup walls,
+  physics, primary camera, or scoring. No training or further angle sweep.

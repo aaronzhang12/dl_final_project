@@ -22,9 +22,12 @@ def audit(entry,dest):
   current=record['source']['pyflex_binary_sha256'];assert binary in (None,current);binary=current
   key=(case['viscosity'],case['repeat']);assert starts.get(key,record['start_sha256'])==record['start_sha256'];starts[key]=record['start_sha256']
   assert all(sum(t['counts'])==1152 for t in record['trace'])
-  assert all((dest/'screen'/row['episode']/f['path']).is_file() for f in record['frames'])
+  assert all((dest/'screen'/row['episode']/f['path']).is_file() for f in record['frames']+record.get('diagnostic_frames',[]))
+  if entry['plan'].get('start_hashes'):
+   assert record['start_sha256']==entry['plan']['start_hashes']['start-v{}-r0.npz'.format(case['viscosity'])]
+   assert len(record['diagnostic_frames'])==len(record['frames'])
 def main():
- p=argparse.ArgumentParser();p.add_argument('operation',choices=['init','submit','status','collect','review','stop']);p.add_argument('--plan');p.add_argument('--evidence');p.add_argument('--retry-of');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('operation',choices=['init','submit','status','collect','review','stop','approve-continuation']);p.add_argument('--plan');p.add_argument('--evidence');p.add_argument('--retry-of');a=p.parse_args()
  with op.exclusive(ROOT/'cloth_transfer/runs/campaigns/.lock'):
   BASE.mkdir(exist_ok=True)
   if a.operation=='init':
@@ -34,10 +37,13 @@ def main():
   ledger=json.loads(LEDGER.read_text());remote=op.Remote(ledger['host'])
   try:
    if a.operation=='submit':
-    if ledger.get('closed'):raise ValueError('Pilot closed at feasibility gate; new science requires a separately authorized plan')
+    if ledger.get('continuation_closed') or (ledger.get('closed') and not ledger.get('continuation')):raise ValueError('Pilot closed at feasibility gate; new science requires a separately authorized plan')
     clean();planpath=Path(a.plan);relative=planpath.as_posix()
     if not re.fullmatch(r'liquid_pouring/configs/[a-z0-9_-]+\.json',relative):raise ValueError('Plan must be versioned')
     plan=json.loads((ROOT/relative).read_text());entries=ledger['batches'];n=len(plan['cases'])
+    if ledger.get('continuation'):
+     approved=ledger['continuation']
+     if relative!=approved['plan_path'] or op.digest(plan)!=approved['plan_hash'] or len(entries)>=approved['first_entry']+2:raise ValueError('Continuation limited to one frozen six-episode batch plus one diagnosed retry')
     if not 1<=n<=36 or len(entries)>=8 or sum(e['episodes'] for e in entries)+n>96:raise ValueError('Budget exceeded')
     if entries and entries[-1]['state'] not in ('COLLECTED','REVIEW_REQUIRED'):raise ValueError('Resume existing submission')
     if a.retry_of:
@@ -77,9 +83,17 @@ def main():
      assert entry['state']=='COMPLETED';audit(entry,dest);entry['state']='COLLECTED'
     except Exception as e:entry.update(state='REVIEW_REQUIRED',error=repr(e))
     print(entry['state'],dest)
+   elif a.operation=='approve-continuation':
+    clean()
+    if not a.evidence or ledger.get('continuation') or not ledger.get('closed') or len(ledger['batches'])!=4:raise ValueError('Only the newly authorized duration check may reopen this pilot')
+    relative='liquid_pouring/configs/hold_duration.json';plan=json.loads((ROOT/relative).read_text())
+    expected=[dict(viscosity=v,repeat=0,kind='pour',hold=h) for v in (2,6,10) for h in (2,8)]
+    if plan['cases']!=expected or plan['angle']!=80 or plan['ramp']!=1.5 or plan['settle']!=3 or plan['start_source_job']!='9146370':raise ValueError('Unexpected continuation science')
+    ledger['continuation']=dict(approved_by='Aaron: okay let us keep going',evidence=a.evidence,at=op.timestamp(),first_entry=len(ledger['batches']),plan_path=relative,plan_hash=op.digest(plan),prior_close=ledger['closed'])
    elif a.operation=='stop':
     if not a.evidence or ledger['batches'][-1]['state'] not in ('COLLECTED','REVIEW_REQUIRED'):raise ValueError('Collect and review before closing')
     ledger['closed']=dict(at=op.timestamp(),decision='fix_feasibility',evidence=a.evidence)
+    if ledger.get('continuation'):ledger['continuation_closed']=True
    elif a.operation=='review':
     entry=ledger['batches'][-1]
     if entry['state'] not in ('COLLECTED','REVIEW_REQUIRED') or not a.evidence:raise ValueError('Collected artifacts and actual render evidence required')
