@@ -20,7 +20,7 @@ def main():
     records=[];cards=[]
     for r,ep,g,m in items:
         mask=raster(g['final'][:,[0,2]],tri,origin,shape,spacing);metric=scores(mask,target);metric.update(projected_area_ratio=float(mask.sum()/target.sum()),height_p95_p5=float((np.percentile(g['final'][:,1],95)-np.percentile(g['final'][:,1],5))/width),height_max=float(np.ptp(g['final'][:,1])/width))
-        record=dict(material=r['material'],action=r['variant'],repeat=r['repeat'],metrics=metric,usable='unreviewed',manifest_sha256=hashlib.sha256((ep/'manifest.json').read_bytes()).hexdigest(),start_min_y=m['setup']['all_particles_min_height'],near_table_fraction=m['setup']['near_table_fraction'],last_grasped_interval_velocity=m.get('last_grasped_interval_velocity'))
+        record=dict(source_job=r.get('source_job'),material=r['material'],action=r['variant'],repeat=r['repeat'],metrics=metric,usable='unreviewed',manifest_sha256=hashlib.sha256((ep/'manifest.json').read_bytes()).hexdigest(),start_min_y=m['setup']['all_particles_min_height'],near_table_fraction=m['setup']['near_table_fraction'],last_grasped_interval_velocity=m.get('last_grasped_interval_velocity'))
         records.append(record)
         image=Image.open(ep/m['frames'][-1]['path']).crop((0,30,960,510));buf=io.BytesIO();image.save(buf,format='PNG')
         colors=np.full((*shape,3),245,np.uint8);colors[target]=[110,170,230];colors[mask]=[235,155,70];colors[target&mask]=[70,180,120];projection=Image.fromarray(colors).resize((480,300));pbuf=io.BytesIO();projection.save(pbuf,format='PNG')

@@ -1,5 +1,8 @@
 # Placement grid: partial results (job 9106967)
 
+Superseded by [COMPLETED_RESULTS.md](COMPLETED_RESULTS.md), which includes the
+authorized recovery. This document preserves the original partial analysis.
+
 ## Status
 
 Execution commit a54a6a7. Main allocation FAILED with exit 1:0 after 34 valid

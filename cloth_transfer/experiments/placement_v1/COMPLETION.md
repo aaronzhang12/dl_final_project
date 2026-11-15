@@ -29,3 +29,14 @@ The latter remain reproducibility replays, not independent robustness trials.
 Merge successful outcomes for analysis with explicit source-job provenance;
 never overwrite the failed episode or mark the failed original job completed.
 Review all new final renders before comparing both selection/evaluation directions.
+
+## Recovery result
+
+Commit 842813c, job 9109375, node gpu2603: COMPLETED, exit 0:0, elapsed
+00:05:08, batch MaxRSS 1639740K. All fourteen outcomes passed the campaign audit.
+Container cuInit=0, cuDeviceGetCount=0, device_count=1 both before and after the
+run; driver resolved through Apptainer's /.singularity.d/libs/libcuda.so.1.
+No simulation/physics change was needed. This successful new allocation supports
+a runtime/infrastructure failure rather than a deterministic bad cloth case;
+it does not identify the original fault. Confirming that would require CCV's
+failure-time GPU/kernel logs from gpu1505. No message to CCV was sent.
