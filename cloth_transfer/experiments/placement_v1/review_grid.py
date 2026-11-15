@@ -7,10 +7,12 @@ from footprint import topology,raster,scores
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--screen',type=Path,required=True);parser.add_argument('--output',type=Path,required=True);args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--screen',type=Path,required=True);parser.add_argument('--output',type=Path,required=True);parser.add_argument('--allow-partial',action='store_true');args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True);rows=json.loads((args.screen/'summary.json').read_text());items=[]
     for r in rows:
-        if not r['valid']:raise ValueError('Invalid case: do not drop')
+        if not r['valid']:
+            if args.allow_partial:continue
+            raise ValueError('Invalid case: do not drop')
         ep=args.screen/r['episode'];g=dict(np.load(ep/'geometry.npz'));m=json.loads((ep/'manifest.json').read_text());items.append((r,ep,g,m))
     canonical=items[0][2]['canonical'];tri=topology(48,32)
     if any(not np.array_equal(g['canonical'],canonical) for r,ep,g,m in items):raise ValueError('Target differs')
@@ -28,10 +30,11 @@ def main():
         q={(r['material'],r['action'],r['repeat']):r['metrics']['iou'] for r in records}
         for c,e in ((0,1),(1,0)):
             shared=max(actions,key=lambda a:sum(q[m,a,c] for m in materials));picks={m:max(actions,key=lambda a:q[m,a,c]) for m in materials};gains={m:q[m,picks[m],e]-q[m,shared,e] for m in materials};transfers.append(dict(selection_repeat=c,evaluation_repeat=e,shared=shared,picks=picks,gains=gains,mean_gain=sum(gains.values())/len(materials)))
-    result=dict(note='No automatic usable labels. Projected area is not wrinkle-free certification; height includes benign curvature. IoU alone cannot establish success.',rows=records,repeat_transfer=transfers)
+    result=dict(invalid_rows=[r for r in rows if not r['valid']], partial=args.allow_partial, note='No automatic usable labels. Projected area is not wrinkle-free certification; height includes benign curvature. IoU alone cannot establish success.',rows=records,repeat_transfer=transfers)
     (args.output/'placement-metrics.json').write_text(json.dumps(result,indent=2))
+    warning = '<h2>PARTIAL RUN: '+str(len(records))+' valid episodes. Failed/absent episodes are not successes; full repeat comparison unavailable.</h2>' if args.allow_partial else ''
     header='<!doctype html><meta charset="utf-8"><title>Placement review</title><style>body{font:17px system-ui;margin:25px}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}article{border:1px solid #ccc;padding:15px}img{width:100%}pre{white-space:pre-wrap}</style><h1>Placement: shape and target placement</h1><p>'+result['note']+'</p><p>Actual top/side renders plus fixed-target triangle-union footprint. Distances remain simulator coordinates. Compare curls and bunching independently from coverage/overhang.</p>'
-    (args.output/'placement-review.html').write_text(header+'<main>'+''.join(cards)+'</main><h2>Repeat transfer (descriptive)</h2><pre>'+html.escape(json.dumps(transfers,indent=2))+'</pre>')
+    (args.output/'placement-review.html').write_text(header+warning+'<main>'+''.join(cards)+'</main><h2>Repeat transfer (descriptive)</h2><pre>'+html.escape(json.dumps(transfers,indent=2))+'</pre>')
     print('Wrote',len(records),'cases to',args.output)
 
 if __name__=='__main__':main()
