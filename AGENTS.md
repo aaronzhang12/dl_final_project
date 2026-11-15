@@ -131,3 +131,7 @@
   Record approve-continuation in the same ledger; reuse hashed job-9146370 starts.
   Add side RGB and clearly labeled particle cutaways without altering cup walls,
   physics, primary camera, or scoring. No training or further angle sweep.
+- Duration continuation completed in job 9147267: 2 and 8 s holds at 80 degrees
+  deliver identical 542/546/533-particle doses for settings 2/6/10. Clear side
+  renders show the stream then its cessation. See liquid_pouring/results/
+  hold-duration-v1/report.md. Continuation ledger is closed; no training ran.

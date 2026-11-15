@@ -1,0 +1,80 @@
+[
+  {
+    "setting": 2,
+    "hold_s": 2,
+    "dose": 47.048611111111114,
+    "source": 52.951388888888886,
+    "outside": 0.0,
+    "signed_error": -2.9513888888888857,
+    "afterflow": 0.0,
+    "elapsed": 8.0,
+    "last_two_hold_seconds_gain": 34.375,
+    "endpoint_range": 0.0,
+    "start_sha256": "c3d4fe8210de395656cd7bec87accc52a0712d90eabb851e2bbcf5284a36ee97"
+  },
+  {
+    "setting": 2,
+    "hold_s": 8,
+    "dose": 47.048611111111114,
+    "source": 52.951388888888886,
+    "outside": 0.0,
+    "signed_error": -2.9513888888888857,
+    "afterflow": 0.0,
+    "elapsed": 14.0,
+    "last_two_hold_seconds_gain": 0.0,
+    "endpoint_range": 0.0,
+    "start_sha256": "c3d4fe8210de395656cd7bec87accc52a0712d90eabb851e2bbcf5284a36ee97"
+  },
+  {
+    "setting": 6,
+    "hold_s": 2,
+    "dose": 47.395833333333336,
+    "source": 52.604166666666664,
+    "outside": 0.0,
+    "signed_error": -2.6041666666666643,
+    "afterflow": 0.0,
+    "elapsed": 8.0,
+    "last_two_hold_seconds_gain": 35.9375,
+    "endpoint_range": 0.0,
+    "start_sha256": "91399c4a103048126dfcf8cadd7cb988fe37cc9fcc52e8657d223ac7c34e6eb2"
+  },
+  {
+    "setting": 6,
+    "hold_s": 8,
+    "dose": 47.395833333333336,
+    "source": 52.604166666666664,
+    "outside": 0.0,
+    "signed_error": -2.6041666666666643,
+    "afterflow": 0.0,
+    "elapsed": 14.0,
+    "last_two_hold_seconds_gain": 0.0,
+    "endpoint_range": 0.0,
+    "start_sha256": "91399c4a103048126dfcf8cadd7cb988fe37cc9fcc52e8657d223ac7c34e6eb2"
+  },
+  {
+    "setting": 10,
+    "hold_s": 2,
+    "dose": 46.267361111111114,
+    "source": 53.732638888888886,
+    "outside": 0.0,
+    "signed_error": -3.7326388888888857,
+    "afterflow": 0.0,
+    "elapsed": 8.0,
+    "last_two_hold_seconds_gain": 35.15625,
+    "endpoint_range": 0.0,
+    "start_sha256": "930a48c69503ca44ad603fcfada1f7cbed61df193e347b8598dfc637b252504f"
+  },
+  {
+    "setting": 10,
+    "hold_s": 8,
+    "dose": 46.267361111111114,
+    "source": 53.732638888888886,
+    "outside": 0.0,
+    "signed_error": -3.7326388888888857,
+    "afterflow": 0.0,
+    "elapsed": 14.0,
+    "last_two_hold_seconds_gain": 0.0,
+    "endpoint_range": 0.0,
+    "start_sha256": "930a48c69503ca44ad603fcfada1f7cbed61df193e347b8598dfc637b252504f"
+  }
+]
