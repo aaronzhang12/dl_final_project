@@ -11,8 +11,8 @@ page='''<!doctype html><meta charset="utf-8"><title>Liquid pilot actual renders<
 (root/'review.html').write_text(page.replace('DATA',json.dumps(data).replace('</','<\\/')))
 flat=[]
 for item in data:
- r=item['record'];c=r['case'];m=r.get('metrics',{});flat.append(dict(episode=item['episode'],viscosity=c['viscosity'],repeat=c['repeat'],kind=c['kind'],hold=c['hold'],valid=r['valid'],receiver=m.get('receiver'),outside=m.get('outside'),source=m.get('source'),signed_error=m.get('signed_error'),absolute_error=m.get('absolute_error'),afterflow=m.get('afterflow'),elapsed=m.get('elapsed'),endpoint_range=r.get('endpoint_receiver_range_pp'),error=r.get('error','')))
+ r=item['record'];c=r['case'];m=r.get('metrics',{});flat.append(dict(episode=item['episode'],viscosity=c['viscosity'],repeat=c['repeat'],kind=c['kind'],hold=c['hold'],valid=r['valid'],receiver=m.get('receiver'),outside=m.get('outside'),source=m.get('source'),signed_error=m.get('signed_error') if c['kind']=='pour' else None,absolute_error=m.get('absolute_error') if c['kind']=='pour' else None,afterflow=m.get('afterflow'),elapsed=m.get('elapsed'),endpoint_range=r.get('endpoint_receiver_range_pp'),error=r.get('error','')))
 if flat:
  with (root/'metrics.csv').open('w') as f:
-  writer=csv.DictWriter(f,fieldnames=list(flat[0]));writer.writeheader();writer.writerows(flat)
+  writer=csv.DictWriter(f,fieldnames=list(flat[0]),lineterminator='\n');writer.writeheader();writer.writerows(flat)
 print(json.dumps(flat,indent=2))
