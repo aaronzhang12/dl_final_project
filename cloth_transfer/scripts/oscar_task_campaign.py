@@ -15,7 +15,7 @@ from cloth_transfer.analysis.task_review import write_task_review
 
 CAMPAIGN = "task-screen-v1"
 BATCHES = ("smoke", "smoke_camera", "screen_a", "screen_b", "repeat_a", "repeat_b")
-LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32), "layfold-speed-v1": (1, 48), "layfold-timing-v1": (1, 48), "placement-height-v1": (1, 8)}
+LAYFOLD_BUDGETS = {"layfold-v1": (1, 24), "layfold-v2": (1, 64), "layfold-v3": (1, 32), "layfold-speed-v1": (1, 48), "layfold-timing-v1": (1, 48), "placement-height-v1": (1, 8), "placement-grid-v1": (2, 52)}
 
 
 def reserve(ledger, batch):
@@ -48,13 +48,15 @@ def reserve(ledger, batch):
         order = ("suspended_timing",)
     elif ledger["id"] == "placement-height-v1":
         order = ("placement_height",)
+    elif ledger["id"] == "placement-grid-v1":
+        order = ("placement_sweep_smoke", "placement_grid")
     if batch != order[len(entries)]:
         raise ValueError("Run the predefined batches in order")
     entry = {"token": "cloth-t-{}-{}".format(ledger["id"], len(entries)), "kind": "task_screen",
              "batch": batch, "commit": ledger["approved_code"], "plan": plan,
              "plan_path": "cloth_transfer/configs/task_screen/" + batch + ".json",
              "plan_hash": operations.digest(plan), "episodes": len(plan["cases"]),
-             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" else 20), "memory_gib": 32, "created_at": operations.timestamp(),
+             "reserved_gpu_minutes": 40 if ledger["id"] == "layfold-v2" else (10 if ledger["id"] == "placement-height-v1" or batch == "placement_sweep_smoke" else 20), "memory_gib": 32, "created_at": operations.timestamp(),
              "camera_position": settings_for({}, plan["cases"][0])["camera_position"],
              "state": "SUBMISSION_UNKNOWN"}
     entries.append(entry)
@@ -82,7 +84,7 @@ def audit(root, entry):
         if screen.resolve() not in episode.parents:
             raise ValueError("Unsafe episode path")
         if not row["valid"]:
-            if entry["batch"] == "placement_height":
+            if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid"):
                 raise ValueError("Invalid placement smoke episode")
             continue
         record = json.loads((episode / "manifest.json").read_text())
@@ -94,13 +96,13 @@ def audit(root, entry):
             raise ValueError("Runtime provenance/release mismatch")
         if record["metrics"] != row["metrics"]:
             raise ValueError("Metric summary mismatch")
-        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing", "placement_height"):
+        if entry["batch"] in ("suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid"):
             minimum = record["setup"].get("all_particles_min_height", 0)
             if not math.isfinite(minimum) or minimum <= .015:
                 raise ValueError("Task-invalid suspended start: some cloth is too close to the table")
-        if entry["batch"] == "placement_height":
+        if entry["batch"] in ("placement_height", "placement_sweep_smoke", "placement_grid"):
             import numpy as np
-            shared = screen / ("start-" + case["material"] + ".npz")
+            shared = screen / ("start-" + case["material"] + ("-r" + str(case["repeat"]) if case.get("placement_family") else "") + ".npz")
             import hashlib
             if hashlib.sha256(shared.read_bytes()).hexdigest() != record["setup"]["shared_start_sha256"]:
                 raise ValueError("Shared start hash mismatch")
@@ -110,6 +112,17 @@ def audit(root, entry):
                 raise ValueError("Placement initial cloth differs from shared saved state")
             if any("actual_picker_after" not in c for c in record["commands"]):
                 raise ValueError("Missing actual picker telemetry")
+            if case.get("placement_family"):
+                motion = [c for c in record["commands"] if c["phase"] == "motion"]
+                if [c["targets"] for c in motion] != record["placement_planned_path"]:
+                    raise ValueError("Placement command deviation")
+                release = next(c for c in record["commands"] if c["phase"] == "release")
+                if release["step"] != motion[-1]["step"]+1:
+                    raise ValueError("Unexpected pause before release")
+                if not np.allclose(release["actual_picker_before"],record["setup"]["target_picker_positions"],atol=1e-6):
+                    raise ValueError("Incorrect actual release pose")
+                if case["placement_family"] == "sweep" and not all(v[0] < -.1 for v in record["last_grasped_interval_velocity"]):
+                    raise ValueError("Sweep did not carry forward velocity into release")
         if case["task"] == "laydown_fold":
             executed = [command for command in record["commands"] if command["phase"] in ("laydown", "fold_over")]
             if [(command["phase"], command["targets"]) for command in executed] != [tuple(item) for item in record["planned_path"]]:
@@ -147,7 +160,7 @@ def collect(remote, directory, entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "submit", "resume", "status", "review", "report", "revise-camera", "repair-local-submission"))
-    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height"))
+    parser.add_argument("--batch", choices=BATCHES + ("layfold", "layfold_refine", "suspended_fold", "suspended_speed", "suspended_timing", "placement_height", "placement_sweep_smoke", "placement_grid"))
     parser.add_argument("--campaign", choices=(CAMPAIGN,) + tuple(LAYFOLD_BUDGETS), default=CAMPAIGN)
     parser.add_argument("--approved-by")
     parser.add_argument("--evidence")

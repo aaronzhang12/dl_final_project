@@ -77,7 +77,7 @@ def main():
                 if case.get("placement_height_smoke"):
                     drawing.rectangle([0, 510, 960, 660], fill="white")
                     drawing.text((15, 530), "PLACEMENT HEIGHT SMOKE | actual synchronized top/side renders", fill="black")
-                    drawing.text((15, 555), "Common .42 pickup | historical stopped release | no fold-over phase", fill="black")
+                    drawing.text((15, 555), "Common .42 pickup | {} | no fold-over phase".format(case.get("placement_family", "historical stopped release")), fill="black")
                 if not case.get("placement_height_smoke"):
                     current = project(environment.picker_positions()[0])
                     drawing.ellipse([current[0]-3, current[1]-3, current[0]+3, current[1]+3], fill="black")
@@ -255,6 +255,14 @@ def main():
                         "stationary_displacement": float(np.linalg.norm(positions[grid[:, dimx//2:].flatten()] - canonical[grid[:, dimx//2:].flatten()], axis=1).mean()),
                         "note": "Diagnostic only; no threshold gates or alters execution."})
                     capture(phase + "_end")
+        elif case.get("placement_family"):
+            from cloth_transfer.control.placement import placement_path
+            planned = placement_path(environment.picker_positions().tolist(), ends.tolist(), case, float(np.ptp(canonical[:,0])))
+            record["placement_planned_path"] = planned
+            capture("task_start")
+            for targets in planned:
+                execute(targets, True, "motion")
+            record["last_grasped_interval_velocity"] = record["commands"][-1]["actual_interval_velocity"]
         else:
             capture("task_start")
             move(ends, case["duration"], case["arc"], case["forward"],

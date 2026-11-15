@@ -95,3 +95,11 @@
   direct/raised release, one replay each). Common .42 pickup, shared exposed
   suspended state per material, whole-cloth clearance check, top/side renders
   and actual picker telemetry. No sweep, training, retries or automatic expansion.
+
+- Aaron approved the six-action placement grid after sweep smoke validation:
+  placement-grid-v1, at most two single-GPU jobs, 32 GiB/four CPUs each; smoke
+  10 minutes/4 episodes then main20 minutes/48 episodes (52 total, no retries).
+  Use the task campaign runner; collect and visually/mechanically review smoke
+  before the frozen grid. Same .42 start, matched exposed states per material/
+  repeat; report flatness, triangle coverage, outside fraction and IoU separately.
+  No training, adaptive per-material tuning or automatic budget expansion.

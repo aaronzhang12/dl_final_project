@@ -36,6 +36,14 @@ def variants(task):
 
 
 def batch_plan(batch):
+    if batch in ("placement_sweep_smoke", "placement_grid"):
+        from cloth_transfer.control.placement import placement_variants
+        return [dict(v, material=m, stiffness=stiffness, repeat=r)
+                for r in ((0,) if batch == "placement_sweep_smoke" else (0,1))
+                for m, stiffness in MATERIALS.items()
+                for v in placement_variants()
+                if batch == "placement_grid" or (m in ("firm", "both_soft") and v["variant"] in ("sweep_low","sweep_high"))]
+
     if batch == "placement_height":
         return [dict(v, material=m, stiffness=stiffness, repeat=0,
                      hang_height=.42, top_camera_height=.9, placement_height_smoke=True)
