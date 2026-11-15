@@ -16,7 +16,7 @@ def main():
  class FixedPour(PourWaterPosControlEnv):
   def get_cached_configs_and_states(self,*args): return [],[]
   def initialize_camera(self):
-   self.camera_params={'default_camera':dict(pos=np.array([.14,.90,1.25]),angle=np.array([0.,-.35,0.]),width=480,height=480)}
+   self.camera_params={'default_camera':dict(pos=np.array(cfg.get('camera_position',[.14,.90,1.25])),angle=np.array(cfg.get('camera_angle',[0.,-.35,0.])),width=480,height=480)}
  env=FixedPour(observation_mode='cam_rgb',action_mode='rotation_bottom',headless=True,render=True,render_mode='fluid',camera_width=480,camera_height=480,action_repeat=1,use_cached_states=False,save_cached_states=False)
  config=env.get_default_config();config['fluid']['viscosity']=cfg['viscosity'];config['glass'].update(height=.22,glass_distance=.28,poured_height=.22)
  env.set_scene(copy.deepcopy(config),create_only=True);env.inner_step=0
@@ -27,12 +27,13 @@ def main():
   env.glass_x,env.glass_y,env.glass_rotation=saved['pose'].tolist()
  else:
   # Fixed initialization, no environment randomization or viscosity-specific fill.
-  env.glass_x,env.glass_y,env.glass_rotation=0.,.30,0.
-  env.glass_states=env.rotate_glass(env.glass_states,0.,.30,0.)
+  source_y=cfg.get('source_y',.30)
+  env.glass_x,env.glass_y,env.glass_rotation=0.,source_y,0.
+  env.glass_states=env.rotate_glass(env.glass_states,0.,source_y,0.)
   env.glass_states[:,3:6]=env.glass_states[:,:3];env.glass_states[:,10:]=env.glass_states[:,6:10]
   env.set_shape_states(env.glass_states,env.poured_glass_states)
   spacing=.033*.55
-  pos=np.ones((8*18*8,4));pos[:,:3]=np.array([[ (x-3.5)*spacing,.30+.045+y*spacing*.5,(z-3.5)*spacing] for x in range(8) for y in range(18) for z in range(8)])
+  pos=np.ones((8*18*8,4));pos[:,:3]=np.array([[ (x-3.5)*spacing,source_y+.045+y*spacing*.5,(z-3.5)*spacing] for x in range(8) for y in range(18) for z in range(8)])
   assert len(pos)==pyflex.get_n_particles()
   pyflex.set_positions(pos);pyflex.set_velocities(np.zeros((len(pos),3)))
   for _ in range(500):env._step(np.zeros(3))

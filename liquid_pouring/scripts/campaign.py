@@ -44,6 +44,7 @@ def main():
      if entries[-1]['plan_hash']!=op.digest(plan):raise ValueError('Retry must preserve scientific plan')
     else:
      if entries and not entries[-1].get('reviewed'):raise ValueError('Visual review required')
+     if entries and entries[-1]['state']=='REVIEW_REQUIRED' and not plan['stage'].startswith('smoke'):raise ValueError('Must resolve smoke before scoring')
      if any(e['plan_hash']==op.digest(plan) for e in entries):raise ValueError('Duplicate plan; resume')
     if not a.evidence:raise ValueError('Rationale required')
     remote.run('test -z "$(git -C "$HOME/projects/dl_final_project" status --porcelain)"\ncommand -v sbatch\ncommand -v apptainer\ntest -x "$HOME/envs/cloth-transfer-sim/bin/python"')
@@ -77,7 +78,8 @@ def main():
     print(entry['state'],dest)
    elif a.operation=='review':
     entry=ledger['batches'][-1]
-    if entry['state']!='COLLECTED' or not a.evidence:raise ValueError('Collected artifacts and actual render evidence required')
+    if entry['state'] not in ('COLLECTED','REVIEW_REQUIRED') or not a.evidence:raise ValueError('Collected artifacts and actual render evidence required')
+    if entry['state']=='REVIEW_REQUIRED' and not entry['plan']['stage'].startswith('smoke'):raise ValueError('Scored failures require diagnosed retry')
     entry.update(reviewed=True,review_evidence=a.evidence)
   finally:op.atomic_json(LEDGER,ledger)
 if __name__=='__main__':main()
