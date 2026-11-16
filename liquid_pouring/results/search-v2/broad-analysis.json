@@ -1,0 +1,1066 @@
+[
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 45.39930555555556,
+    "outside": 0.0,
+    "source": 54.60069444444444,
+    "signed": -4.600694444444443,
+    "absolute": 4.600694444444443,
+    "afterflow": 26.475694444444446,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.75,
+        "outside": 26.649305555555557
+      },
+      "-0.001": {
+        "receiver": 45.39930555555556,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 45.39930555555556,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 45.39930555555556,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 45.39930555555556,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.1,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 48.00347222222222,
+    "outside": 0.0,
+    "source": 51.99652777777778,
+    "signed": -1.9965277777777786,
+    "absolute": 1.9965277777777786,
+    "afterflow": 21.354166666666664,
+    "elapsed": 6.3,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 20.225694444444446,
+        "outside": 27.77777777777778
+      },
+      "-0.001": {
+        "receiver": 48.00347222222222,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 48.00347222222222,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 48.00347222222222,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 48.00347222222222,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.25,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 50.520833333333336,
+    "outside": 0.0,
+    "source": 49.479166666666664,
+    "signed": 0.5208333333333357,
+    "absolute": 0.5208333333333357,
+    "afterflow": 12.760416666666671,
+    "elapsed": 6.45,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 21.354166666666664,
+        "outside": 29.166666666666668
+      },
+      "-0.001": {
+        "receiver": 50.520833333333336,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 50.520833333333336,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 50.520833333333336,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 50.520833333333336,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 52.43055555555556,
+    "outside": 0.0,
+    "source": 47.56944444444444,
+    "signed": 2.430555555555557,
+    "absolute": 2.430555555555557,
+    "afterflow": 4.513888888888893,
+    "elapsed": 6.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 23.00347222222222,
+        "outside": 29.427083333333332
+      },
+      "-0.001": {
+        "receiver": 52.43055555555556,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 52.43055555555556,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 52.43055555555556,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 52.43055555555556,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 54.427083333333336,
+    "outside": 0.0,
+    "source": 45.572916666666664,
+    "signed": 4.427083333333336,
+    "absolute": 4.427083333333336,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 24.39236111111111,
+        "outside": 30.03472222222222
+      },
+      "-0.001": {
+        "receiver": 54.427083333333336,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 54.427083333333336,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 54.427083333333336,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 54.427083333333336,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 48.78472222222222,
+    "outside": 0.0,
+    "source": 51.21527777777778,
+    "signed": -1.2152777777777786,
+    "absolute": 1.2152777777777786,
+    "afterflow": 27.95138888888889,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 19.96527777777778,
+        "outside": 28.819444444444443
+      },
+      "-0.001": {
+        "receiver": 48.78472222222222,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 48.78472222222222,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 48.78472222222222,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 48.78472222222222,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 2,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 58.24652777777778,
+    "outside": 0.0,
+    "source": 41.75347222222222,
+    "signed": 8.246527777777779,
+    "absolute": 8.246527777777779,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 28.385416666666668,
+        "outside": 29.86111111111111
+      },
+      "-0.001": {
+        "receiver": 58.24652777777778,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 58.24652777777778,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 58.24652777777778,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 58.24652777777778,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 44.09722222222222,
+    "outside": 0.0,
+    "source": 55.90277777777778,
+    "signed": -5.902777777777779,
+    "absolute": 5.902777777777779,
+    "afterflow": 28.385416666666664,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.75,
+        "outside": 25.34722222222222
+      },
+      "-0.001": {
+        "receiver": 44.09722222222222,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 44.09722222222222,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 44.09722222222222,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 44.09722222222222,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.1,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 47.22222222222222,
+    "outside": 0.0,
+    "source": 52.77777777777778,
+    "signed": -2.7777777777777786,
+    "absolute": 2.7777777777777786,
+    "afterflow": 21.614583333333332,
+    "elapsed": 6.3,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 19.35763888888889,
+        "outside": 27.864583333333332
+      },
+      "-0.001": {
+        "receiver": 47.22222222222222,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 47.22222222222222,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 47.22222222222222,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 47.22222222222222,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.25,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 48.697916666666664,
+    "outside": 0.0,
+    "source": 51.302083333333336,
+    "signed": -1.3020833333333357,
+    "absolute": 1.3020833333333357,
+    "afterflow": 12.847222222222221,
+    "elapsed": 6.45,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 19.618055555555554,
+        "outside": 29.07986111111111
+      },
+      "-0.001": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 51.21527777777778,
+    "outside": 0.0,
+    "source": 48.78472222222222,
+    "signed": 1.2152777777777786,
+    "absolute": 1.2152777777777786,
+    "afterflow": 4.427083333333336,
+    "elapsed": 6.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 21.52777777777778,
+        "outside": 29.6875
+      },
+      "-0.001": {
+        "receiver": 51.21527777777778,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 51.21527777777778,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 51.21527777777778,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 51.21527777777778,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 52.34375,
+    "outside": 0.0,
+    "source": 47.65625,
+    "signed": 2.34375,
+    "absolute": 2.34375,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 22.743055555555554,
+        "outside": 29.600694444444443
+      },
+      "-0.001": {
+        "receiver": 52.34375,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 52.34375,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 52.34375,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 52.34375,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 47.829861111111114,
+    "outside": 0.0,
+    "source": 52.170138888888886,
+    "signed": -2.1701388888888857,
+    "absolute": 2.1701388888888857,
+    "afterflow": 29.16666666666667,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 20.052083333333336,
+        "outside": 27.77777777777778
+      },
+      "-0.001": {
+        "receiver": 47.82986111111111,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 47.82986111111111,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 47.82986111111111,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 47.82986111111111,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 10,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 57.03125,
+    "outside": 0.0,
+    "source": 42.96875,
+    "signed": 7.03125,
+    "absolute": 7.03125,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 27.34375,
+        "outside": 29.6875
+      },
+      "-0.001": {
+        "receiver": 57.03125,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 57.03125,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 57.03125,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 57.03125,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 39.0625,
+    "outside": 0.0,
+    "source": 60.9375,
+    "signed": -10.9375,
+    "absolute": 10.9375,
+    "afterflow": 31.07638888888889,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.57638888888889,
+        "outside": 20.48611111111111
+      },
+      "-0.001": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.1,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 42.62152777777778,
+    "outside": 0.0,
+    "source": 57.37847222222222,
+    "signed": -7.378472222222221,
+    "absolute": 7.378472222222221,
+    "afterflow": 25.694444444444446,
+    "elapsed": 6.3,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.055555555555554,
+        "outside": 24.56597222222222
+      },
+      "-0.001": {
+        "receiver": 42.62152777777778,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 42.62152777777778,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 42.62152777777778,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 42.62152777777778,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.25,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 44.96527777777778,
+    "outside": 0.0,
+    "source": 55.03472222222222,
+    "signed": -5.034722222222221,
+    "absolute": 5.034722222222221,
+    "afterflow": 16.493055555555557,
+    "elapsed": 6.45,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.14236111111111,
+        "outside": 26.822916666666668
+      },
+      "-0.001": {
+        "receiver": 44.96527777777778,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 44.96527777777778,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 44.96527777777778,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 44.96527777777778,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 46.354166666666664,
+    "outside": 0.0,
+    "source": 53.645833333333336,
+    "signed": -3.6458333333333357,
+    "absolute": 3.6458333333333357,
+    "afterflow": 3.5590277777777786,
+    "elapsed": 6.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 19.09722222222222,
+        "outside": 27.256944444444443
+      },
+      "-0.001": {
+        "receiver": 46.35416666666667,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 46.35416666666667,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 46.35416666666667,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 46.35416666666667,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 48.697916666666664,
+    "outside": 0.0,
+    "source": 51.302083333333336,
+    "signed": -1.3020833333333357,
+    "absolute": 1.3020833333333357,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 19.96527777777778,
+        "outside": 28.73263888888889
+      },
+      "-0.001": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 48.69791666666667,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 43.40277777777778,
+    "outside": 0.0,
+    "source": 56.59722222222222,
+    "signed": -6.597222222222221,
+    "absolute": 6.597222222222221,
+    "afterflow": 30.81597222222222,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.663194444444446,
+        "outside": 24.739583333333336
+      },
+      "-0.001": {
+        "receiver": 43.40277777777778,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 43.40277777777778,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 43.40277777777778,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 43.40277777777778,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 50,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 53.298611111111114,
+    "outside": 0.0,
+    "source": 46.701388888888886,
+    "signed": 3.2986111111111143,
+    "absolute": 3.2986111111111143,
+    "afterflow": 0.0,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 23.26388888888889,
+        "outside": 30.03472222222222
+      },
+      "-0.001": {
+        "receiver": 53.298611111111114,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 53.298611111111114,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 53.298611111111114,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 53.298611111111114,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 31.336805555555557,
+    "outside": 0.0,
+    "source": 68.66319444444444,
+    "signed": -18.663194444444443,
+    "absolute": 18.663194444444443,
+    "afterflow": 31.336805555555557,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 11.371527777777777,
+        "outside": 19.96527777777778
+      },
+      "-0.001": {
+        "receiver": 31.336805555555557,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 31.336805555555557,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 31.336805555555557,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 31.336805555555557,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.1,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 35.85069444444444,
+    "outside": 0.0,
+    "source": 64.14930555555556,
+    "signed": -14.149305555555557,
+    "absolute": 14.149305555555557,
+    "afterflow": 25.0,
+    "elapsed": 6.3,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 15.538194444444445,
+        "outside": 20.3125
+      },
+      "-0.001": {
+        "receiver": 35.85069444444444,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 35.85069444444444,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 35.85069444444444,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 35.85069444444444,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.25,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 39.0625,
+    "outside": 0.0,
+    "source": 60.9375,
+    "signed": -10.9375,
+    "absolute": 10.9375,
+    "afterflow": 17.708333333333332,
+    "elapsed": 6.45,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.489583333333336,
+        "outside": 20.572916666666664
+      },
+      "-0.001": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 39.0625,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 0.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 42.96875,
+    "outside": 0.0,
+    "source": 57.03125,
+    "signed": -7.03125,
+    "absolute": 7.03125,
+    "afterflow": 7.8125,
+    "elapsed": 6.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.663194444444446,
+        "outside": 24.305555555555554
+      },
+      "-0.001": {
+        "receiver": 42.96875,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 42.96875,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 42.96875,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 42.96875,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 82,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 46.44097222222222,
+    "outside": 0.0,
+    "source": 53.55902777777778,
+    "signed": -3.5590277777777786,
+    "absolute": 3.5590277777777786,
+    "afterflow": 1.5625,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 18.663194444444446,
+        "outside": 27.77777777777778
+      },
+      "-0.001": {
+        "receiver": 46.44097222222222,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 46.44097222222222,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 46.44097222222222,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 46.44097222222222,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 0,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 37.5,
+    "outside": 0.0,
+    "source": 62.5,
+    "signed": -12.5,
+    "absolute": 12.5,
+    "afterflow": 35.677083333333336,
+    "elapsed": 6.2,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 15.45138888888889,
+        "outside": 22.04861111111111
+      },
+      "-0.001": {
+        "receiver": 37.5,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 37.5,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 37.5,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 37.5,
+        "outside": 0.0
+      }
+    }
+  },
+  {
+    "viscosity": 100,
+    "repeat": 0,
+    "angle": 83.5,
+    "hold": 1.5,
+    "kind": "pour",
+    "cutoff": null,
+    "dose": 55.38194444444444,
+    "outside": 0.0,
+    "source": 44.61805555555556,
+    "signed": 5.381944444444443,
+    "absolute": 5.381944444444443,
+    "afterflow": 2.8645833333333286,
+    "elapsed": 7.7,
+    "endpoint_range": 0.0,
+    "boundary": {
+      "-0.0033": {
+        "receiver": 25.086805555555557,
+        "outside": 30.29513888888889
+      },
+      "-0.001": {
+        "receiver": 55.38194444444444,
+        "outside": 0.0
+      },
+      "0": {
+        "receiver": 55.38194444444444,
+        "outside": 0.0
+      },
+      "0.001": {
+        "receiver": 55.38194444444444,
+        "outside": 0.0
+      },
+      "0.0033": {
+        "receiver": 55.38194444444444,
+        "outside": 0.0
+      }
+    }
+  }
+]

@@ -15,6 +15,7 @@ for i,(root,r) in enumerate(records):
  available=[f for f in frames if f['phase']==a.phase]
  if not available:available=[min(frames,key=lambda f:abs(f['t']-r['case']['ramp']))]
  f=available[-1] if a.phase=='final' else available[0];c=r['case'];x=(i%cols)*250;y=(i//cols)*280
- canvas.paste(Image.open(root/f['path']).resize((250,250)),(x,y+30));d.text((x+3,y+1),'v{} r{} a{} h{} | {}'.format(c['viscosity'],c['repeat'],c['angle'],c['hold'],f['phase']),font=font,fill='black')
+ motion='cutoff '+str(c['cutoff']) if c['kind']=='feedback' else 'h'+str(c['hold'])
+ canvas.paste(Image.open(root/f['path']).resize((250,250)),(x,y+30));d.text((x+3,y+1),'v{} r{} a{} {} | {}'.format(c['viscosity'],c['repeat'],c['angle'],motion,f['phase']),font=font,fill='black')
  d.text((x+3,y+15),'dose {:.2f}% out {:.2f}%'.format(r['metrics']['receiver'],r['metrics']['outside']),font=font,fill='black')
 a.output.parent.mkdir(parents=True,exist_ok=True);canvas.save(a.output)

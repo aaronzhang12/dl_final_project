@@ -1,0 +1,8 @@
+e00-v2-r0-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [46.09375, 53.90625]
+e01-v10-r0-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [47.48263888888889, 52.517361111111114]
+e02-v50-r0-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [49.65277777777778, 50.34722222222222]
+e03-v100-r0-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [52.69097222222222, 47.30902777777778]
+e04-v2-r1-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [46.09375, 53.90625]
+e05-v10-r1-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [47.48263888888889, 52.517361111111114]
+e06-v50-r1-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [49.65277777777778, 50.34722222222222]
+e07-v100-r1-pour-h0.25-a83.5 count mismatches 0 stock final source/receiver [52.69097222222222, 47.30902777777778]

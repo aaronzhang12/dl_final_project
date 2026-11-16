@@ -1,0 +1,20 @@
+{
+  "particles": 1152,
+  "all_valid": true,
+  "max_reset_error": 0.0,
+  "max_final_outside": 0.0,
+  "max_endpoint_range_pp": 0.0,
+  "probe_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "max_boundary_1mm_change_pp": 7.105427357601002e-15,
+  "independent_geometry_audit": "All saved steps agree with counts derived independently from actual cup-wall poses; see audit files.",
+  "initial_rgb_defect": "t=0 restored-state render is stale; preserved in clips, excluded consistently from RGB cue."
+}

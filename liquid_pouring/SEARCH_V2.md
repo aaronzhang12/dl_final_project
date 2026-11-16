@@ -103,3 +103,12 @@ use the same remaining upright window, surface columns, peak time and recovery
 rule. The resulting cues agree across repeats. This is an explicit measurement
 revision after an observation failure, not a pre-registered confirmatory test.
 Any later RGB dataset must fix renderer initialization before collection.
+
+## Frozen feedback evaluation
+
+Job 9192394 calibrated 25/30/35/40/45% receiver cutoffs, with mean absolute errors
+1.562/1.194/1.063/2.083/3.364 pp. All cutoffs reached; final outside zero and endpoints
+stable. Reviewed all 20 final RGB frames. Select **35%** before evaluating repeat 1
+on its four hashed saved starts. Calibration average elapsed 6.448 s, versus
+9.450 s for the per-setting grid choices including the 3 s probe. This sensing
+baseline already looks competitive; await evaluation before the final decision.

@@ -1,0 +1,40 @@
+{
+  "calibration": [
+    {
+      "cutoff": 25,
+      "absolute": 1.5624999999999982,
+      "outside": 0.0,
+      "elapsed": 6.325
+    },
+    {
+      "cutoff": 30,
+      "absolute": 1.1935763888888893,
+      "outside": 0.0,
+      "elapsed": 6.385
+    },
+    {
+      "cutoff": 35,
+      "absolute": 1.0633680555555554,
+      "outside": 0.0,
+      "elapsed": 6.4475
+    },
+    {
+      "cutoff": 40,
+      "absolute": 2.083333333333332,
+      "outside": 0.0,
+      "elapsed": 6.525
+    },
+    {
+      "cutoff": 45,
+      "absolute": 3.363715277777777,
+      "outside": 0.0,
+      "elapsed": 6.6225000000000005
+    }
+  ],
+  "selected": {
+    "cutoff": 35,
+    "absolute": 1.0633680555555554,
+    "outside": 0.0,
+    "elapsed": 6.4475
+  }
+}
