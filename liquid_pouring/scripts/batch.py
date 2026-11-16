@@ -8,11 +8,11 @@ if plan.get('start_source_job'):
  if not re.fullmatch(r'\d+',plan['start_source_job']):raise ValueError('Invalid source job')
  source=Path.home()/'scratch/cloth-transfer/runs'/('liquid-'+plan['start_source_job'])/'screen'
  for name,expected in plan['start_hashes'].items():
-  if not re.fullmatch(r'start-v(2|6|10)-r0\.npz',name):raise ValueError('Unsafe start name')
+  if not re.fullmatch(r'start-v[0-9]+(?:\.[0-9]+)?-r[0-9]+\.npz',name):raise ValueError('Unsafe start name')
   if hashlib.sha256((source/name).read_bytes()).hexdigest()!=expected:raise ValueError('Historical start mismatch')
   shutil.copy2(str(source/name),str(out/name))
 for i,case in enumerate(plan['cases']):
- config=dict(plan);config.pop('cases');config.update(case);name='e{:02d}-v{}-r{}-{}-h{}'.format(i,case['viscosity'],case['repeat'],case['kind'],case['hold']);path=out/(name+'.json');path.write_text(json.dumps(config));start=out/('start-v{}-r{}.npz'.format(case['viscosity'],case['repeat']))
+ config=dict(plan);config.pop('cases');config.update(case);name='e{:02d}-v{}-r{}-{}-h{}'.format(i,case['viscosity'],case['repeat'],case['kind'],case['hold']);name+='-a'+str(config['angle']);path=out/(name+'.json');path.write_text(json.dumps(config));start=out/('start-v{}-r{}.npz'.format(case['viscosity'],case['repeat']))
  with (out/(name+'.log')).open('w') as log:
   try:code=subprocess.run([sys.executable,str(root/'liquid_pouring/scripts/episode.py'),'--case',str(path),'--output',str(out/name),'--start',str(start)],env=env,stdout=log,stderr=subprocess.STDOUT,timeout=180).returncode
   except subprocess.TimeoutExpired:code=124

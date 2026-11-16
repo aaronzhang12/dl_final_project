@@ -135,3 +135,10 @@
   deliver identical 542/546/533-particle doses for settings 2/6/10. Clear side
   renders show the stream then its cessation. See liquid_pouring/results/
   hold-duration-v1/report.md. Continuation ledger is closed; no training ran.
+- On 2026-11-16 Aaron granted broad autonomous experiment/resource choices for
+  finding and critically evaluating liquid-pouring potential, with larger jobs
+  and no further routine permission requests. New search-v2 authorization is
+  recorded in liquid_pouring/SEARCH_V2.md: six GPU jobs up to 60 minutes each,
+  32 GiB/four CPUs, 240 attempts including failures, two diagnosed retries.
+  Preserve closed v1 ledger. Use search_campaign.py, review renders, test strong
+  shared/feedback baselines, report all attempts, and do not train in this search.
