@@ -112,3 +112,24 @@ stable. Reviewed all 20 final RGB frames. Select **35%** before evaluating repea
 on its four hashed saved starts. Calibration average elapsed 6.448 s, versus
 9.450 s for the per-setting grid choices including the 3 s probe. This sensing
 baseline already looks competitive; await evaluation before the final decision.
+
+## Completed decision
+
+Job 9192607 reproduced the chosen cutoff35 calibration exactly on replay1:
+MAE1.063 pp, outside0, mean cycle6.4475 s. Per-setting grid oracle gives1.128 pp
+with a proposed probe-inclusive cycle9.45 s; its accuracy advantage over the
+confirmed shared recipe2.365 pp does not establish an advantage over feedback.
+Decision: **STOP the separate probe-conditioned learning study for this task as
+currently framed**. Pouring itself is feasible and exhibits material-dependent
+open-loop timing, but privileged feedback undercuts the current motivation.
+There was no trained RGB selector and no held-out generalization test.
+
+All six jobs completed, 130 episodes, zero retries, 18 min58 s cumulative allocated
+GPU elapsed time (six60-minute limits, not six hours consumed). Grid ran on RTX
+A5000, feedback evaluation on Quadro RTX6000, other search batches on RTX3090;
+selected feedback results reproduced exactly across hardware. Ledger closed.
+Report and actual clips: results/search-v2/index.html. Boundaries ±1mm preserve
+rankings; 3.3mm inward erosion changes them, so broader measurement uncertainty
+makes the ranking inconclusive. Preserve the initial RGB-frame defect and fix
+renderer initialization before any later collection. No simulator changes or
+training were made, and previous negative findings remain intact.

@@ -1,0 +1,26 @@
+[
+  {
+    "method": "Shared grid (0.30 s)",
+    "mae": 2.799479166666666,
+    "outside": 0.0,
+    "cycle": 6.5
+  },
+  {
+    "method": "Shared confirmed (0.25 s)",
+    "mae": 2.3654513888888893,
+    "outside": 0.0,
+    "cycle": 6.45
+  },
+  {
+    "method": "Per-setting oracle + probe",
+    "mae": 1.1284722222222214,
+    "outside": 0.0,
+    "cycle": 9.45
+  },
+  {
+    "method": "Privileged feedback (35%)",
+    "mae": 1.0633680555555554,
+    "outside": 0.0,
+    "cycle": 6.4475
+  }
+]

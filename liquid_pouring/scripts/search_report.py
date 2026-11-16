@@ -1,0 +1,67 @@
+"""Assemble the completed no-training pilot report from audited experiment outputs."""
+import argparse,json,shutil,csv,os,html
+from pathlib import Path
+os.environ.setdefault('MPLCONFIGDIR','/private/tmp/liquid-matplotlib')
+import matplotlib;matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+p=argparse.ArgumentParser();p.add_argument('--feedback-job',required=True);a=p.parse_args()
+project=Path(__file__).resolve().parents[2];base=project/'liquid_pouring/runs/search-v2';out=project/'liquid_pouring/results/search-v2'
+read=lambda p:json.loads(p.read_text())
+grid=read(out/'grid-analysis.json');shared=read(out/'shared-analysis.json');transfer=read(out/'grid-transfer.json')
+fbroot=base/('liquid-'+a.feedback_job)/'screen';fb=read(fbroot/'feedback.json')
+assert len(fb)==4 and all(x['repeat']==1 and x['cutoff']==35 and x['reached'] for x in fb)
+for n in ['feedback.json','feedback.csv','feedback.png']:shutil.copy(fbroot/n,out/('evaluation-'+n))
+selection=transfer['0-to-1'];per=selection['evaluation']['per_setting']['outcomes'];old=selection['evaluation']['shared']['outcomes']
+methods=[('Shared grid (0.30 s)',old,0),('Shared confirmed (0.25 s)',[x for x in shared if x['repeat']==1],0),('Per-setting oracle + probe',per,3),('Privileged feedback (35%)',fb,0)]
+means=[dict(method=name,mae=sum(r['absolute'] for r in rows)/len(rows),outside=sum(r['outside'] for r in rows)/len(rows),cycle=sum(r['elapsed']+probe for r in rows)/len(rows)) for name,rows,probe in methods]
+(out/'comparison.json').write_text(json.dumps(means,indent=2))
+details=[]
+for name,rows,probe in methods:
+ for r in rows:details.append(dict(method=name,setting=r['viscosity'],hold=r.get('hold'),cutoff=r.get('cutoff'),dose=r['dose'],signed=r['signed'],absolute=r['absolute'],outside=r['outside'],source=r['source'],afterflow=r['afterflow'],pour_elapsed=r['elapsed'],probe_elapsed=probe,total_elapsed=r['elapsed']+probe))
+with (out/'comparison.csv').open('w') as f:
+ w=csv.DictWriter(f,fieldnames=list(details[0]));w.writeheader();w.writerows(details)
+fig,ax=plt.subplots(1,2,figsize=(11,4.5));labels=['Shared\ngrid','Shared\nconfirmed','Per-setting oracle\n+ probe','Privileged\nfeedback'];colors=['#9ca3af','#527ea8','#d18d32','#258778']
+for axis,key,title in zip(ax,('mae','cycle'),('Mean absolute dose error (percentage points)','Complete mean cycle time (s)')):
+ bars=axis.bar(labels,[m[key] for m in means],color=colors)
+ axis.bar_label(bars,fmt='%.2f',padding=4);axis.set_ylim(0,max(m[key] for m in means)*1.22);axis.set_ylabel(title);axis.grid(axis='y',alpha=.2)
+fig.suptitle('Replay-B evaluation; deterministic repeats, zero final outside liquid');fig.tight_layout();fig.savefig(out/'comparison.png',dpi=170)
+fig,axes=plt.subplots(2,1,figsize=(8,7),sharex=True)
+for vi,v in enumerate([2,10,50,100]):
+ for repeat in [0,1]:
+  g=sorted([r for r in grid if r['viscosity']==v and r['repeat']==repeat],key=lambda r:r['hold'])
+  for axis,key in zip(axes,('dose','outside')):axis.plot([r['hold'] for r in g],[r[key] for r in g],color='C'+str(vi),linestyle='-' if repeat==0 else '--',marker='o' if repeat==0 else 's',markerfacecolor='C'+str(vi) if repeat==0 else 'none',markersize=5 if repeat==0 else 8,label='v{} replay {}'.format(v,repeat))
+ s=next(r for r in shared if r['viscosity']==v and r['repeat']==1);axes[0].scatter([s['hold']],[s['dose']],marker='*',s=130,color='C'+str(vi))
+axes[0].axhline(50,color='gray',ls=':');axes[0].set(ylabel='Delivered dose (% initial fill)',ylim=(35,61),title='83.5° fixed angle; stars = separately executed 0.25 s shared check')
+axes[1].set(ylabel='Outside (% initial fill)',xlabel='Hold time (s)',ylim=(-.05,1));axes[0].legend(ncol=2,fontsize=9)
+for axis in axes:axis.grid(alpha=.2)
+fig.tight_layout();fig.savefig(out/'dose-curves.png',dpi=170)
+overview=''.join('<tr><td>{}</td><td>{:.2f}</td><td>{:.2f}</td><td>{:.2f}</td></tr>'.format(m['method'],m['mae'],m['outside'],m['cycle']) for m in means)
+detail=''.join('<tr><td>{}</td><td>{}</td><td>{:.2f}</td><td>{:+.2f}</td><td>{:.2f}</td><td>{:.2f}</td><td>{:.2f}</td><td>{:.2f}</td><td>{:.2f}</td></tr>'.format(d['method'],d['setting'],d['dose'],d['signed'],d['absolute'],d['outside'],d['source'],d['afterflow'],d['total_elapsed']) for d in details if d['method']!='Shared grid (0.30 s)')
+ledger=read(base/'ledger.json');provenance=[]
+for b in ledger['batches']:
+ d=base/('liquid-'+b['job_id']);item={k:b.get(k) for k in ['job_id','commit','plan_path','episodes','state','review_evidence']}
+ item['container_sha256']=(d/'container.sha256').read_text().split()[0];item['gpu_record']=(d/'nvidia-smi.txt').read_text();provenance.append(item)
+(out/'provenance.json').write_text(json.dumps(provenance,indent=2))
+jobs=''.join('<tr><td>{}</td><td>{}</td><td>{}</td><td><code>{}</code></td></tr>'.format(x['job_id'],Path(x['plan_path']).stem,x['episodes'],x['commit'][:8]) for x in provenance)
+body='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liquid pouring pilot — results</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;color:#172330;background:#f4f6f8;max-width:1100px;margin:35px auto;padding:0 22px}h1{line-height:1.2}section{background:white;padding:22px;margin:22px 0;border-radius:10px}img{max-width:100%;height:auto}table{border-collapse:collapse;font-size:14px;width:100%}th,td{text-align:left;border-bottom:1px solid #ddd;padding:8px}a{color:#1264a3}.scroll{overflow-x:auto}.decision{border-left:5px solid #258778}.small{font-size:14px;color:#465361}</style>
+<h1>Liquid pouring: working task, weak case for a separate probe</h1><p>16 November 2026 · No training or neural feature extraction · Target: 50% of the initial source fill</p>
+<section class="decision"><strong>Decision: STOP the proposed probe-conditioned learning study for this task as currently framed.</strong>
+<p>There is real material-dependent open-loop dosing potential: per-setting holds improve mean error from 2.37 to 1.13 percentage points against the stronger shared recipe. However, a simple no-probe, privileged level-feedback baseline achieves essentially the same accuracy in about three seconds less. This is a simulator sensing result, not demonstrated camera feedback. It does not establish that liquid pouring is an unpromising task; it weakens the motivation for a separate material probe.</p>
+<table><tr><th>Method</th><th>Mean absolute error (pp)</th><th>Outside (%)</th><th>Full cycle (s)</th></tr>OVERVIEW</table><img src="comparison.png" alt="Dose error and full cycle time comparison"></section>
+<section><h2>What changed, and why</h2><p>Longer holds at 80° had stopped producing flow: extending 2 to 8 seconds did not increase the dose. I retained the thick walls and tested 82/85/90°. Increasing angle fixed feasibility; the original settings 2/6/10 remained similar. A declared wider screen, 2/10/50/100, revealed stronger differences. At 82°, the two higher settings underfilled; a common 83.5° angle bracketed the target for all four.</p>
+<p>I froze five holds (0, 0.05, 0.30, 0.60, 1.20 s) before the repeated grid. Selecting on replay A and evaluating B, then reversing, gave identical results. Selected holds were 0.05/0.05/0.30/0.60 s. These are oracle choices using known simulator settings, not an RGB-based selector; the added probe time is the proposed overhead. A single additional shared 0.25 s hold was chosen from interpolation before execution; it improved the shared baseline from 2.80 to 2.37 pp. Feedback cutoffs 25/30/35/40/45% were calibrated on A only; 35% was frozen and executed on B. No feedback tuning used B.</p>
+<img src="dose-curves.png" alt="Dose and outside-liquid curves with both replays and shared confirmation"><p class="small">Replays overlap exactly. These are deterministic reproducibility checks, not independent random-start experiments or confidence intervals. All four settings were used exploratorily; there is no held-out generalization result.</p></section>
+<section><h2>Actual pours and probes</h2><p><a href="pours/index.html">Watch selected pours with close-up RGB and labeled diagnostic cutaways</a> · <a href="probes/index.html">Watch all eight full RGB probes and peak-tilt stills</a> · <a href="grid-final.png">Inspect every grid final frame</a> · <a href="feedback-evaluation-final.png">Feedback final frames</a></p>
+<a href="pours/index.html"><img src="streams.png" alt="Actual visible streams paired with particle cutaway diagnostics"></a>
+<p>The fixed 3 s probe emitted zero particles at every physics step. A common RGB surface-boundary rule found recovery within one fitted pixel after 0.30/0.70/&gt;1.50/&gt;1.50 s. Peak still surface-to-rim angles were −5.17/−4.54/−3.04/−3.02°. Both replays match. Dynamic differences are plausible, but the still already distinguishes lower from higher settings; this does not prove video or a GRU is necessary. Recovery estimates depend on pixel threshold.</p>
+<img src="rgb-cue.png" alt="RGB-only surface recovery cue"><p class="small">Restored-state clips have a stale, fluid-free frame at exactly t=0. Full clips preserve it. Cue extraction consistently excludes t=0 from every clip; subsequent frames are valid. This post-observation measurement revision is exploratory. Fix renderer initialization before any future dataset. Cutaways and particle geometry are diagnostics only, never encoder inputs.</p></section>
+<section><h2>Frozen scene and validity</h2><p>1,152 equal-mass particles; fixed 8×18×8 initialization and 500-step settling. Source/receiver interior widths 0.2452/0.2152, heights 0.22, walls 0.045/0.040, source height 0.42, receiver x=0.28 (simulator units). Receiver capacity exceeds the target. Fixed blue fluid, 480×480 camera at [0.14,1.65,0.90], angles [0,−0.95,0]. Randomized fill and geometry disabled. Only solver viscosity changes (2/10/50/100); cohesion remains 0.1. The pinned C++ implementation assigns these independently. These are simulator settings, not named real liquids.</p>
+<p>Pour: 83.5°, common 1.6 s smooth tilt/return ramps, then 3 s settling. Probe: 0.25 s upright, 15° over 0.5 s, hold 0.25 s, return 0.5 s, recover 1.5 s. Probe RGB 30 fps; pour review RGB 10 fps; commands, actual poses and geometry every 0.01 s. No clipped/rejected motion; endpoints stable in the last 0.5 s. Separate restores share hashed starts across probe and pours; exposed-state reset error is zero. This does not establish readiness to pour after a real probe.</p>
+<p>Disjoint cup-coordinate particle-center masks reconcile source + receiver + outside to 100%; an independent audit using actual wall poses agrees. Final outside is zero, including any exterior/rim residue under this definition. ±1 mm bounds leave all doses/rankings unchanged. A 3.3 mm inward erosion excludes wall/floor-adjacent particles and changes rankings, including a side/rim-only erosion. Thus the gain is not robust to that broader interior definition; if that uncertainty is considered plausible, recipe ranking is inconclusive. No real-volume or boundary-independent claim is made.</p>
+<p class="small"><a href="validity.json">Validity checks</a> · <a href="grid-geometry-audit.txt">Independent geometry audit</a> · <a href="side-rim-sensitivity.json">Boundary stress test</a> · <a href="grid-analysis.csv">Every scored pour</a></p></section>
+<section><h2>Per-setting results on replay B</h2><p>All liquid quantities below are percentages of the initial fill; signed and absolute errors are percentage points. Afterflow is final receiver fraction minus its fraction when return begins. Full cycle includes the 3 s probe only for per-setting selection. Source + dose + outside = 100%.</p><div class="scroll"><table><tr><th>Method</th><th>Setting</th><th>Dose</th><th>Signed</th><th>Abs.</th><th>Outside</th><th>Source</th><th>Afterflow</th><th>Cycle s</th></tr>DETAIL</table></div><p><a href="comparison.csv">Download detailed metrics</a> · <a href="grid-transfer.json">Both cross-replay selection directions</a> · <a href="calibration-feedback.png">Feedback calibration curves</a></p></section>
+<section><h2>Resources and reproducibility</h2><p>Six single-GPU allocations, 32 GiB RAM/four CPUs each, 60-minute limits; 130 episodes total, 18 min 58 s total allocated GPU elapsed time, no failed allocations or retries in this search. GPUs were RTX 3090 (screens, shared confirmation, feedback calibration), RTX A5000 (grid), and Quadro RTX 6000 (feedback evaluation); matched results reproduced across these devices. The six-job/240-episode ceiling was preserved. Earlier failed pilot jobs and negative 80° findings remain in their original ledgers. No simulator modification, model training, DINOv2 extraction, or merge to main.</p><table><tr><th>Job</th><th>Stage</th><th>Episodes</th><th>Source commit</th></tr>JOBS</table><p class="small">SoftGym bb383f64cd488062587714abbae38f27ed9f2457; verified image and binary hashes, immutable source commits and hardware records in <a href="provenance.json">provenance.json</a>. Branch: aaron/liquid-search-v2. See <a href="../hold-duration-v1/index.html">earlier duration diagnostic</a> and <a href="../pilot-v1/index.html">original pilot</a>. All attempted search stages are retained, including the negative 82° high-viscosity result.</p></section></html>'''
+body=body.replace('OVERVIEW',overview).replace('DETAIL',detail).replace('JOBS',jobs)
+(out/'index.html').write_text(body)
+print(json.dumps(means,indent=2))
