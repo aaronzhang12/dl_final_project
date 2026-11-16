@@ -54,3 +54,17 @@ fallback if the higher-viscosity settings cannot reach target at 82. Total 32
 exploratory episodes. Same geometry, other fluid coefficients, cameras and ramps.
 Probe RGB remains 30 fps; pour review RGB is 10 fps with diagnostics every physics
 step. Intermediate viscosities are not held-out tests; no realism labels implied.
+
+## Frozen repeat grid
+
+Job 9191090 completed all 32 episodes with zero final outside liquid. At 82 degrees,
+settings 50/100 remain below target at 1.5 s. At 83.5 degrees all four settings
+bracket 50 between zero and 1.5 s. Therefore freeze **83.5 degrees, 1.6-second
+ramps, holds 0/.05/.3/.6/1.2 s**, two reproducibility replays for settings 2/10/50/100:
+40 pours plus eight fixed probes. Holds resolve the rapid low-viscosity crossing
+and slower high-viscosity response rather than filling the grid with saturation.
+Repeat 0 reuses the broad-screen start files by hash; repeat 1 reconstructs the
+same deterministic initialization. No independent random-start robustness claim.
+Select on each replay and evaluate on the other; do not change this grid after
+looking at its results. Existing static peak and common-window RGB cue rules stay
+unchanged. Challenge any gain with an interpolated shared recipe before learning.

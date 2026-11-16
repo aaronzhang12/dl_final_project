@@ -1,0 +1,336 @@
+{
+  "stage": "scored_grid",
+  "angle": 83.5,
+  "ramp": 1.6,
+  "settle": 3,
+  "probe_angle": 15,
+  "probe_ramp": 0.5,
+  "cases": [
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 2,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 10,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 50,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 1.2
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.05
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.3
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 0.6
+    },
+    {
+      "viscosity": 100,
+      "repeat": 1,
+      "kind": "pour",
+      "hold": 1.2
+    }
+  ],
+  "source_y": 0.42,
+  "camera_position": [
+    0.14,
+    1.65,
+    0.9
+  ],
+  "camera_angle": [
+    0,
+    -0.95,
+    0
+  ],
+  "diagnostic_views": {
+    "stream": {
+      "pos": [
+        0.24,
+        0.5,
+        0.55
+      ],
+      "angle": [
+        0,
+        -0.3,
+        0
+      ],
+      "width": 480,
+      "height": 480
+    }
+  },
+  "pour_fps": 10,
+  "start_source_job": "9191090",
+  "fresh_repeats": [
+    1
+  ],
+  "start_hashes": {
+    "start-v2-r0.npz": "c3d4fe8210de395656cd7bec87accc52a0712d90eabb851e2bbcf5284a36ee97",
+    "start-v10-r0.npz": "930a48c69503ca44ad603fcfada1f7cbed61df193e347b8598dfc637b252504f",
+    "start-v50-r0.npz": "7ebd3ee95461782cb7658510635d451fc224cf728278778be552575f73477abd",
+    "start-v100-r0.npz": "6c0b4fb1f6c8fbdec5d0759417f37f10e8990aa3692eff2b6ea9595a178f1e37"
+  }
+}

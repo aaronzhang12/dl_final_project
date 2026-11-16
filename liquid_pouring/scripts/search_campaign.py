@@ -24,7 +24,9 @@ def audit(entry,dest):
   assert all(sum(t['counts'])==1152 for t in record['trace'])
   assert all((dest/'screen'/row['episode']/f['path']).is_file() for f in record['frames']+record.get('diagnostic_frames',[]))
   if entry['plan'].get('start_hashes'):
-   assert record['start_sha256']==entry['plan']['start_hashes']['start-v{}-r{}.npz'.format(case['viscosity'],case['repeat'])]
+   name='start-v{}-r{}.npz'.format(case['viscosity'],case['repeat'])
+   if name in entry['plan']['start_hashes']:assert record['start_sha256']==entry['plan']['start_hashes'][name]
+   else:assert case['repeat'] in entry['plan'].get('fresh_repeats',[])
    assert len(record['diagnostic_frames'])==len(record['frames'])
 def main():
  p=argparse.ArgumentParser();p.add_argument('operation',choices=['init','submit','status','collect','review','stop']);p.add_argument('--plan');p.add_argument('--evidence');p.add_argument('--retry-of');a=p.parse_args()
