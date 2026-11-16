@@ -1,0 +1,258 @@
+{
+  "stage": "smoke_broad_viscosity",
+  "angle": 82,
+  "ramp": 1.6,
+  "settle": 3,
+  "probe_angle": 15,
+  "probe_ramp": 0.5,
+  "cases": [
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 82
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.1,
+      "angle": 82
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.25,
+      "angle": 82
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 2,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 82
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.1,
+      "angle": 82
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.25,
+      "angle": 82
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 10,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 82
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.1,
+      "angle": 82
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.25,
+      "angle": 82
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 50,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "probe",
+      "hold": 0
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 82
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.1,
+      "angle": 82
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.25,
+      "angle": 82
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 82
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 0,
+      "angle": 83.5
+    },
+    {
+      "viscosity": 100,
+      "repeat": 0,
+      "kind": "pour",
+      "hold": 1.5,
+      "angle": 83.5
+    }
+  ],
+  "source_y": 0.42,
+  "camera_position": [
+    0.14,
+    1.65,
+    0.9
+  ],
+  "camera_angle": [
+    0,
+    -0.95,
+    0
+  ],
+  "diagnostic_views": {
+    "stream": {
+      "pos": [
+        0.24,
+        0.5,
+        0.55
+      ],
+      "angle": [
+        0,
+        -0.3,
+        0
+      ],
+      "width": 480,
+      "height": 480
+    }
+  },
+  "pour_fps": 10
+}

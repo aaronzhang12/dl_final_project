@@ -41,3 +41,16 @@ restore access; no Duo response or credential handling was automated.
 Local tests passed for the closed-campaign guard, six-job/240-episode ceilings,
 unknown-submission reconciliation requirement, duplicate-plan rejection and
 all 82/85/90-degree ramp increments staying below the pinned controller limit.
+
+## Angle screen result and wider-range plan
+
+Job 9190707: 82 degrees brackets 50% at zero/one-second holds for all original
+settings; 85/90 degrees usually overshoot even at zero hold. All 18 endpoints
+had zero final outside liquid and stable receiver counts. Actual final frames reviewed.
+
+Next frozen screen: settings 2/10/50/100, one nonpouring probe each; 82-degree
+holds 0/.1/.25/.5/1.5 s plus 83.5-degree endpoints 0/1.5 s as a predeclared
+fallback if the higher-viscosity settings cannot reach target at 82. Total 32
+exploratory episodes. Same geometry, other fluid coefficients, cameras and ramps.
+Probe RGB remains 30 fps; pour review RGB is 10 fps with diagnostics every physics
+step. Intermediate viscosities are not held-out tests; no realism labels implied.
