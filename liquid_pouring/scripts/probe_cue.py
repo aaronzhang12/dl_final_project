@@ -32,7 +32,7 @@ for path in sorted(root.glob('*probe*/manifest.json')):
  times={}
  for threshold in (.5,1.,2.):
   times[str(threshold)]=next((v['t'] for i,v in enumerate(recovery) if all(abs(w['deviation_px'])<=threshold for w in recovery[i:])),None)
- results.append(dict(viscosity=r['case']['viscosity'],peak=peak,level_time_by_pixel_resolution=times,recovery=recovery))
- ax.plot([v['t'] for v in recovery],[v['deviation_px'] for v in recovery],label='setting '+str(r['case']['viscosity']))
-ax.axhspan(-1,1,color='gray',alpha=.15,label='±1 pixel across 70 columns');ax.set(xlabel='Time after cup returns upright (s)',ylabel='Fitted surface-boundary height difference (pixels)',title='Exploratory RGB cue: one smoke clip per setting');ax.legend(fontsize=8);fig.tight_layout();fig.savefig(str(root/'rgb-cue.png'),dpi=180)
+ results.append(dict(viscosity=r['case']['viscosity'],repeat=r['case']['repeat'],peak=peak,level_time_by_pixel_resolution=times,recovery=recovery))
+ ax.plot([v['t'] for v in recovery],[v['deviation_px'] for v in recovery],label='setting {} r{}'.format(r['case']['viscosity'],r['case']['repeat']),linestyle='-' if r['case']['repeat']==0 else '--')
+ax.axhspan(-1,1,color='gray',alpha=.15,label='±1 pixel across 70 columns');ax.set(xlabel='Time after cup returns upright (s)',ylabel='Fitted surface-boundary height difference (pixels)',title='Exploratory RGB cue: fixed measurement rule');ax.legend(fontsize=8);fig.tight_layout();fig.savefig(str(root/'rgb-cue.png'),dpi=180)
 (root/'rgb-cue.json').write_text(json.dumps(results,indent=2));print(json.dumps([{k:v for k,v in r.items() if k!='recovery'} for r in results],indent=2))

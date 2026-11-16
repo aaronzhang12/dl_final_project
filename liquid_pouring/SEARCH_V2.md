@@ -68,3 +68,14 @@ same deterministic initialization. No independent random-start robustness claim.
 Select on each replay and evaluate on the other; do not change this grid after
 looking at its results. Existing static peak and common-window RGB cue rules stay
 unchanged. Challenge any gain with an interpolated shared recipe before learning.
+
+## Shared-recipe confirmation (chosen before execution)
+
+Job 9191924: all 40 grid pours and eight probes completed. Both replays produce
+identical doses; shared .3 s has mean absolute error 2.799 pp, per-setting holds
+.05/.05/.3/.6 s yield 1.128 pp, all final outside zero. These are deterministic
+reproducibility checks, not independent uncertainty estimates. Reviewed all final
+RGB frames. Choose exactly one additional shared hold **.25 s**: minimization of
+piecewise-linear repeat-0 grid dose curves on the simulator .01 s time lattice
+predicts mean absolute error 2.522 pp. Execute on all four settings and both saved
+starts (eight pours); no further interpolated shared recipes in this search.

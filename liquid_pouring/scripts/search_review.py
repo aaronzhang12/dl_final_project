@@ -16,11 +16,11 @@ with (root/'analysis.csv').open('w') as f:
  w=csv.DictWriter(f,fieldnames=[k for k in rows[0] if k!='boundary'],lineterminator='\n');w.writeheader();w.writerows([{k:v for k,v in r.items() if k!='boundary'} for r in rows])
 angles=sorted(set(r['angle'] for r in rows));fig,axes=plt.subplots(2,len(angles),figsize=(5*len(angles),7),squeeze=False)
 for col,angle in enumerate(angles):
- for v in sorted(set(r['viscosity'] for r in rows)):
+ for vi,v in enumerate(sorted(set(r['viscosity'] for r in rows))):
   for repeat in sorted(set(r['repeat'] for r in rows)):
    g=sorted([r for r in rows if r['angle']==angle and r['viscosity']==v and r['repeat']==repeat],key=lambda r:r['hold'])
    if not g:continue
-   for ax,key in zip(axes[:,col],('dose','outside')):ax.plot([r['hold'] for r in g],[r[key] for r in g],'-o' if repeat==0 else '--s',label='v{} r{}'.format(v,repeat))
+   for ax,key in zip(axes[:,col],('dose','outside')):ax.plot([r['hold'] for r in g],[r[key] for r in g],'-o' if repeat==0 else '--s',color='C{}'.format(vi),label='v{} r{}'.format(v,repeat),markersize=5 if repeat==0 else 8,markerfacecolor='none' if repeat==1 else 'C{}'.format(vi))
  axes[0,col].axhline(50,color='gray',ls=':');axes[0,col].set(title='{}°'.format(angle),ylabel='Dose (% initial fill)',ylim=(0,100));axes[1,col].set(xlabel='Hold (s)',ylabel='Outside (% initial fill)',ylim=(0,max(1,max(r['outside'] for r in rows)*1.1)))
  for ax in axes[:,col]:ax.grid(alpha=.25);ax.legend(fontsize=8)
 fig.tight_layout();fig.savefig(root/'curves.png',dpi=160)
