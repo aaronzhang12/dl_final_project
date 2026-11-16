@@ -1,0 +1,725 @@
+{
+  "config_hash": "d9e738129357847a6cc752f967e4bdf1eb00c38dd1d3bf4b5277dc5af944fe13",
+  "source_hash": "410a9c561cf36c9125c676699a9103bca94faef84bb637d0a31670ab37cc5bea",
+  "phase": "smoke",
+  "max_attempts": 23,
+  "episodes": [
+    {
+      "id": "slide-f0-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r0",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r0",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.817591458,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        }
+      },
+      "manifest_sha256": "c65b6deff9a29b2d5c55446bda44780706bb955e061f803099e4e392472d44a5"
+    },
+    {
+      "id": "drop-f0-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r0",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r0",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.7716755420000001,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.15833333333333333
+        }
+      },
+      "manifest_sha256": "ae1581c46e9e8e6b1f0152b31634e0b6673d859e01bed5c636ec4ac15b8de50c"
+    },
+    {
+      "id": "slide-f0-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r1",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r1",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6296844170000002,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        }
+      },
+      "manifest_sha256": "458a7129772279e643723dfb60bfa107d14becb476dd073d324d9bf7bce6fccc"
+    },
+    {
+      "id": "drop-f0-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r1",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r1",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.7564973750000004,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.01874999999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "60fc9ef0a0f081f1129f7117f29ae6ddd0c4a0670642f69f3b24130b428d90bf"
+    },
+    {
+      "id": "slide-f0-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r2",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r2",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6086900000000002,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        }
+      },
+      "manifest_sha256": "90bc6dad67a5be3658c8b886496b0d5d706af5993d5c2bed7d23878d1a585e1e"
+    },
+    {
+      "id": "drop-f0-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r2",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r2",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.7630575409999998,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.056249999999999994,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "8da3c6cbe3ad2a5fbc97ad4443866b39585317b5e0d0c38b08c4a321f3ed5416"
+    },
+    {
+      "id": "slide-f1-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r0",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r0",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6000239580000004,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        }
+      },
+      "manifest_sha256": "0aea3e1d8bbce87b85a251cc25143649fb2e966b3254fbb5d92096b13e7142b2"
+    },
+    {
+      "id": "drop-f1-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r0",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r0",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.835790083,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "9c48f8314613e1b90cd7138d8a43aacd163d3fc99c6ec628248b599cd7e929e7"
+    },
+    {
+      "id": "slide-f1-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r1",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r1",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6725209169999999,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        }
+      },
+      "manifest_sha256": "f2bb132868cb6793153c02002b664fbf3c5d079deb42b9c8394771cf866f2560"
+    },
+    {
+      "id": "drop-f1-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r1",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r1",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.7853671659999995,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.01874999999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "250763149eed6683d40a29b27d37432f06d3513f1a774f4fea9c38679ac6baf6"
+    },
+    {
+      "id": "slide-f1-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r2",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r2",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.635489583,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        }
+      },
+      "manifest_sha256": "2dca46881d58f9295214594a1f4211a7f869b0d3611121c25fa20f9a94944797"
+    },
+    {
+      "id": "drop-f1-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r2",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r2",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.8177428329999987,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.056249999999999994,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "8e315e83fedfa5bd8f9a8517e4da36022aed4a70d151bc202760fecd7e147c53"
+    },
+    {
+      "id": "slide-f2-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r0",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r0",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6390387920000009,
+        "rgb_features": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "manifest_sha256": "179d912963a29d15f618bfbbfd0ec54a747139a08ee049f89c08a0027b4ff11f"
+    },
+    {
+      "id": "drop-f2-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r0",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r0",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.8141990830000001,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "0b931364ecdaed833cb91d6e33b106c4eb80c072c6677a28af5698964cf0fb30"
+    },
+    {
+      "id": "slide-f2-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r1",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r1",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6280611659999984,
+        "rgb_features": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "manifest_sha256": "f4c881201c9f8ce82fec2c01576457fd37eb87fe2c214f50cfbefcf0c13fb7c1"
+    },
+    {
+      "id": "drop-f2-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r1",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r1",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.7590664589999996,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.01874999999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "0f17ca0685418ffd5a80dff3e27e96508d0849443e98318a041a67329f1e2fe9"
+    },
+    {
+      "id": "slide-f2-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r2",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r2",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.6340267910000001,
+        "rgb_features": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "manifest_sha256": "4a17a47c513f8b2b10a83d6d1795d4e08fd18612c931690d536de16c32e182a3"
+    },
+    {
+      "id": "drop-f2-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r2",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r2",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 0.8054470829999989,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.056249999999999994,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "582cca25424fed79b52238eb839210ea04f3b30b4f22db5b46c908e36d0433d8"
+    },
+    {
+      "id": "retained-fixture",
+      "state": "complete",
+      "case": {
+        "id": "retained-fixture",
+        "kind": "rest",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "retained-fixture",
+          "kind": "rest",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "retained",
+        "retained": true,
+        "wall_seconds": 0.4828471659999991,
+        "rgb_features": null
+      },
+      "manifest_sha256": "9103ca511e52c58294d4f6d6f946d53e1ddbe1e7e937a2565088779fa63db7b0"
+    },
+    {
+      "id": "launch-0",
+      "state": "complete",
+      "case": {
+        "id": "launch-0",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a0-x0.47",
+          "angle": 0,
+          "speed": 2.0032515235652926,
+          "velocity": [
+            2.0032515235652926,
+            0,
+            0.0
+          ]
+        }
+      },
+      "result": {
+        "case": {
+          "id": "launch-0",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a0-x0.47",
+            "angle": 0,
+            "speed": 2.0032515235652926,
+            "velocity": [
+              2.0032515235652926,
+              0,
+              0.0
+            ]
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.500969207999999,
+        "rgb_features": null
+      },
+      "manifest_sha256": "3460257d8bae2beb982c60313a8bfb1408545d8a02635c66b246fc0c2c2b445e"
+    },
+    {
+      "id": "launch-2",
+      "state": "complete",
+      "case": {
+        "id": "launch-2",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a0-x0.75",
+          "angle": 0,
+          "speed": 3.1966779631361053,
+          "velocity": [
+            3.1966779631361053,
+            0,
+            0.0
+          ]
+        }
+      },
+      "result": {
+        "case": {
+          "id": "launch-2",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a0-x0.75",
+            "angle": 0,
+            "speed": 3.1966779631361053,
+            "velocity": [
+              3.1966779631361053,
+              0,
+              0.0
+            ]
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.47117216699999886,
+        "rgb_features": null
+      },
+      "manifest_sha256": "cd6fcbeb1c10ff8ee4403369c24a5b320f1430aee41afcc76d44c7201e429d67"
+    },
+    {
+      "id": "launch-4",
+      "state": "complete",
+      "case": {
+        "id": "launch-4",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a0-x1.03",
+          "angle": 0,
+          "speed": 4.3901044027069185,
+          "velocity": [
+            4.3901044027069185,
+            0,
+            0.0
+          ]
+        }
+      },
+      "result": {
+        "case": {
+          "id": "launch-4",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a0-x1.03",
+            "angle": 0,
+            "speed": 4.3901044027069185,
+            "velocity": [
+              4.3901044027069185,
+              0,
+              0.0
+            ]
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.506782874999999,
+        "rgb_features": null
+      },
+      "manifest_sha256": "a5a751a52fb41bd3a723db3f37e49de2a37a4a66c1bc955ed228d19209128dfc"
+    },
+    {
+      "id": "launch-12",
+      "state": "complete",
+      "case": {
+        "id": "launch-12",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.75",
+          "angle": 20,
+          "speed": 2.3988548239896583,
+          "velocity": [
+            2.2541861764397613,
+            0,
+            0.8204566707184148
+          ]
+        }
+      },
+      "result": {
+        "case": {
+          "id": "launch-12",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a20-x0.75",
+            "angle": 20,
+            "speed": 2.3988548239896583,
+            "velocity": [
+              2.2541861764397613,
+              0,
+              0.8204566707184148
+            ]
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.48642637500000063,
+        "rgb_features": null
+      },
+      "manifest_sha256": "321e22d5945182b0fcba8de375ee7bb94dfb0100ff5ba2ef63d7d46528e52a70"
+    }
+  ]
+}

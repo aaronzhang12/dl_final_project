@@ -1,0 +1,11 @@
+{
+  "phase": "smoke-only", "dt": 0.004166666666666667, "solver_iterations": 50,
+  "gravity": 9.81, "restitution_velocity_threshold": 0.2,
+  "dimensions": [0.18, 0.12, 0.06], "mass": 0.35,
+  "liner": {"lateralFriction": 1.0, "restitution": 1.0},
+  "frictions": [0.15, 0.40, 0.75], "restitutions": [0.10, 0.40, 0.75],
+  "release": [0.0, 0.0, 0.30], "tray": [0.55, 0.95, -0.15, 0.15], "rim_height": 0.04,
+  "horizon": 3.0, "dwell": 0.25, "linear_tolerance": 0.02,
+  "angular_tolerance": 0.10, "containment_tolerance": 0.001,
+  "width": 320, "height": 240, "max_smoke_episodes": 23
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "friction": 0.15,
+    "restitution": 0.1,
+    "slide": {
+      "valid": true,
+      "deceleration": 1.5325077399380873,
+      "stop_distance": 0.12,
+      "fit_window": [
+        0.0,
+        0.3
+      ],
+      "rmse": 0.000988311599395869
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": null,
+      "censored": true,
+      "contact_time": 0.15833333333333333
+    }
+  },
+  {
+    "friction": 0.15,
+    "restitution": 0.4,
+    "slide": {
+      "valid": true,
+      "deceleration": 1.5325077399380873,
+      "stop_distance": 0.12,
+      "fit_window": [
+        0.0,
+        0.3
+      ],
+      "rmse": 0.000988311599395869
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.01874999999999999,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.15,
+    "restitution": 0.75,
+    "slide": {
+      "valid": true,
+      "deceleration": 1.5325077399380873,
+      "stop_distance": 0.12,
+      "fit_window": [
+        0.0,
+        0.3
+      ],
+      "rmse": 0.000988311599395869
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.056249999999999994,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.4,
+    "restitution": 0.1,
+    "slide": {
+      "valid": true,
+      "deceleration": 4.178571428571431,
+      "stop_distance": 0.044999999999999984,
+      "fit_window": [
+        0.0,
+        0.1
+      ],
+      "rmse": 0.0010258147583103725
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": null,
+      "censored": true,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.4,
+    "restitution": 0.4,
+    "slide": {
+      "valid": true,
+      "deceleration": 4.178571428571431,
+      "stop_distance": 0.044999999999999984,
+      "fit_window": [
+        0.0,
+        0.1
+      ],
+      "rmse": 0.0010258147583103725
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.01874999999999999,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.4,
+    "restitution": 0.75,
+    "slide": {
+      "valid": true,
+      "deceleration": 4.178571428571431,
+      "stop_distance": 0.044999999999999984,
+      "fit_window": [
+        0.0,
+        0.1
+      ],
+      "rmse": 0.0010258147583103725
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.056249999999999994,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.75,
+    "restitution": 0.1,
+    "slide": {
+      "valid": false,
+      "reason": "too few moving frames"
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": null,
+      "censored": true,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.75,
+    "restitution": 0.4,
+    "slide": {
+      "valid": false,
+      "reason": "too few moving frames"
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.01874999999999999,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  },
+  {
+    "friction": 0.75,
+    "restitution": 0.75,
+    "slide": {
+      "valid": false,
+      "reason": "too few moving frames"
+    },
+    "drop": {
+      "valid": true,
+      "rebound_height": 0.056249999999999994,
+      "censored": false,
+      "contact_time": 0.13333333333333333
+    }
+  }
+]

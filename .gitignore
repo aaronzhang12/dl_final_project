@@ -28,3 +28,5 @@ cloth_transfer/runs/*
 wandb/
 cloth_transfer/external/
 liquid_pouring/runs/
+
+parcel_handoff/runs/
