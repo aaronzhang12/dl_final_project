@@ -29,3 +29,15 @@ Thin walls are not the first change: preserve geometry to isolate angle/time and
 viscosity effects. Source/receiver interiors and all timing remain explicit.
 If the range must change or a feasibility issue appears, record it before the next
 batch; never describe revised exploratory data as held-out confirmation.
+
+## Initial launch status
+
+The first preflight on 2026-11-16 reached Oscar but SSH rejected authentication
+with `Permission denied (keyboard-interactive)`. The established `oscar-login009`
+route failed at the same `oscar` proxy. No allocation or submission intent was
+created; the new ledger has zero reservations. Authentication requires Aaron to
+restore access; no Duo response or credential handling was automated.
+
+Local tests passed for the closed-campaign guard, six-job/240-episode ceilings,
+unknown-submission reconciliation requirement, duplicate-plan rejection and
+all 82/85/90-degree ramp increments staying below the pinned controller limit.
