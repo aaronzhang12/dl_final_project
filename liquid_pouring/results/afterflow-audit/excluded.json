@@ -1,0 +1,6 @@
+[
+  {
+    "path": "liquid_pouring/runs/liquid-9146203/screen/e01-v2-r0-pour-h0/manifest.json",
+    "reason": "ValueError('Rejected cup motion/collision',)"
+  }
+]
