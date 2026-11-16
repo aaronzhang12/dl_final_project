@@ -62,9 +62,9 @@ def main():
    elif a.operation=='status':
     entry=ledger['batches'][-1]
     previous=entry.get('last_poll_epoch',0)
-    if time.time()-previous<60:print(entry);return
+    if time.time()-previous<60:print(json.dumps({k:entry.get(k) for k in ('job_id','state','checked_at','episodes')}));return
     if entry['state'] not in op.FINISHED:op.poll(remote,entry)
-    entry['last_poll_epoch']=time.time();print(json.dumps(entry,indent=2))
+    entry['last_poll_epoch']=time.time();print(json.dumps({k:entry.get(k) for k in ('job_id','state','checked_at','episodes')},indent=2))
    elif a.operation=='collect':
     entry=ledger['batches'][-1]
     if entry['state'] not in op.TERMINAL:raise ValueError('Confirm terminal state first')
