@@ -83,11 +83,17 @@ def main():
    env._step(command);step+=1
    record['commands'].append(dict(t=step*.01,command=command.tolist(),actual=[env.glass_x,env.glass_y,env.glass_rotation]))
    if abs(env.glass_rotation-target)>1e-6:raise ValueError('Rejected cup motion/collision')
-   observe(phase,step in capture_steps)
- def hold(seconds,angle,phase):run([angle]*int(round(seconds*100)),phase)
+   current=observe(phase,step in capture_steps)
+   if cfg['kind']=='feedback' and phase in ('tilt','hold') and current['receiver']>=cfg['cutoff']:
+    record['feedback_trigger']=dict(t=step*.01,receiver=current['receiver'],angle=env.glass_rotation,cutoff=cfg['cutoff'])
+    return True
+  return False
+ def hold(seconds,angle,phase):return run([angle]*int(round(seconds*100)),phase)
  def ramp(start,end,seconds,phase):
-  n=int(round(seconds*100));run([start+(end-start)*(3*(i/n)**2-2*(i/n)**3) for i in range(1,n+1)],phase)
- capture_steps=set(int(round(i*100/30)) for i in range(1200))
+  n=int(round(seconds*100));return run([start+(end-start)*(3*(i/n)**2-2*(i/n)**3) for i in range(1,n+1)],phase)
+ fps=30 if cfg['kind']=='probe' else cfg.get('pour_fps',30)
+ capture_steps=set(int(round(i*100/fps)) for i in range(int(40*fps)))
+ record['capture_fps']=fps
  try:
   initial=observe('initial',True)
   if initial['source']!=100:raise ValueError('Initial fill not fully inside source')
@@ -96,12 +102,16 @@ def main():
    angle=math.radians(cfg['probe_angle']);hold(.25,0,'upright');ramp(0,angle,cfg['probe_ramp'],'tilt');observe('peak',True);hold(.25,angle,'hold');ramp(angle,0,cfg['probe_ramp'],'return');hold(1.5,0,'recovery')
    record['ever_exited_source']=int(ever_exit.sum())
    if ever_exit.any():raise ValueError('Nonpouring probe emitted particles')
+  elif cfg['kind']=='feedback':
+   angle=math.radians(cfg['angle']);triggered=ramp(0,angle,cfg['ramp'],'tilt')
+   if not triggered:triggered=hold(cfg['hold'],angle,'hold')
+   record['feedback_reached_cutoff']=bool(triggered);return_dose=record['trace'][-1]['receiver'];ramp(env.glass_rotation,0,cfg['ramp'],'return');hold(cfg['settle'],0,'settle')
   else:
    angle=math.radians(cfg['angle']);ramp(0,angle,cfg['ramp'],'tilt');hold(cfg['hold'],angle,'hold');return_dose=record['trace'][-1]['receiver'];ramp(angle,0,cfg['ramp'],'return');hold(cfg['settle'],0,'settle')
   final=observe('final',True);record['metrics']=dict(final,absolute_error=abs(final['receiver']-50),signed_error=final['receiver']-50,afterflow=None if return_dose is None else final['receiver']-return_dose,elapsed=step*.01)
   record['boundary_sensitivity']={}
   pos=pyflex.get_positions().reshape(-1,4)
-  for margin in (-.0033,0,.0033):
+  for margin in (-.0033,-.001,0,.001,.0033):
    s,_=membership(pos,True,margin);r,_=membership(pos,False,margin);record['boundary_sensitivity'][str(margin)]=dict(receiver=100*float(r.mean()),outside=100*float((~(s|r)).mean()))
   tail=[r['receiver'] for r in record['trace'] if r['t']>=step*.01-.5];record['endpoint_receiver_range_pp']=max(tail)-min(tail)
   record['valid']=True
