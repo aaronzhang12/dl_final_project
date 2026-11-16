@@ -79,3 +79,27 @@ RGB frames. Choose exactly one additional shared hold **.25 s**: minimization of
 piecewise-linear repeat-0 grid dose curves on the simulator .01 s time lattice
 predicts mean absolute error 2.522 pp. Execute on all four settings and both saved
 starts (eight pours); no further interpolated shared recipes in this search.
+
+## Privileged feedback baseline plan
+
+If the interpolated shared recipe does not erase the gap, use the same common
+83.5-degree motion and 1.6-second ramps, max hold 1.5 s, with receiver-count
+cutoffs **25/30/35/40/45%** on repeat 0 only (20 calibration episodes). Check every
+.01 s during tilt/hold and return from the actual current angle immediately on
+crossing. Select one shared cutoff by lowest calibration mean absolute error,
+using final outside as the tie-breaker within one-particle resolution, then run
+that unchanged cutoff on repeat 1 for all four settings (four evaluation pours).
+No probe; sensing is privileged particle counting, not a camera result. Compare
+full elapsed time against the per-setting recipe plus its three-second probe.
+This is one fixed feedback policy, not an exhaustive feedback-controller search.
+
+## RGB initial-frame defect
+
+Restored-state probes in the repeated grid have a stale, fluid-free render at
+exactly t=0; all subsequent frames show the fluid. Actual particle reset and
+per-step diagnostic counts are valid. Preserve full raw clips. For exploratory
+cue extraction, exclude t=0 for all eight clips, including fresh-start replays;
+use the same remaining upright window, surface columns, peak time and recovery
+rule. The resulting cues agree across repeats. This is an explicit measurement
+revision after an observation failure, not a pre-registered confirmatory test.
+Any later RGB dataset must fix renderer initialization before collection.

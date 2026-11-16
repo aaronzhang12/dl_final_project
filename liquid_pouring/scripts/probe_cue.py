@@ -12,6 +12,9 @@ results=[];fig,ax=plt.subplots(figsize=(7,4))
 for path in sorted(root.glob('*probe*/manifest.json')):
  r=json.loads(path.read_text());trace=[];peak=None;frames={f['t']:f for f in r['frames']}
  for t,f in sorted(frames.items()):
+  # Saved-state replay has a stale renderer at t=0 before the first physics step.
+  # Keep that frame in raw clips; exclude t=0 for EVERY clip's cue measurement.
+  if t==0:continue
   rgb=np.array(Image.open(path.parent/f['path'])).astype(float)
   mask=(rgb[:,:,2]-rgb[:,:,0]>8)&(rgb[:,:,1]-rgb[:,:,0]>3)
   xs=[];ys=[]
