@@ -1,0 +1,54 @@
+[
+  {
+    "setting": 2,
+    "hold_s": 0.05,
+    "dose": 50.34722222222222,
+    "source": 49.65277777777778,
+    "outside": 0.0,
+    "signed_error": 0.34722222222222143,
+    "afterflow": 24.39236111111111,
+    "elapsed": 6.25,
+    "last_two_hold_seconds_gain": 3.819444444444443,
+    "endpoint_range": 0.0,
+    "start_sha256": "c3d4fe8210de395656cd7bec87accc52a0712d90eabb851e2bbcf5284a36ee97"
+  },
+  {
+    "setting": 10,
+    "hold_s": 0.05,
+    "dose": 48.78472222222222,
+    "source": 51.21527777777778,
+    "outside": 0.0,
+    "signed_error": -1.2152777777777786,
+    "afterflow": 25.60763888888889,
+    "elapsed": 6.25,
+    "last_two_hold_seconds_gain": 3.645833333333332,
+    "endpoint_range": 0.0,
+    "start_sha256": "930a48c69503ca44ad603fcfada1f7cbed61df193e347b8598dfc637b252504f"
+  },
+  {
+    "setting": 50,
+    "hold_s": 0.3,
+    "dose": 51.041666666666664,
+    "source": 48.958333333333336,
+    "outside": 0.0,
+    "signed_error": 1.0416666666666643,
+    "afterflow": 13.541666666666664,
+    "elapsed": 6.5,
+    "last_two_hold_seconds_gain": 23.87152777777778,
+    "endpoint_range": 0.0,
+    "start_sha256": "7ebd3ee95461782cb7658510635d451fc224cf728278778be552575f73477abd"
+  },
+  {
+    "setting": 100,
+    "hold_s": 0.6,
+    "dose": 51.90972222222222,
+    "source": 48.09027777777778,
+    "outside": 0.0,
+    "signed_error": 1.9097222222222214,
+    "afterflow": 6.163194444444443,
+    "elapsed": 6.8,
+    "last_two_hold_seconds_gain": 41.927083333333336,
+    "endpoint_range": 0.0,
+    "start_sha256": "6c0b4fb1f6c8fbdec5d0759417f37f10e8990aa3692eff2b6ea9595a178f1e37"
+  }
+]
