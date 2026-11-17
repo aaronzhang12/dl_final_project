@@ -1,0 +1,65 @@
+[
+  {
+    "cable": "k0-d0",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.017440240391922213,
+    "max_error_m": 0.0027962082526210284
+  },
+  {
+    "cable": "k0-d1",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.03639702342662021,
+    "max_error_m": 0.0030191059392363335
+  },
+  {
+    "cable": "k0-d2",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.034122209462456476,
+    "max_error_m": 0.0029647713947783924
+  },
+  {
+    "cable": "k1-d0",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.030330852855516843,
+    "max_error_m": 0.003036867790549017
+  },
+  {
+    "cable": "k1-d1",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.016898618019502154,
+    "max_error_m": 0.0033431694198568463
+  },
+  {
+    "cable": "k1-d2",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.020365001202989896,
+    "max_error_m": 0.002624765390670846
+  },
+  {
+    "cable": "k2-d0",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.02350641096302558,
+    "max_error_m": 0.003339188191073469
+  },
+  {
+    "cable": "k2-d1",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.02773106546790105,
+    "max_error_m": 0.002715989331989575
+  },
+  {
+    "cable": "k2-d2",
+    "frames": 19,
+    "tracked": 19,
+    "midpoint_x_span_m": 0.01863180961124611,
+    "max_error_m": 0.0029460872566171425
+  }
+]

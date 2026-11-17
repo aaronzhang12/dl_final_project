@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "setup",
+    "episodes": 9,
+    "complete": 9,
+    "wall_seconds": 15.280170625000002
+  },
+  {
+    "stage": "probes",
+    "episodes": 18,
+    "complete": 18,
+    "wall_seconds": 37.487318832999996
+  },
+  {
+    "stage": "development",
+    "episodes": 243,
+    "complete": 243,
+    "wall_seconds": 39.938368335999996
+  },
+  {
+    "stage": "numerical",
+    "episodes": 27,
+    "complete": 27,
+    "wall_seconds": 1.5539170370000006
+  },
+  {
+    "stage": "confirmation",
+    "episodes": 69,
+    "complete": 69,
+    "wall_seconds": 1.9972332500000052
+  }
+]

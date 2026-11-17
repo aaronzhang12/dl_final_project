@@ -1,0 +1,3242 @@
+[
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25",
+    "distance_cm": 0.6786536794008712,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8918980360645349,
+    "first_entry": {
+      "0.025": 0.8858250617067467,
+      "0.05": 0.8801011563456907,
+      "0.075": 0.8749850624636991
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.40",
+    "distance_cm": 2.2259614050696097,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9611986839099919,
+    "first_entry": {
+      "0.025": 0.9554949096971752,
+      "0.05": 0.9400510204846874,
+      "0.075": 0.9286325530110063
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25",
+    "distance_cm": 0.6290231480337878,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2472319985369917,
+    "first_entry": {
+      "0.025": 1.2392844197897332,
+      "0.05": 1.2302909601273573,
+      "0.075": 1.2204634973674373
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25",
+    "distance_cm": 0.6290231480337878,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2472319985369917,
+    "first_entry": {
+      "0.025": 1.2392844197897332,
+      "0.05": 1.2302909601273573,
+      "0.075": 1.2204634973674373
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.22-D0.25",
+    "distance_cm": 0.21782229246794668,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8895519343071876,
+    "first_entry": {
+      "0.025": 0.8839743441003687,
+      "0.05": 0.8797017359369166,
+      "0.075": 0.8763553696345325
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-0-A0.22-D0.25",
+    "distance_cm": 0.21782229246794668,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8895519343071876,
+    "first_entry": {
+      "0.025": 0.8839743441003687,
+      "0.05": 0.8797017359369166,
+      "0.075": 0.8763553696345325
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25",
+    "distance_cm": 3.670098571724336,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9081936977641061,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.89973152571804,
+      "0.075": 0.8929630899083019
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.40",
+    "distance_cm": 0.6009112403499226,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9791452513309519,
+    "first_entry": {
+      "0.025": 0.9674997948023607,
+      "0.05": 0.9564861594392301,
+      "0.075": 0.946430462307735
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25",
+    "distance_cm": 0.4229542346090807,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.267385959904902,
+    "first_entry": {
+      "0.025": 1.2589837760215248,
+      "0.05": 1.2498374235391667,
+      "0.075": 1.2399169384103017
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25",
+    "distance_cm": 0.4229542346090807,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.267385959904902,
+    "first_entry": {
+      "0.025": 1.2589837760215248,
+      "0.05": 1.2498374235391667,
+      "0.075": 1.2399169384103017
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.22-D0.25",
+    "distance_cm": 1.8342013965139317,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9091063147260946,
+    "first_entry": {
+      "0.025": 0.9034994380688761,
+      "0.05": 0.8972297299321932,
+      "0.075": 0.8936129266875106
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-1-A0.22-D0.25",
+    "distance_cm": 1.8342013965139317,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9091063147260946,
+    "first_entry": {
+      "0.025": 0.9034994380688761,
+      "0.05": 0.8972297299321932,
+      "0.075": 0.8936129266875106
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25",
+    "distance_cm": 0.6056946288984154,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8967640889499177,
+    "first_entry": {
+      "0.025": 0.8905969528221286,
+      "0.05": 0.8848249841598964,
+      "0.075": 0.8796314746125854
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.40",
+    "distance_cm": 2.2487479412459592,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9668259012604858,
+    "first_entry": {
+      "0.025": 0.9612705665690443,
+      "0.05": 0.9455422587230694,
+      "0.075": 0.9340490516256662
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25",
+    "distance_cm": 0.6720766824027479,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.25,
+    "first_entry": {
+      "0.025": 1.2420173330466588,
+      "0.05": 1.2329400909441977,
+      "0.075": 1.2230386917788834
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25",
+    "distance_cm": 0.6720766824027479,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.25,
+    "first_entry": {
+      "0.025": 1.2420173330466588,
+      "0.05": 1.2329400909441977,
+      "0.075": 1.2230386917788834
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.22-D0.25",
+    "distance_cm": 0.9397269309618946,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8913746970679329,
+    "first_entry": {
+      "0.025": 0.8873147973521751,
+      "0.05": 0.8836615465042653,
+      "0.075": 0.8807860640019457
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d0-confirmation-k0-d0-2-A0.22-D0.25",
+    "distance_cm": 0.9397269309618946,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8913746970679329,
+    "first_entry": {
+      "0.025": 0.8873147973521751,
+      "0.05": 0.8836615465042653,
+      "0.075": 0.8807860640019457
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.25",
+    "distance_cm": 0.3836531260629709,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.898155656324764,
+    "first_entry": {
+      "0.025": 0.8914597597796826,
+      "0.05": 0.8852825458850218,
+      "0.075": 0.879621221433994
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25",
+    "distance_cm": 0.3077113602189825,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8651106663796961,
+    "first_entry": {
+      "0.025": 0.8606573119536445,
+      "0.05": 0.8546253278646216,
+      "0.075": 0.8477755050427366
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.25",
+    "distance_cm": 0.5197424501744413,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2369664765582415,
+    "first_entry": {
+      "0.025": 1.2280241159555518,
+      "0.05": 1.2180622716584453,
+      "0.075": 1.2071417368986732
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.40",
+    "distance_cm": 0.17914475323179688,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1818879129414694,
+    "first_entry": {
+      "0.025": 1.1586605184608147,
+      "0.05": 0.9810649450924228,
+      "0.075": 0.9657842607995878
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25",
+    "distance_cm": 0.5205398874033568,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9070215718440023,
+    "first_entry": {
+      "0.025": 0.9012247098166164,
+      "0.05": 0.8959211739569576,
+      "0.075": 0.8912772093289806
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25",
+    "distance_cm": 0.5205398874033568,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9070215718440023,
+    "first_entry": {
+      "0.025": 0.9012247098166164,
+      "0.05": 0.8959211739569576,
+      "0.075": 0.8912772093289806
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.25",
+    "distance_cm": 1.8044769983675917,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9004600191729082,
+    "first_entry": {
+      "0.025": 0.8957248664495894,
+      "0.05": 0.8884270233277679,
+      "0.075": 0.8825816615264471
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25",
+    "distance_cm": 0.8179571071832431,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8690727829576355,
+    "first_entry": {
+      "0.025": 0.8650859789149233,
+      "0.05": 0.8592018203486053,
+      "0.075": 0.8525522448862194
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.25",
+    "distance_cm": 0.11508129380878734,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2416955890654273,
+    "first_entry": {
+      "0.025": 1.2324460645845237,
+      "0.05": 1.222508663595033,
+      "0.075": 1.2116031979917603
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.40",
+    "distance_cm": 0.4245945515117049,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.184202061455726,
+    "first_entry": {
+      "0.025": 1.1614160199450183,
+      "0.05": 0.9866806849506181,
+      "0.075": 0.9694146073837122
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25",
+    "distance_cm": 1.7695018409656846,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9092654388463165,
+    "first_entry": {
+      "0.025": 0.905136047295144,
+      "0.05": 0.8990969052670238,
+      "0.075": 0.8943563088213545
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25",
+    "distance_cm": 1.7695018409656846,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9092654388463165,
+    "first_entry": {
+      "0.025": 0.905136047295144,
+      "0.05": 0.8990969052670238,
+      "0.075": 0.8943563088213545
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.25",
+    "distance_cm": 0.9517435202191405,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.902,
+    "first_entry": {
+      "0.025": 0.8956574556457231,
+      "0.05": 0.8892489003289253,
+      "0.075": 0.8835450372543571
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25",
+    "distance_cm": 0.7951744080084965,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8689640458512169,
+    "first_entry": {
+      "0.025": 0.8648370809737977,
+      "0.05": 0.8588957232410263,
+      "0.075": 0.8521568108382074
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.25",
+    "distance_cm": 0.35723267893678035,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2408924897623026,
+    "first_entry": {
+      "0.025": 1.2317723242355743,
+      "0.05": 1.221803377818241,
+      "0.075": 1.2108546437723384
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.40",
+    "distance_cm": 0.259636130744055,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1853262058453262,
+    "first_entry": {
+      "0.025": 1.1620293673275957,
+      "0.05": 0.9865527900293869,
+      "0.075": 0.9705425476987275
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25",
+    "distance_cm": 1.0955813666063872,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9106713495092678,
+    "first_entry": {
+      "0.025": 0.9053891140626823,
+      "0.05": 0.8998864482823956,
+      "0.075": 0.8952128285641827
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25",
+    "distance_cm": 1.0955813666063872,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9106713495092678,
+    "first_entry": {
+      "0.025": 0.9053891140626823,
+      "0.05": 0.8998864482823956,
+      "0.075": 0.8952128285641827
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25",
+    "distance_cm": 0.9413375239629229,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8949211389343412,
+    "first_entry": {
+      "0.025": 0.8879602609398559,
+      "0.05": 0.8807889113493487,
+      "0.075": 0.8742400709122456
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25",
+    "distance_cm": 0.9413375239629229,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8949211389343412,
+    "first_entry": {
+      "0.025": 0.8879602609398559,
+      "0.05": 0.8807889113493487,
+      "0.075": 0.8742400709122456
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25",
+    "distance_cm": 0.5431407891872299,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2180721460723123,
+    "first_entry": {
+      "0.025": 1.2080862431708792,
+      "0.05": 1.1968074825137118,
+      "0.075": 0.896564465364122
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.40",
+    "distance_cm": 0.1392164734404198,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1717154295025818,
+    "first_entry": {
+      "0.025": 0.9946136094561597,
+      "0.05": 0.9733686508385453,
+      "0.075": 0.9586144982525552
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.22-D0.25",
+    "distance_cm": 0.6896329631601438,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9122447599535308,
+    "first_entry": {
+      "0.025": 0.9059441143667287,
+      "0.05": 0.899955552730688,
+      "0.075": 0.8946296283620482
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-0-A0.22-D0.25",
+    "distance_cm": 0.6896329631601438,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9122447599535308,
+    "first_entry": {
+      "0.025": 0.9059441143667287,
+      "0.05": 0.899955552730688,
+      "0.075": 0.8946296283620482
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25",
+    "distance_cm": 1.0261264483081616,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9085951735747217,
+    "first_entry": {
+      "0.025": 0.9017276112193451,
+      "0.05": 0.894536023966653,
+      "0.075": 0.8881150012058022
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25",
+    "distance_cm": 1.0261264483081616,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9085951735747217,
+    "first_entry": {
+      "0.025": 0.9017276112193451,
+      "0.05": 0.894536023966653,
+      "0.075": 0.8881150012058022
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25",
+    "distance_cm": 0.07539187857038601,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2310172419399215,
+    "first_entry": {
+      "0.025": 1.2205088371169333,
+      "0.05": 1.2091111408207131,
+      "0.075": 1.1964570914250385
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.40",
+    "distance_cm": 0.3924205030913566,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1829282885030366,
+    "first_entry": {
+      "0.025": 1.1573709765404419,
+      "0.05": 0.9916759561635954,
+      "0.075": 0.9748419692336693
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.22-D0.25",
+    "distance_cm": 1.3452827973232042,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9255023935494934,
+    "first_entry": {
+      "0.025": 0.9200751168560688,
+      "0.05": 0.9138170732296537,
+      "0.075": 0.90850728512194
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-1-A0.22-D0.25",
+    "distance_cm": 1.3452827973232042,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9255023935494934,
+    "first_entry": {
+      "0.025": 0.9200751168560688,
+      "0.05": 0.9138170732296537,
+      "0.075": 0.90850728512194
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25",
+    "distance_cm": 1.5567438371189621,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.898390841410513,
+    "first_entry": {
+      "0.025": 0.8923658048613775,
+      "0.05": 0.8844484650958268,
+      "0.075": 0.8775773196910202
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25",
+    "distance_cm": 1.5567438371189621,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.898390841410513,
+    "first_entry": {
+      "0.025": 0.8923658048613775,
+      "0.05": 0.8844484650958268,
+      "0.075": 0.8775773196910202
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25",
+    "distance_cm": 0.7113014641534354,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2196843947234148,
+    "first_entry": {
+      "0.025": 1.209824180415805,
+      "0.05": 1.1984127149276163,
+      "0.075": 0.8983277854959957
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.40",
+    "distance_cm": 0.029041442194665375,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1744666087476834,
+    "first_entry": {
+      "0.025": 0.997041361735418,
+      "0.05": 0.9776889070453739,
+      "0.075": 0.9630870987631869
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.22-D0.25",
+    "distance_cm": 1.4047673234599187,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9151207981602422,
+    "first_entry": {
+      "0.025": 0.9095703710586804,
+      "0.05": 0.902956174398383,
+      "0.075": 0.8973599998853963
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k0-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k0-d2-confirmation-k0-d2-2-A0.22-D0.25",
+    "distance_cm": 1.4047673234599187,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9151207981602422,
+    "first_entry": {
+      "0.025": 0.9095703710586804,
+      "0.05": 0.902956174398383,
+      "0.075": 0.8973599998853963
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25",
+    "distance_cm": 0.8162417357519433,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8878909394671691,
+    "first_entry": {
+      "0.025": 0.8816020221922329,
+      "0.05": 0.8753823930297256,
+      "0.075": 0.8697435637928873
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25",
+    "distance_cm": 0.8162417357519433,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8878909394671691,
+    "first_entry": {
+      "0.025": 0.8816020221922329,
+      "0.05": 0.8753823930297256,
+      "0.075": 0.8697435637928873
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25",
+    "distance_cm": 0.3678442005482768,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2259277489281053,
+    "first_entry": {
+      "0.025": 1.21657887797841,
+      "0.05": 1.2064225894336917,
+      "0.075": 0.8897852795125654
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25",
+    "distance_cm": 0.3678442005482768,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2259277489281053,
+    "first_entry": {
+      "0.025": 1.21657887797841,
+      "0.05": 1.2064225894336917,
+      "0.075": 0.8897852795125654
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.22-D0.25",
+    "distance_cm": 0.8729081371567977,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8873847239687659,
+    "first_entry": {
+      "0.025": 0.882742090240582,
+      "0.05": 0.878145783463802,
+      "0.075": 0.8742717730097811
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-0-A0.22-D0.25",
+    "distance_cm": 0.8729081371567977,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8873847239687659,
+    "first_entry": {
+      "0.025": 0.882742090240582,
+      "0.05": 0.878145783463802,
+      "0.075": 0.8742717730097811
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25",
+    "distance_cm": 1.913357632833059,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8996461202789429,
+    "first_entry": {
+      "0.025": 0.8952041890867365,
+      "0.05": 0.8877412618915623,
+      "0.075": 0.8819495546808086
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25",
+    "distance_cm": 1.913357632833059,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8996461202789429,
+    "first_entry": {
+      "0.025": 0.8952041890867365,
+      "0.05": 0.8877412618915623,
+      "0.075": 0.8819495546808086
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25",
+    "distance_cm": 0.2893107333643689,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2408935871503688,
+    "first_entry": {
+      "0.025": 1.2311321382924165,
+      "0.05": 1.2206832543288646,
+      "0.075": 1.209372454941374
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25",
+    "distance_cm": 0.2893107333643689,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2408935871503688,
+    "first_entry": {
+      "0.025": 1.2311321382924165,
+      "0.05": 1.2206832543288646,
+      "0.075": 1.209372454941374
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.22-D0.25",
+    "distance_cm": 1.4833250086791834,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8965222207496549,
+    "first_entry": {
+      "0.025": 0.8930578697306955,
+      "0.05": 0.8887436290183292,
+      "0.075": 0.8852889041291698
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-1-A0.22-D0.25",
+    "distance_cm": 1.4833250086791834,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8965222207496549,
+    "first_entry": {
+      "0.025": 0.8930578697306955,
+      "0.05": 0.8887436290183292,
+      "0.075": 0.8852889041291698
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25",
+    "distance_cm": 2.4804979905269855,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8987129424281618,
+    "first_entry": {
+      "0.025": 0.8978284593222181,
+      "0.05": 0.8875450797763734,
+      "0.075": 0.8815141632073215
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25",
+    "distance_cm": 2.4804979905269855,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8987129424281618,
+    "first_entry": {
+      "0.025": 0.8978284593222181,
+      "0.05": 0.8875450797763734,
+      "0.075": 0.8815141632073215
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25",
+    "distance_cm": 0.4424862976083005,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2421762517840265,
+    "first_entry": {
+      "0.025": 1.2324538424753482,
+      "0.05": 1.221938488471947,
+      "0.075": 1.2106009660397514
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25",
+    "distance_cm": 0.4424862976083005,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2421762517840265,
+    "first_entry": {
+      "0.025": 1.2324538424753482,
+      "0.05": 1.221938488471947,
+      "0.075": 1.2106009660397514
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.22-D0.25",
+    "distance_cm": 2.0635136987855978,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8956075267528303,
+    "first_entry": {
+      "0.025": 0.8930000028747935,
+      "0.05": 0.8879448681747831,
+      "0.075": 0.88463719665108
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d0-confirmation-k1-d0-2-A0.22-D0.25",
+    "distance_cm": 2.0635136987855978,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8956075267528303,
+    "first_entry": {
+      "0.025": 0.8930000028747935,
+      "0.05": 0.8879448681747831,
+      "0.075": 0.88463719665108
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25",
+    "distance_cm": 3.105329968974214,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9141300082193206,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9032328146126722,
+      "0.075": 0.8961801555732237
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25",
+    "distance_cm": 3.430128556628029,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8808028424113421,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.8742161506289118,
+      "0.075": 0.8668184537697672
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25",
+    "distance_cm": 0.739859892593161,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.243368904462851,
+    "first_entry": {
+      "0.025": 1.232842733999899,
+      "0.05": 1.2208736275614906,
+      "0.075": 1.2080719209433075
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25",
+    "distance_cm": 0.739859892593161,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.243368904462851,
+    "first_entry": {
+      "0.025": 1.232842733999899,
+      "0.05": 1.2208736275614906,
+      "0.075": 1.2080719209433075
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25",
+    "distance_cm": 2.9871151789300674,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9256619679505279,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9162681647890075,
+      "0.075": 0.9105695288215038
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25",
+    "distance_cm": 2.9871151789300674,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9256619679505279,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9162681647890075,
+      "0.075": 0.9105695288215038
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25",
+    "distance_cm": 1.8057850721108246,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9052825853796128,
+    "first_entry": {
+      "0.025": 0.9002698306872944,
+      "0.05": 0.8925970337666664,
+      "0.075": 0.8864491401578832
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25",
+    "distance_cm": 2.430741980683338,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8716918538687913,
+    "first_entry": {
+      "0.025": 0.8708458396663777,
+      "0.05": 0.863490356724538,
+      "0.075": 0.8564061643643847
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25",
+    "distance_cm": 0.36691495852185657,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2332058723291819,
+    "first_entry": {
+      "0.025": 1.2225907225163817,
+      "0.05": 1.2111014993386526,
+      "0.075": 1.1986283288399215
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25",
+    "distance_cm": 0.36691495852185657,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2332058723291819,
+    "first_entry": {
+      "0.025": 1.2225907225163817,
+      "0.05": 1.2111014993386526,
+      "0.075": 1.1986283288399215
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25",
+    "distance_cm": 1.7477767959507797,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9167098643094636,
+    "first_entry": {
+      "0.025": 0.9122657995606985,
+      "0.05": 0.90580881952037,
+      "0.075": 0.9006992624977446
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25",
+    "distance_cm": 1.7477767959507797,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9167098643094636,
+    "first_entry": {
+      "0.025": 0.9122657995606985,
+      "0.05": 0.90580881952037,
+      "0.075": 0.9006992624977446
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25",
+    "distance_cm": 0.13445109902321223,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.897011612332501,
+    "first_entry": {
+      "0.025": 0.8899649966835359,
+      "0.05": 0.8835834651309815,
+      "0.075": 0.8777097875462142
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25",
+    "distance_cm": 1.263554659971488,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8629768674880731,
+    "first_entry": {
+      "0.025": 0.8592691631563455,
+      "0.05": 0.8531455538199602,
+      "0.075": 0.8460405559393098
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25",
+    "distance_cm": 0.022348310346233625,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2235176014601674,
+    "first_entry": {
+      "0.025": 1.2130796023152723,
+      "0.05": 1.2019247067686951,
+      "0.075": 0.9043392222631329
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25",
+    "distance_cm": 0.022348310346233625,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2235176014601674,
+    "first_entry": {
+      "0.025": 1.2130796023152723,
+      "0.05": 1.2019247067686951,
+      "0.075": 0.9043392222631329
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25",
+    "distance_cm": 0.12294444230400317,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9084261591852142,
+    "first_entry": {
+      "0.025": 0.9021910438796602,
+      "0.05": 0.896649911711602,
+      "0.075": 0.8917024476168529
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25",
+    "distance_cm": 0.12294444230400317,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9084261591852142,
+    "first_entry": {
+      "0.025": 0.9021910438796602,
+      "0.05": 0.896649911711602,
+      "0.075": 0.8917024476168529
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25",
+    "distance_cm": 0.11364277052800043,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9063655018005664,
+    "first_entry": {
+      "0.025": 0.8986741092531623,
+      "0.05": 0.8916390025486205,
+      "0.075": 0.8851314212466298
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25",
+    "distance_cm": 0.11364277052800043,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9063655018005664,
+    "first_entry": {
+      "0.025": 0.8986741092531623,
+      "0.05": 0.8916390025486205,
+      "0.075": 0.8851314212466298
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25",
+    "distance_cm": 0.15199102414486,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2177783719631754,
+    "first_entry": {
+      "0.025": 1.2062132282781957,
+      "0.05": 1.1936349744758117,
+      "0.075": 0.9130521291252277
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25",
+    "distance_cm": 0.15199102414486,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2177783719631754,
+    "first_entry": {
+      "0.025": 1.2062132282781957,
+      "0.05": 1.1936349744758117,
+      "0.075": 0.9130521291252277
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.22-D0.25",
+    "distance_cm": 0.2798326190784427,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9236832946437858,
+    "first_entry": {
+      "0.025": 0.9171379811422218,
+      "0.05": 0.9111773450295818,
+      "0.075": 0.9057838981588783
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-0-A0.22-D0.25",
+    "distance_cm": 0.2798326190784427,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9236832946437858,
+    "first_entry": {
+      "0.025": 0.9171379811422218,
+      "0.05": 0.9111773450295818,
+      "0.075": 0.9057838981588783
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25",
+    "distance_cm": 1.0932367058479453,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8937036753169004,
+    "first_entry": {
+      "0.025": 0.8868470888084472,
+      "0.05": 0.8794332941949373,
+      "0.075": 0.8727478798111203
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25",
+    "distance_cm": 1.0932367058479453,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8937036753169004,
+    "first_entry": {
+      "0.025": 0.8868470888084472,
+      "0.05": 0.8794332941949373,
+      "0.075": 0.8727478798111203
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25",
+    "distance_cm": 0.05803061165575163,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.207297076412104,
+    "first_entry": {
+      "0.025": 1.195993552539442,
+      "0.05": 1.1837365982421206,
+      "0.075": 0.8949679825033631
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25",
+    "distance_cm": 0.05803061165575163,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.207297076412104,
+    "first_entry": {
+      "0.025": 1.195993552539442,
+      "0.05": 1.1837365982421206,
+      "0.075": 0.8949679825033631
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.22-D0.25",
+    "distance_cm": 0.9859583917328579,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9118564850589472,
+    "first_entry": {
+      "0.025": 0.9057446195812358,
+      "0.05": 0.8994669414061468,
+      "0.075": 0.8939437851939652
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-1-A0.22-D0.25",
+    "distance_cm": 0.9859583917328579,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9118564850589472,
+    "first_entry": {
+      "0.025": 0.9057446195812358,
+      "0.05": 0.8994669414061468,
+      "0.075": 0.8939437851939652
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25",
+    "distance_cm": 0.259254273773346,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9048115372468504,
+    "first_entry": {
+      "0.025": 0.8971745110017957,
+      "0.05": 0.8901470053252993,
+      "0.075": 0.8836659812183775
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25",
+    "distance_cm": 0.259254273773346,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9048115372468504,
+    "first_entry": {
+      "0.025": 0.8971745110017957,
+      "0.05": 0.8901470053252993,
+      "0.075": 0.8836659812183775
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25",
+    "distance_cm": 0.18108180326155598,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2169297225252131,
+    "first_entry": {
+      "0.025": 1.2053740530634605,
+      "0.05": 1.1928090897436683,
+      "0.075": 0.912566777149979
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25",
+    "distance_cm": 0.18108180326155598,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2169297225252131,
+    "first_entry": {
+      "0.025": 1.2053740530634605,
+      "0.05": 1.1928090897436683,
+      "0.075": 0.912566777149979
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.22-D0.25",
+    "distance_cm": 0.4354499140753263,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.922425082209581,
+    "first_entry": {
+      "0.025": 0.9159602724948287,
+      "0.05": 0.9099918157540214,
+      "0.075": 0.9046256026283179
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k1-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k1-d2-confirmation-k1-d2-2-A0.22-D0.25",
+    "distance_cm": 0.4354499140753263,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.922425082209581,
+    "first_entry": {
+      "0.025": 0.9159602724948287,
+      "0.05": 0.9099918157540214,
+      "0.075": 0.9046256026283179
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25",
+    "distance_cm": 1.1714490279465803,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8959913683711779,
+    "first_entry": {
+      "0.025": 0.8894567133256485,
+      "0.05": 0.8823648082763182,
+      "0.075": 0.8761899109672507
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.40",
+    "distance_cm": 1.9318157155948412,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9649858512222655,
+    "first_entry": {
+      "0.025": 0.9565105505066221,
+      "0.05": 0.9418410923753696,
+      "0.075": 0.9301945784635914
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25",
+    "distance_cm": 0.41207270645990934,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2156138375748924,
+    "first_entry": {
+      "0.025": 1.2036671405910555,
+      "0.05": 1.190909075050096,
+      "0.075": 1.177302670319277
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25",
+    "distance_cm": 0.41207270645990934,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2156138375748924,
+    "first_entry": {
+      "0.025": 1.2036671405910555,
+      "0.05": 1.190909075050096,
+      "0.075": 1.177302670319277
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.22-D0.25",
+    "distance_cm": 0.6055705697735438,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9077190463048901,
+    "first_entry": {
+      "0.025": 0.9008500973971211,
+      "0.05": 0.8944136636572428,
+      "0.075": 0.8888104933458978
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-0-A0.22-D0.25",
+    "distance_cm": 0.6055705697735438,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9077190463048901,
+    "first_entry": {
+      "0.025": 0.9008500973971211,
+      "0.05": 0.8944136636572428,
+      "0.075": 0.8888104933458978
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25",
+    "distance_cm": 3.404693489455404,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9100216234744786,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.899354841794185,
+      "0.075": 0.8916253486929521
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.40",
+    "distance_cm": 0.7037225951683036,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9794617836494409,
+    "first_entry": {
+      "0.025": 0.9669353218535761,
+      "0.05": 0.954990551848984,
+      "0.075": 0.944225274233313
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25",
+    "distance_cm": 0.9373980678528525,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2329038783377557,
+    "first_entry": {
+      "0.025": 1.2207780692662233,
+      "0.05": 1.2066465270990843,
+      "0.075": 1.1919959200017252
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25",
+    "distance_cm": 0.9373980678528525,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2329038783377557,
+    "first_entry": {
+      "0.025": 1.2207780692662233,
+      "0.05": 1.2066465270990843,
+      "0.075": 1.1919959200017252
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.22-D0.25",
+    "distance_cm": 2.7711333709669836,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.920399774235881,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9096723996245377,
+      "0.075": 0.9034415034297353
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-1-A0.22-D0.25",
+    "distance_cm": 2.7711333709669836,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.920399774235881,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9096723996245377,
+      "0.075": 0.9034415034297353
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25",
+    "distance_cm": 1.8602776070482492,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8936278188393447,
+    "first_entry": {
+      "0.025": 0.8886513806038298,
+      "0.05": 0.8806386141758094,
+      "0.075": 0.8742947673005594
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.40",
+    "distance_cm": 1.5526672336944658,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9618544612335233,
+    "first_entry": {
+      "0.025": 0.9516348417463446,
+      "0.05": 0.9384197631190481,
+      "0.075": 0.9272272372978798
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25",
+    "distance_cm": 0.5496920206356705,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.215853531068046,
+    "first_entry": {
+      "0.025": 1.2039380718131907,
+      "0.05": 1.191011869460528,
+      "0.075": 1.1772968603957104
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25",
+    "distance_cm": 0.5496920206356705,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.215853531068046,
+    "first_entry": {
+      "0.025": 1.2039380718131907,
+      "0.05": 1.191011869460528,
+      "0.075": 1.1772968603957104
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.22-D0.25",
+    "distance_cm": 1.0918833313731526,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9042846212866892,
+    "first_entry": {
+      "0.025": 0.8980503049167531,
+      "0.05": 0.8915253548191366,
+      "0.075": 0.8859979893833345
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d0",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d0-confirmation-k2-d0-2-A0.22-D0.25",
+    "distance_cm": 1.0918833313731526,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9042846212866892,
+    "first_entry": {
+      "0.025": 0.8980503049167531,
+      "0.05": 0.8915253548191366,
+      "0.075": 0.8859979893833345
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25",
+    "distance_cm": 0.6950151220551226,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8934050179230946,
+    "first_entry": {
+      "0.025": 0.8861791537467326,
+      "0.05": 0.8792481721276246,
+      "0.075": 0.8729973748224749
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25",
+    "distance_cm": 0.6950151220551226,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8934050179230946,
+    "first_entry": {
+      "0.025": 0.8861791537467326,
+      "0.05": 0.8792481721276246,
+      "0.075": 0.8729973748224749
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25",
+    "distance_cm": 0.4445756295466794,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2060916216900905,
+    "first_entry": {
+      "0.025": 1.1935909899297945,
+      "0.05": 1.1800245356535268,
+      "0.075": 0.9057436580285954
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25",
+    "distance_cm": 0.4445756295466794,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2060916216900905,
+    "first_entry": {
+      "0.025": 1.1935909899297945,
+      "0.05": 1.1800245356535268,
+      "0.075": 0.9057436580285954
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.22-D0.25",
+    "distance_cm": 0.3265743800104486,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9095183622352787,
+    "first_entry": {
+      "0.025": 0.9028941074219788,
+      "0.05": 0.8968585881628922,
+      "0.075": 0.8914500769983207
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-0-A0.22-D0.25",
+    "distance_cm": 0.3265743800104486,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9095183622352787,
+    "first_entry": {
+      "0.025": 0.9028941074219788,
+      "0.05": 0.8968585881628922,
+      "0.075": 0.8914500769983207
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25",
+    "distance_cm": 1.0182121866236449,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8965992557733411,
+    "first_entry": {
+      "0.025": 0.889692304133019,
+      "0.05": 0.8825329208158429,
+      "0.075": 0.8762044440109713
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25",
+    "distance_cm": 1.0182121866236449,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8965992557733411,
+    "first_entry": {
+      "0.025": 0.889692304133019,
+      "0.05": 0.8825329208158429,
+      "0.075": 0.8762044440109713
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25",
+    "distance_cm": 0.4949710935975992,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2090148070143152,
+    "first_entry": {
+      "0.025": 1.1964590047310055,
+      "0.05": 1.1827247323554004,
+      "0.075": 1.1678821909870232
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25",
+    "distance_cm": 0.4949710935975992,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2090148070143152,
+    "first_entry": {
+      "0.025": 1.1964590047310055,
+      "0.05": 1.1827247323554004,
+      "0.075": 1.1678821909870232
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.22-D0.25",
+    "distance_cm": 0.6600085885668308,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9126773187791016,
+    "first_entry": {
+      "0.025": 0.9062356378494653,
+      "0.05": 0.9001069672147679,
+      "0.075": 0.8946761913164016
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-1-A0.22-D0.25",
+    "distance_cm": 0.6600085885668308,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9126773187791016,
+    "first_entry": {
+      "0.025": 0.9062356378494653,
+      "0.05": 0.9001069672147679,
+      "0.075": 0.8946761913164016
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25",
+    "distance_cm": 3.32275099665391,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.906167561784182,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.8949924279649715,
+      "0.075": 0.8871874318719964
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25",
+    "distance_cm": 3.32275099665391,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.906167561784182,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.8949924279649715,
+      "0.075": 0.8871874318719964
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25",
+    "distance_cm": 0.9504179057967496,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2217085341658698,
+    "first_entry": {
+      "0.025": 1.2091522712599125,
+      "0.05": 1.1941897557241155,
+      "0.075": 1.178377702199678
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25",
+    "distance_cm": 0.9504179057967496,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2217085341658698,
+    "first_entry": {
+      "0.025": 1.2091522712599125,
+      "0.05": 1.1941897557241155,
+      "0.075": 1.178377702199678
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.22-D0.25",
+    "distance_cm": 2.7755340424155643,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9242357029888776,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9133103094739937,
+      "0.075": 0.9069592346647602
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d1",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d1-confirmation-k2-d1-2-A0.22-D0.25",
+    "distance_cm": 2.7755340424155643,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9242357029888776,
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.9133103094739937,
+      "0.075": 0.9069592346647602
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.25",
+    "distance_cm": 1.9251111426607677,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9132332172885647,
+    "first_entry": {
+      "0.025": 0.9079129958138766,
+      "0.05": 0.8987699533359442,
+      "0.075": 0.8915798975036713
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.40",
+    "distance_cm": 1.32115409298148,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.979050007241735,
+    "first_entry": {
+      "0.025": 0.9675093182137381,
+      "0.05": 0.954297074939695,
+      "0.075": 0.9428574313569461
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.25",
+    "distance_cm": 0.8052389300774997,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2130515153278565,
+    "first_entry": {
+      "0.025": 1.1999649295421964,
+      "0.05": 1.1844384334520643,
+      "0.075": 1.1672344366839784
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.40",
+    "distance_cm": 0.7033428336652522,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1644728517440612,
+    "first_entry": {
+      "0.025": 1.1289559291578721,
+      "0.05": 1.0006375089097816,
+      "0.075": 0.9819582678737191
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.22-D0.25",
+    "distance_cm": 1.7559625019993128,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9335438943670894,
+    "first_entry": {
+      "0.025": 0.9286677656831936,
+      "0.05": 0.9214046230242252,
+      "0.075": 0.915501287473523
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 0,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-0-A0.22-D0.25",
+    "distance_cm": 1.7559625019993128,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9335438943670894,
+    "first_entry": {
+      "0.025": 0.9286677656831936,
+      "0.05": 0.9214046230242252,
+      "0.075": 0.915501287473523
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.25",
+    "distance_cm": 0.28594189462271347,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.8983239424049364,
+    "first_entry": {
+      "0.025": 0.8904129480222508,
+      "0.05": 0.8831415324041331,
+      "0.075": 0.8764546761737175
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.40",
+    "distance_cm": 2.2660542491569133,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9636736472531553,
+    "first_entry": {
+      "0.025": 0.9578065145968274,
+      "0.05": 0.940502225508748,
+      "0.075": 0.9281014883844009
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.25",
+    "distance_cm": 0.5104780116778989,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.1991225978984177,
+    "first_entry": {
+      "0.025": 1.1860255920455345,
+      "0.05": 1.1712883457982513,
+      "0.075": 0.9058684833247861
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.40",
+    "distance_cm": 0.5550647910714522,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.153303193728895,
+    "first_entry": {
+      "0.025": 1.0086770900731679,
+      "0.05": 0.9810948975157058,
+      "0.075": 0.9646944226112205
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.22-D0.25",
+    "distance_cm": 0.17374834762085484,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.918743269776881,
+    "first_entry": {
+      "0.025": 0.9119492313998128,
+      "0.05": 0.9057609586906167,
+      "0.075": 0.9001224211131686
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 1,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-1-A0.22-D0.25",
+    "distance_cm": 0.17374834762085484,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.918743269776881,
+    "first_entry": {
+      "0.025": 0.9119492313998128,
+      "0.05": 0.9057609586906167,
+      "0.075": 0.9001224211131686
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.25",
+    "distance_cm": 1.1907849703845508,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.901913938854988,
+    "first_entry": {
+      "0.025": 0.8948027207155146,
+      "0.05": 0.887006144226006,
+      "0.075": 0.8801822281880924
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 0,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.40",
+    "distance_cm": 1.7464453433352967,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.9668555119963641,
+    "first_entry": {
+      "0.025": 0.957091413264094,
+      "0.05": 0.9427865531041462,
+      "0.075": 0.9310248693859664
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.25",
+    "distance_cm": 0.6477711150677546,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.2029515732673877,
+    "first_entry": {
+      "0.025": 1.1897866072140293,
+      "0.05": 1.1746764353421317,
+      "0.075": 1.157914144182179
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 1,
+    "action": "A0.12-D0.40",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.40",
+    "distance_cm": 0.6384296323629807,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 1.155391321843778,
+    "first_entry": {
+      "0.025": 1.120893665845283,
+      "0.05": 0.9861635777400568,
+      "0.075": 0.968747355627848
+    }
+  },
+  {
+    "strategy": "shared",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.22-D0.25",
+    "distance_cm": 1.0738260255993084,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.922836064915574,
+    "first_entry": {
+      "0.025": 0.9166995843514891,
+      "0.05": 0.9101926446110373,
+      "0.075": 0.9044868801105281
+    }
+  },
+  {
+    "strategy": "configuration_aware",
+    "cable": "k2-d2",
+    "repeat": 2,
+    "goal": 2,
+    "action": "A0.22-D0.25",
+    "episode": "k2-d2-confirmation-k2-d2-2-A0.22-D0.25",
+    "distance_cm": 1.0738260255993084,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "closest_time": 0.922836064915574,
+    "first_entry": {
+      "0.025": 0.9166995843514891,
+      "0.05": 0.9101926446110373,
+      "0.075": 0.9044868801105281
+    }
+  }
+]

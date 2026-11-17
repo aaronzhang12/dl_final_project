@@ -1,0 +1,13 @@
+{
+  "setup": "9c01c09dbccb3addde2177501f4187e32c7bc8bdac041750e1224e81dc67d8bc",
+  "probes": "3593fea4c750a7125039eb405266d2f9582767973fa7ea274a6d7aa6d4c4e3f8",
+  "development": "42f9adf35dd031093ee45aea857739c6645cc868db4667200467ffbd77d48416",
+  "numerical": "f208a578c3c3c5e72150474629c9a10a130b05e668163457c49046d2b9cb1d9f",
+  "confirmation": "18fb2c49031d56abe6efb603183b27961203302a0b1b7bab7abd3ae9a1d91b7c",
+  "closed": {
+    "decision": "stop_before_learning",
+    "reason": "Shared baseline hits all 81 fresh 5 cm targets; mean configuration-aware gain .003702 cm, with sign changes across repeats",
+    "confirmation_executions": 69,
+    "total_experiment_episodes": 366
+  }
+}

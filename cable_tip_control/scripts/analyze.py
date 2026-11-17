@@ -14,6 +14,7 @@ def select():
         for j,a in enumerate(acts):
             for r in range(3):
                 found=[x for x in rows if x['cable']==c['id'] and x['action']==a['id'] and x['perturbation'].endswith(f'-{r}')]
+                if len(found)!=3:raise ValueError('Missing or duplicated goal labels')
                 for x in found:y[i,j,r,x['goal']]=x['distance_cm']
     shared=np.argmin(y.mean(axis=(0,2)),axis=0);oracle=np.argmin(y.mean(axis=2),axis=1)
     prefix={}
