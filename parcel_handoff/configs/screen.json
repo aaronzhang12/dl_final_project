@@ -1,0 +1,2550 @@
+{
+  "stage": "screen",
+  "config": {
+    "phase": "smoke-only",
+    "dt": 0.004166666666666667,
+    "solver_iterations": 50,
+    "gravity": 9.81,
+    "restitution_velocity_threshold": 0.2,
+    "dimensions": [
+      0.18,
+      0.12,
+      0.06
+    ],
+    "mass": 0.35,
+    "liner": {
+      "lateralFriction": 1.0,
+      "restitution": 1.0
+    },
+    "frictions": [
+      0.15,
+      0.4,
+      0.75
+    ],
+    "restitutions": [
+      0.1,
+      0.4,
+      0.75
+    ],
+    "release": [
+      0.0,
+      0.0,
+      0.3
+    ],
+    "tray": [
+      0.55,
+      0.95,
+      -0.15,
+      0.15
+    ],
+    "rim_height": 0.04,
+    "horizon": 3.0,
+    "dwell": 0.25,
+    "linear_tolerance": 0.02,
+    "angular_tolerance": 0.1,
+    "containment_tolerance": 0.001,
+    "width": 320,
+    "height": 240,
+    "max_smoke_episodes": 23,
+    "frame_strides": {
+      "launch": 8
+    },
+    "diagnostic_top": true
+  },
+  "actions": [
+    {
+      "id": "a0-x0.47",
+      "angle": 0,
+      "speed": 2.0032515235652926,
+      "velocity": [
+        2.0032515235652926,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "a0-x0.63",
+      "angle": 0,
+      "speed": 2.6852094890343285,
+      "velocity": [
+        2.6852094890343285,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "a0-x0.75",
+      "angle": 0,
+      "speed": 3.1966779631361053,
+      "velocity": [
+        3.1966779631361053,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "a0-x0.87",
+      "angle": 0,
+      "speed": 3.7081464372378825,
+      "velocity": [
+        3.7081464372378825,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "a0-x1.03",
+      "angle": 0,
+      "speed": 4.3901044027069185,
+      "velocity": [
+        4.3901044027069185,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "a10-x0.47",
+      "angle": 10,
+      "speed": 1.7793290569222828,
+      "velocity": [
+        1.7522970504169646,
+        0,
+        0.30897724820437217
+      ]
+    },
+    {
+      "id": "a10-x0.63",
+      "angle": 10,
+      "speed": 2.295076152719339,
+      "velocity": [
+        2.2602087889514353,
+        0,
+        0.39853579152654267
+      ]
+    },
+    {
+      "id": "a10-x0.75",
+      "angle": 10,
+      "speed": 2.6594011726502527,
+      "velocity": [
+        2.618998893195726,
+        0,
+        0.4618001673160139
+      ]
+    },
+    {
+      "id": "a10-x0.87",
+      "angle": 10,
+      "speed": 3.006834873050676,
+      "velocity": [
+        2.961154295007784,
+        0,
+        0.5221313962506258
+      ]
+    },
+    {
+      "id": "a10-x1.03",
+      "angle": 10,
+      "speed": 3.4468329168499663,
+      "velocity": [
+        3.39446777985153,
+        0,
+        0.5985362547333867
+      ]
+    },
+    {
+      "id": "a20-x0.47",
+      "angle": 20,
+      "speed": 1.667937418866977,
+      "velocity": [
+        1.5673484844419932,
+        0,
+        0.5704681950591295
+      ]
+    },
+    {
+      "id": "a20-x0.63",
+      "angle": 20,
+      "speed": 2.1013234797528684,
+      "velocity": [
+        1.9745981678079376,
+        0,
+        0.718694957718669
+      ]
+    },
+    {
+      "id": "a20-x0.75",
+      "angle": 20,
+      "speed": 2.3988548239896583,
+      "velocity": [
+        2.2541861764397613,
+        0,
+        0.8204566707184148
+      ]
+    },
+    {
+      "id": "a20-x0.87",
+      "angle": 20,
+      "speed": 2.677083303907076,
+      "velocity": [
+        2.515635425910639,
+        0,
+        0.9156164152970528
+      ]
+    },
+    {
+      "id": "a20-x1.03",
+      "angle": 20,
+      "speed": 3.0229315591655213,
+      "velocity": [
+        2.840626479288681,
+        0,
+        1.0339034851294788
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1
+    },
+    {
+      "id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4
+    },
+    {
+      "id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75
+    },
+    {
+      "id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1
+    },
+    {
+      "id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4
+    },
+    {
+      "id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75
+    },
+    {
+      "id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1
+    },
+    {
+      "id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4
+    },
+    {
+      "id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75
+    }
+  ],
+  "cases": [
+    {
+      "id": "f0-r0-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f0-r0-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r0",
+      "friction": 0.15,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f0-r1-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r1",
+      "friction": 0.15,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f0-r2-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f0-r2",
+      "friction": 0.15,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f1-r0-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r0",
+      "friction": 0.4,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f1-r1-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r1",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f1-r2-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f1-r2",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f2-r0-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r0",
+      "friction": 0.75,
+      "restitution": 0.1,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f2-r1-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r1",
+      "friction": 0.75,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a0-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.47",
+        "angle": 0,
+        "speed": 2.0032515235652926,
+        "velocity": [
+          2.0032515235652926,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a0-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.63",
+        "angle": 0,
+        "speed": 2.6852094890343285,
+        "velocity": [
+          2.6852094890343285,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a0-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a0-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.87",
+        "angle": 0,
+        "speed": 3.7081464372378825,
+        "velocity": [
+          3.7081464372378825,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a0-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x1.03",
+        "angle": 0,
+        "speed": 4.3901044027069185,
+        "velocity": [
+          4.3901044027069185,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a10-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.47",
+        "angle": 10,
+        "speed": 1.7793290569222828,
+        "velocity": [
+          1.7522970504169646,
+          0,
+          0.30897724820437217
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a10-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.63",
+        "angle": 10,
+        "speed": 2.295076152719339,
+        "velocity": [
+          2.2602087889514353,
+          0,
+          0.39853579152654267
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a10-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.75",
+        "angle": 10,
+        "speed": 2.6594011726502527,
+        "velocity": [
+          2.618998893195726,
+          0,
+          0.4618001673160139
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a10-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x0.87",
+        "angle": 10,
+        "speed": 3.006834873050676,
+        "velocity": [
+          2.961154295007784,
+          0,
+          0.5221313962506258
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a10-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a10-x1.03",
+        "angle": 10,
+        "speed": 3.4468329168499663,
+        "velocity": [
+          3.39446777985153,
+          0,
+          0.5985362547333867
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a20-x0.47",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.47",
+        "angle": 20,
+        "speed": 1.667937418866977,
+        "velocity": [
+          1.5673484844419932,
+          0,
+          0.5704681950591295
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a20-x0.63",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a20-x0.75",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a20-x0.87",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x0.87",
+        "angle": 20,
+        "speed": 2.677083303907076,
+        "velocity": [
+          2.515635425910639,
+          0,
+          0.9156164152970528
+        ]
+      }
+    },
+    {
+      "id": "f2-r2-a20-x1.03",
+      "kind": "launch",
+      "setting_id": "f2-r2",
+      "friction": 0.75,
+      "restitution": 0.75,
+      "action": {
+        "id": "a20-x1.03",
+        "angle": 20,
+        "speed": 3.0229315591655213,
+        "velocity": [
+          2.840626479288681,
+          0,
+          1.0339034851294788
+        ]
+      }
+    }
+  ]
+}

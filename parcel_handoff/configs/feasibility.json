@@ -1,0 +1,188 @@
+{
+  "stage": "feasibility",
+  "config": {
+    "phase": "smoke-only",
+    "dt": 0.004166666666666667,
+    "solver_iterations": 50,
+    "gravity": 9.81,
+    "restitution_velocity_threshold": 0.2,
+    "dimensions": [
+      0.18,
+      0.12,
+      0.06
+    ],
+    "mass": 0.35,
+    "liner": {
+      "lateralFriction": 1.0,
+      "restitution": 1.0
+    },
+    "frictions": [
+      0.15,
+      0.4,
+      0.75
+    ],
+    "restitutions": [
+      0.1,
+      0.4,
+      0.75
+    ],
+    "release": [
+      0.0,
+      0.0,
+      0.3
+    ],
+    "tray": [
+      0.55,
+      0.95,
+      -0.15,
+      0.15
+    ],
+    "rim_height": 0.04,
+    "horizon": 3.0,
+    "dwell": 0.25,
+    "linear_tolerance": 0.02,
+    "angular_tolerance": 0.1,
+    "containment_tolerance": 0.001,
+    "width": 320,
+    "height": 240,
+    "max_smoke_episodes": 23,
+    "frame_strides": {
+      "launch": 8
+    },
+    "diagnostic_top": true
+  },
+  "cases": [
+    {
+      "id": "candidate-success-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    {
+      "id": "candidate-success-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    },
+    {
+      "id": "hard-bounce-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    {
+      "id": "hard-bounce-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    },
+    {
+      "id": "near-threshold-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    {
+      "id": "near-threshold-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    }
+  ]
+}

@@ -31,6 +31,22 @@ class ReferenceTests(unittest.TestCase):
             self.assertLess(abs(measured['z']-.3),.01)
         finally: scene.close()
 
+    def test_resolved_camera_and_perturbed_reset(self):
+        cfg=json.loads((Path(__file__).parents[1]/'configs/probe_resolution.json').read_text())
+        scene=Scene(cfg,.75,.4,'slide')
+        try:
+            scene.reset([.023,.003,.0301],[.61,0,0],.02)
+            state=scene.state(0)
+            self.assertAlmostEqual(state['position'][1],.003)
+            self.assertAlmostEqual(state['velocity'][0],.61)
+            self.assertAlmostEqual(p.getEulerFromQuaternion(state['quaternion'])[2],.02)
+            scene.reset([.023,0,.0301],[.6,0,0])
+            measured=track(scene.rgb(),scene.span,scene.center)
+            self.assertTrue(measured['valid'])
+            self.assertLess(abs(measured['x']-.023),.001)
+            self.assertLess(abs(measured['width']*scene.span/cfg['width']-.18),.002)
+        finally:scene.close()
+
     def test_retention_and_miss(self):
         scene=Scene(CFG,.4,.4,'launch')
         try:

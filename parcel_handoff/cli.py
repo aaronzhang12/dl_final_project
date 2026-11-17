@@ -27,17 +27,24 @@ def episode(cfg,case,dest):
         elif kind=='drop': pos=[.25,0,.11]
         elif kind=='rest': pos=[.75,0,.0301]
         else: velocity=case['action']['velocity']
-        scene.reset(pos,velocity)
+        perturbation=case.get('perturbation', {})
+        pos[1]+=perturbation.get('dy',0);pos[2]+=perturbation.get('dz',0)
+        velocity=[v*perturbation.get('speed_scale',1) for v in velocity]
+        scene.reset(pos,velocity,perturbation.get('yaw',0))
         horizon={'slide':2.,'drop':1.2}.get(kind,cfg['horizon'])
         stride=cfg.get('frame_strides', {}).get(kind, 2 if kind=='drop' else 4 if kind=='slide' else 8)
         if not isinstance(stride, int) or stride < 1: raise ValueError('Invalid frame stride')
-        trace=[]; frames=[]; images=[]
+        trace=[]; frames=[]; images=[]; diagnostic_frames=[]
         for step in range(round(horizon/cfg['dt'])+1):
             t=step*cfg['dt']; state=scene.state(t); trace.append(state)
             if step%stride==0:
-                rgb=scene.rgb(); filename=f'rgb/{step:05d}.png'; Image.fromarray(rgb).save(dest/filename)
+                rgb=scene.rgb(); filename=f'rgb/{step:05d}.png'; Image.fromarray(rgb).save(dest/filename, compress_level=1)
                 frames.append(dict(t=t,path=filename,track=track(rgb,scene.span,scene.center)))
                 images.append(Image.fromarray(rgb))
+            if cfg.get('diagnostic_top') and step in {round(t/cfg['dt']) for t in (.3,.5,1.,horizon)}:
+                filename='top-final.png' if step==round(horizon/cfg['dt']) else f'top-{step:05d}.png'
+                Image.fromarray(scene.top_rgb()).save(dest/filename)
+                diagnostic_frames.append(dict(t=t,path=filename))
             if step<round(horizon/cfg['dt']): p.stepSimulation()
         images[0].save(dest/'clip.webp',save_all=True,append_images=images[1:],duration=round(1000*stride*cfg['dt']),loop=0)
         tray_contacts=[r for r in trace if any('rim' in b or b=='tray_floor' for b in r['contacts'])]
@@ -51,10 +58,28 @@ def episode(cfg,case,dest):
                     binary_sha256=hashlib.sha256(Path(p.__file__).read_bytes()).hexdigest(),
                     initial=trace[0],final=trace[-1],
                     camera=dict(span=scene.span,center=scene.center,view=scene.view,projection=scene.projection),
-                    frames=frames,first_tray_contact=tray_contacts[0] if tray_contacts else None,
+                    frames=frames,diagnostic_frames=diagnostic_frames,first_tray_contact=tray_contacts[0] if tray_contacts else None,
                     first_floor_contact=floor_contacts[0] if floor_contacts else None,
                     retained=retained,outcome=outcome,wall_seconds=time.monotonic()-start)
         if kind in ('slide','drop'): record['rgb_features']=features(kind,frames)
+        else:
+            contact_index=round(tray_contacts[0]['t']/cfg['dt']) if tray_contacts else None
+            floor_index=round(floor_contacts[0]['t']/cfg['dt']) if floor_contacts else None
+            reason='retained' if retained else 'unresolved_late_settling' if outcome.startswith('unresolved') else None
+            if reason is None:
+                if not tray_contacts:
+                    reason='lateral_miss' if abs(trace[-1]['position'][1])>.15 else 'short_miss' if trace[-1]['position'][0]<.55 else 'long_miss'
+                elif any('rim' in b for b in tray_contacts[0]['contacts']) or any('rim' in b for b in trace[-1]['contacts']):reason='rim_interference'
+                elif floor_index is not None:
+                    reason='bounce_out' if max(r['velocity'][2] for r in trace[floor_index:])>.2 else 'skid_out'
+                else: reason='unclassified_contact_escape'
+            record['launch_diagnostics']=dict(reason=reason,reason_is_trace_heuristic=True,
+                commanded_action=case.get('action'),perturbation=perturbation,
+                actual_speed=float(np.linalg.norm(velocity)),
+                actual_angle_degrees=float(np.degrees(np.arctan2(velocity[2],velocity[0]))),
+                pre_contact=trace[max(0,contact_index-1)] if contact_index is not None else None,
+                max_height_after_floor=max(r['position'][2] for r in trace[floor_index:]) if floor_index is not None else None,
+                settle_time=(max((r['t'] for r in trace if not r['settled']),default=0)+cfg['dt']) if retained else None)
         write(dest/'diagnostics.json',trace); write(dest/'manifest.json',record)
         return {k:record[k] for k in ('case','outcome','retained','wall_seconds')} | {'rgb_features':record.get('rgb_features')}
     finally: scene.close()

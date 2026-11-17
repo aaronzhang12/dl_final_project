@@ -56,6 +56,9 @@ class Scene:
         # Orthographic side view: +x is image-right and +z image-up.
         self.center = (.4, .18) if kind in ('slide','drop') else (.65, .20)
         self.span = 1.2 if kind in ('slide','drop') else 1.8
+        camera = cfg.get('probe_cameras', {}).get(kind, {})
+        self.center = camera.get('center', self.center)
+        self.span = camera.get('span', self.span)
         cx, cz = self.center
         self.view = p.computeViewMatrix([cx,-3,cz],[cx,0,cz],[0,0,1])
         aspect = cfg['width']/cfg['height']; sx=self.span; sz=sx/aspect
@@ -71,8 +74,8 @@ class Scene:
         p.changeDynamics(body,-1,**self.cfg['liner'],rollingFriction=0,spinningFriction=0)
         return body
 
-    def reset(self, position, velocity):
-        p.resetBasePositionAndOrientation(self.parcel,position,[0,0,0,1])
+    def reset(self, position, velocity, yaw=0):
+        p.resetBasePositionAndOrientation(self.parcel,position,p.getQuaternionFromEuler([0,0,yaw]))
         p.resetBaseVelocity(self.parcel,velocity,[0,0,0])
 
     def state(self, t):
@@ -91,6 +94,15 @@ class Scene:
         c=self.cfg
         rgba=p.getCameraImage(c['width'],c['height'],self.view,self.projection,
                               renderer=p.ER_TINY_RENDERER,flags=p.ER_NO_SEGMENTATION_MASK)[2]
+        return np.asarray(rgba,dtype=np.uint8).reshape(c['height'],c['width'],4)[:,:,:3]
+
+    def top_rgb(self):
+        c=self.cfg
+        view=p.computeViewMatrix([.75,0,3],[.75,0,0],[0,1,0])
+        span=.9; vertical=span*c['height']/c['width']
+        projection=[2/span,0,0,0, 0,2/vertical,0,0, 0,0,-2,0, 0,0,-6,1]
+        rgba=p.getCameraImage(c['width'],c['height'],view,projection,
+            renderer=p.ER_TINY_RENDERER,flags=p.ER_NO_SEGMENTATION_MASK)[2]
         return np.asarray(rgba,dtype=np.uint8).reshape(c['height'],c['width'],4)[:,:,:3]
 
     def close(self):

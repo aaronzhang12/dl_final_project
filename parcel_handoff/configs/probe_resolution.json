@@ -1,0 +1,71 @@
+{
+  "phase": "probe-resolution-v1",
+  "dt": 0.004166666666666667,
+  "solver_iterations": 50,
+  "gravity": 9.81,
+  "restitution_velocity_threshold": 0.2,
+  "dimensions": [
+    0.18,
+    0.12,
+    0.06
+  ],
+  "mass": 0.35,
+  "liner": {
+    "lateralFriction": 1.0,
+    "restitution": 1.0
+  },
+  "frictions": [
+    0.15,
+    0.4,
+    0.75
+  ],
+  "restitutions": [
+    0.1,
+    0.4,
+    0.75
+  ],
+  "release": [
+    0.0,
+    0.0,
+    0.3
+  ],
+  "tray": [
+    0.55,
+    0.95,
+    -0.15,
+    0.15
+  ],
+  "rim_height": 0.04,
+  "horizon": 3.0,
+  "dwell": 0.25,
+  "linear_tolerance": 0.02,
+  "angular_tolerance": 0.1,
+  "containment_tolerance": 0.001,
+  "width": 640,
+  "height": 480,
+  "max_smoke_episodes": 18,
+  "frame_strides": {
+    "slide": 1
+  },
+  "probe_kinds": [
+    "slide",
+    "drop"
+  ],
+  "include_launch_smoke": false,
+  "probe_cameras": {
+    "slide": {
+      "span": 0.44,
+      "center": [
+        0.07,
+        0.07
+      ]
+    },
+    "drop": {
+      "span": 0.44,
+      "center": [
+        0.25,
+        0.1
+      ]
+    }
+  }
+}

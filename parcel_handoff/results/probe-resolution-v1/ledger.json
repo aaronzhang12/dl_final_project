@@ -1,0 +1,548 @@
+{
+  "config_hash": "ac4981a0ee7641d271a1a47e93ed611359a36dc26193f5f0a80e104ca7de0e3f",
+  "source_hash": "4be0e982eee9b10a7351675cce46386e7b00dbf86e6d7f75c9e17415052d50e5",
+  "phase": "probe-resolution-v1",
+  "max_attempts": 18,
+  "episodes": [
+    {
+      "id": "slide-f0-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r0",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r0",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 18.046144541,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.471955500523792,
+          "stop_distance": 0.121,
+          "fit_window": [
+            0.0,
+            0.3333333333333333
+          ],
+          "rmse": 0.0001302698633053445
+        }
+      },
+      "manifest_sha256": "afccaa1f7a1242a911abdfed8d8458a24c02205f05bafd62ea2ac13d2c7a3028"
+    },
+    {
+      "id": "drop-f0-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r0",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r0",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.141154499999999,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "97a783841cb0dfb70c8989da748797451d0d385e27cffff3aa31eb2fed9ce692"
+    },
+    {
+      "id": "slide-f0-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r1",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r1",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 19.491511959,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.471955500523792,
+          "stop_distance": 0.121,
+          "fit_window": [
+            0.0,
+            0.3333333333333333
+          ],
+          "rmse": 0.0001302698633053445
+        }
+      },
+      "manifest_sha256": "4ae7f4a6ae380b38667c5737256096ee7b980a8a83c09f076eee744b93099e24"
+    },
+    {
+      "id": "drop-f0-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r1",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r1",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.114909834000002,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.016843750000000005,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "8a33badaec18326904c2761069ebd217740d8cfb74b43b34cb1c8d9bb16ba76d"
+    },
+    {
+      "id": "slide-f0-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r2",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r2",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 19.583516334000002,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.471955500523792,
+          "stop_distance": 0.121,
+          "fit_window": [
+            0.0,
+            0.3333333333333333
+          ],
+          "rmse": 0.0001302698633053445
+        }
+      },
+      "manifest_sha256": "620e227384a6b4a2235e2c7a8854da072844ad14f923a14e758db72fdbbb5be1"
+    },
+    {
+      "id": "drop-f0-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f0-r2",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f0-r2",
+          "kind": "drop",
+          "friction": 0.15,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.906734791000005,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.05568749999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "dbe01f3c99f3196dfccbd4f957d5e1b4016cbf00638db8c05ffa91fbe7013711"
+    },
+    {
+      "id": "slide-f1-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r0",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r0",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 18.680787500000008,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 3.9321978021978117,
+          "stop_distance": 0.044687500000000005,
+          "fit_window": [
+            0.0,
+            0.10416666666666667
+          ],
+          "rmse": 0.0001464602359791269
+        }
+      },
+      "manifest_sha256": "3c3cca1766c324c4566c74807073c7d9985ae20b78f268ee76535b6fd3c5b71f"
+    },
+    {
+      "id": "drop-f1-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r0",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r0",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.646588167000004,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "aa088ff4fc19b22fe76850125c3b39fb60c50751f3deafe34f069496d8d83e15"
+    },
+    {
+      "id": "slide-f1-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r1",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r1",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 18.181975125000008,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 3.9321978021978117,
+          "stop_distance": 0.044687500000000005,
+          "fit_window": [
+            0.0,
+            0.10416666666666667
+          ],
+          "rmse": 0.0001464602359791269
+        }
+      },
+      "manifest_sha256": "ef1d43e7da1d64bffe056ac88f7b270fd08a9fd9bdbbb517f64ced32dadd811c"
+    },
+    {
+      "id": "drop-f1-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r1",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r1",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.707792333,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.016843750000000005,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "04d7f7e8f9afb94be5d7a0ce543c8c5aed7d7b95a333eaec9685701b1320f2ea"
+    },
+    {
+      "id": "slide-f1-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r2",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r2",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 20.74446024999999,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 3.9321978021978117,
+          "stop_distance": 0.044687500000000005,
+          "fit_window": [
+            0.0,
+            0.10416666666666667
+          ],
+          "rmse": 0.0001464602359791269
+        }
+      },
+      "manifest_sha256": "70db9b152a5a81d218ccfc4de123218f3c16d8c2a7d50bc22c3b08e98477eca5"
+    },
+    {
+      "id": "drop-f1-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f1-r2",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f1-r2",
+          "kind": "drop",
+          "friction": 0.4,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 7.430851417000014,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.05568749999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "35f87d2e928d19bdbbabf6682ddf0f400d8d1b863c510811bbb458b1930d761c"
+    },
+    {
+      "id": "slide-f2-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r0",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r0",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 18.16464720800002,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 7.387912087912072,
+          "stop_distance": 0.023375,
+          "fit_window": [
+            0.0,
+            0.04583333333333333
+          ],
+          "rmse": 0.0001313466156802825
+        }
+      },
+      "manifest_sha256": "718ac80e37287490859881047cca41ca1fb443bf8dee72b60481fa167a370853"
+    },
+    {
+      "id": "drop-f2-r0",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r0",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r0",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.6975465829999905,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": null,
+          "censored": true,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "f0c408a3977711019e2da327a9821c86c43c99c3afc173f34ef59b21a6f3aae8"
+    },
+    {
+      "id": "slide-f2-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r1",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r1",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 18.02903541699999,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 7.387912087912072,
+          "stop_distance": 0.023375,
+          "fit_window": [
+            0.0,
+            0.04583333333333333
+          ],
+          "rmse": 0.0001313466156802825
+        }
+      },
+      "manifest_sha256": "6c324d5aa42243454cd99404718efe2e8adfde897ce1ddeba9006e766f873a1a"
+    },
+    {
+      "id": "drop-f2-r1",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r1",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r1",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.3669757080000124,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.016843750000000005,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "956cee6aedfa2b806ddaf552e6d8f3409ea66250eb73002e02f21dd001feba93"
+    },
+    {
+      "id": "slide-f2-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r2",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r2",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 20.84043141700002,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 7.387912087912072,
+          "stop_distance": 0.023375,
+          "fit_window": [
+            0.0,
+            0.04583333333333333
+          ],
+          "rmse": 0.0001313466156802825
+        }
+      },
+      "manifest_sha256": "7b146676c7adde5674978976ffdadd5bd426d121fe5424cc8767cd021afe0ac2"
+    },
+    {
+      "id": "drop-f2-r2",
+      "state": "complete",
+      "case": {
+        "id": "drop-f2-r2",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "drop-f2-r2",
+          "kind": "drop",
+          "friction": 0.75,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.36966429200001,
+        "rgb_features": {
+          "valid": true,
+          "rebound_height": 0.05568749999999999,
+          "censored": false,
+          "contact_time": 0.13333333333333333
+        }
+      },
+      "manifest_sha256": "2e976f6692f6c1615ec1f4607749a226fc4baee6a22fc2d9f1fa12efc0368506"
+    }
+  ]
+}

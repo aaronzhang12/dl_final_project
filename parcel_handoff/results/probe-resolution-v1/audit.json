@@ -1,0 +1,415 @@
+{
+  "passed": true,
+  "initial_rgb_identical_by_probe": {
+    "slide": true,
+    "drop": true
+  },
+  "rows": [
+    {
+      "id": "slide-f0-r0",
+      "case": {
+        "id": "slide-f0-r0",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 1.471955500523792,
+        "stop_distance": 0.121,
+        "fit_window": [
+          0.0,
+          0.3333333333333333
+        ],
+        "rmse": 0.0001302698633053445
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0007096067591983099,
+      "max_rotation_rad": 0.002094619880454574,
+      "diagnostic_deceleration": 1.4710707375119167,
+      "relative_error": 0.0006014415142073869,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f0-r0",
+      "case": {
+        "id": "drop-f0-r0",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": null,
+        "censored": true,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0020728199350551132,
+      "max_rotation_rad": 9.415124860577685e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.003563017652902456
+    },
+    {
+      "id": "slide-f0-r1",
+      "case": {
+        "id": "slide-f0-r1",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 1.471955500523792,
+        "stop_distance": 0.121,
+        "fit_window": [
+          0.0,
+          0.3333333333333333
+        ],
+        "rmse": 0.0001302698633053445
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0007096067591983099,
+      "max_rotation_rad": 0.002094619880454574,
+      "diagnostic_deceleration": 1.4710707375119167,
+      "relative_error": 0.0006014415142073869,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f0-r1",
+      "case": {
+        "id": "drop-f0-r1",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.016843750000000005,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0011253250661616664,
+      "max_rotation_rad": 9.473055284680247e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.017620124007575146
+    },
+    {
+      "id": "slide-f0-r2",
+      "case": {
+        "id": "slide-f0-r2",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 1.471955500523792,
+        "stop_distance": 0.121,
+        "fit_window": [
+          0.0,
+          0.3333333333333333
+        ],
+        "rmse": 0.0001302698633053445
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0007096067591983099,
+      "max_rotation_rad": 0.002094619880454574,
+      "diagnostic_deceleration": 1.4710707375119167,
+      "relative_error": 0.0006014415142073869,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f0-r2",
+      "case": {
+        "id": "drop-f0-r2",
+        "kind": "drop",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.05568749999999999,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0020981707799899614,
+      "max_rotation_rad": 0.08898538495695323,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.05562793658377871
+    },
+    {
+      "id": "slide-f1-r0",
+      "case": {
+        "id": "slide-f1-r0",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 3.9321978021978117,
+        "stop_distance": 0.044687500000000005,
+        "fit_window": [
+          0.0,
+          0.10416666666666667
+        ],
+        "rmse": 0.0001464602359791269
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006702388965141338,
+      "max_rotation_rad": 0.002096165327451183,
+      "diagnostic_deceleration": 3.948635812563266,
+      "relative_error": 0.004162959347416609,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f1-r0",
+      "case": {
+        "id": "drop-f1-r0",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": null,
+        "censored": true,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.002072818814157343,
+      "max_rotation_rad": 8.775328113775356e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.0035623899759310365
+    },
+    {
+      "id": "slide-f1-r1",
+      "case": {
+        "id": "slide-f1-r1",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 3.9321978021978117,
+        "stop_distance": 0.044687500000000005,
+        "fit_window": [
+          0.0,
+          0.10416666666666667
+        ],
+        "rmse": 0.0001464602359791269
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006702388965141338,
+      "max_rotation_rad": 0.002096165327451183,
+      "diagnostic_deceleration": 3.948635812563266,
+      "relative_error": 0.004162959347416609,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f1-r1",
+      "case": {
+        "id": "drop-f1-r1",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.016843750000000005,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0011253236567547384,
+      "max_rotation_rad": 8.801445756384009e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.017620145148679038
+    },
+    {
+      "id": "slide-f1-r2",
+      "case": {
+        "id": "slide-f1-r2",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 3.9321978021978117,
+        "stop_distance": 0.044687500000000005,
+        "fit_window": [
+          0.0,
+          0.10416666666666667
+        ],
+        "rmse": 0.0001464602359791269
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006702388965141338,
+      "max_rotation_rad": 0.002096165327451183,
+      "diagnostic_deceleration": 3.948635812563266,
+      "relative_error": 0.004162959347416609,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f1-r2",
+      "case": {
+        "id": "drop-f1-r2",
+        "kind": "drop",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.05568749999999999,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0020980782419400996,
+      "max_rotation_rad": 0.08393002279494172,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.0556279837258041
+    },
+    {
+      "id": "slide-f2-r0",
+      "case": {
+        "id": "slide-f2-r0",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 7.387912087912072,
+        "stop_distance": 0.023375,
+        "fit_window": [
+          0.0,
+          0.04583333333333333
+        ],
+        "rmse": 0.0001313466156802825
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006134185456074144,
+      "max_rotation_rad": 0.00015956908451269968,
+      "diagnostic_deceleration": 7.553265313128007,
+      "relative_error": 0.021891621485682633,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f2-r0",
+      "case": {
+        "id": "drop-f2-r0",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": null,
+        "censored": true,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.002072818814157343,
+      "max_rotation_rad": 8.775328113775356e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.0035623899759310365
+    },
+    {
+      "id": "slide-f2-r1",
+      "case": {
+        "id": "slide-f2-r1",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 7.387912087912072,
+        "stop_distance": 0.023375,
+        "fit_window": [
+          0.0,
+          0.04583333333333333
+        ],
+        "rmse": 0.0001313466156802825
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006134185456074144,
+      "max_rotation_rad": 0.00015956908451269968,
+      "diagnostic_deceleration": 7.553265313128007,
+      "relative_error": 0.021891621485682633,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f2-r1",
+      "case": {
+        "id": "drop-f2-r1",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.016843750000000005,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0011253236567547384,
+      "max_rotation_rad": 8.801445756384009e-05,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.017620145148679038
+    },
+    {
+      "id": "slide-f2-r2",
+      "case": {
+        "id": "slide-f2-r2",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "deceleration": 7.387912087912072,
+        "stop_distance": 0.023375,
+        "fit_window": [
+          0.0,
+          0.04583333333333333
+        ],
+        "rmse": 0.0001313466156802825
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0006134185456074144,
+      "max_rotation_rad": 0.00015956908451269968,
+      "diagnostic_deceleration": 7.553265313128007,
+      "relative_error": 0.021891621485682633,
+      "measurement_gate": true
+    },
+    {
+      "id": "drop-f2-r2",
+      "case": {
+        "id": "drop-f2-r2",
+        "kind": "drop",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "feature": {
+        "valid": true,
+        "rebound_height": 0.05568749999999999,
+        "censored": false,
+        "contact_time": 0.13333333333333333
+      },
+      "trace_unchanged": true,
+      "max_position_error_m": 0.0020980782419400996,
+      "max_rotation_rad": 0.0916028324432715,
+      "diagnostic_first_contact": 0.13333333333333333,
+      "diagnostic_rebound_height": 0.0556279837258041
+    }
+  ],
+  "wall_seconds": 227.14472737600008
+}
