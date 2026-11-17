@@ -1,0 +1,3096 @@
+{
+  "stage": "numerical",
+  "plan": {
+    "stage": "numerical",
+    "config": {
+      "dt": 0.002,
+      "links": 20,
+      "length": 0.85,
+      "diameter": 0.006,
+      "mass": 0.085,
+      "reference_stiffness": 0.0024,
+      "reference_damping": 8e-05,
+      "multipliers": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "width": 960,
+      "height": 720,
+      "fps": 60,
+      "horizon": 1.3,
+      "decision": 0.3,
+      "targets": [
+        [
+          0.64,
+          -0.7
+        ],
+        [
+          0.72,
+          -0.67
+        ],
+        [
+          0.78,
+          -0.6
+        ]
+      ],
+      "radii": [
+        0.025,
+        0.05,
+        0.075
+      ],
+      "seed": 18112026
+    },
+    "cables": [
+      {
+        "id": "k0-d0",
+        "stiffness": 0.0012,
+        "damping": 4e-05
+      },
+      {
+        "id": "k0-d1",
+        "stiffness": 0.0012,
+        "damping": 8e-05
+      },
+      {
+        "id": "k0-d2",
+        "stiffness": 0.0012,
+        "damping": 0.00016
+      },
+      {
+        "id": "k1-d0",
+        "stiffness": 0.0024,
+        "damping": 4e-05
+      },
+      {
+        "id": "k1-d1",
+        "stiffness": 0.0024,
+        "damping": 8e-05
+      },
+      {
+        "id": "k1-d2",
+        "stiffness": 0.0024,
+        "damping": 0.00016
+      },
+      {
+        "id": "k2-d0",
+        "stiffness": 0.0048,
+        "damping": 4e-05
+      },
+      {
+        "id": "k2-d1",
+        "stiffness": 0.0048,
+        "damping": 8e-05
+      },
+      {
+        "id": "k2-d2",
+        "stiffness": 0.0048,
+        "damping": 0.00016
+      }
+    ],
+    "actions": [
+      {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      }
+    ],
+    "cases": [
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.25",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.25",
+          "A": 0.12,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.40",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.40",
+          "A": 0.12,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.55",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.55",
+          "A": 0.12,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.25",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.25",
+          "A": 0.22,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.40",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.40",
+          "A": 0.22,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.55",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.55",
+          "A": 0.22,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.25",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.25",
+          "A": 0.32,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.40",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.40",
+          "A": 0.32,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.55",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.55",
+          "A": 0.32,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k0-d0-0",
+          "angle": -0.03235897427069459,
+          "speed_gain": 1.0181391949608578
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.25",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.25",
+          "A": 0.12,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.40",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.40",
+          "A": 0.12,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.55",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.55",
+          "A": 0.12,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.25",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.25",
+          "A": 0.22,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.40",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.40",
+          "A": 0.22,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.55",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.55",
+          "A": 0.22,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.25",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.25",
+          "A": 0.32,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.40",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.40",
+          "A": 0.32,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.55",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.55",
+          "A": 0.32,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k1-d1-0",
+          "angle": -0.019851931292377653,
+          "speed_gain": 0.9810721455155622
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.25",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.25",
+          "A": 0.12,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.40",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.40",
+          "A": 0.12,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.55",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.12-D0.55",
+          "A": 0.12,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.25",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.25",
+          "A": 0.22,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.40",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.40",
+          "A": 0.22,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.55",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.22-D0.55",
+          "A": 0.22,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.25",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.25",
+          "A": 0.32,
+          "D": 0.25
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.40",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.40",
+          "A": 0.32,
+          "D": 0.4
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      },
+      {
+        "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.55",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "task",
+        "action": {
+          "id": "A0.32-D0.55",
+          "A": 0.32,
+          "D": 0.55
+        },
+        "perturbation": {
+          "id": "development-k2-d2-0",
+          "angle": -0.012061529408969533,
+          "speed_gain": 0.987372058266744
+        },
+        "capture": "none",
+        "config_override": {
+          "dt": 0.001
+        }
+      }
+    ]
+  },
+  "plan_hash": "f208a578c3c3c5e72150474629c9a10a130b05e668163457c49046d2b9cb1d9f",
+  "source": {
+    "sim.py": "3df9514217920c5b4360b83dda0b4fc85958d8b9d0bf861ad4a325c5d3a10d04",
+    "runner.py": "b07b862fe96ed5648b35ae42fd41bd166ac5c9366ce2369d77c8cb4411d0fc89",
+    "__init__.py": "b9d17493966d67436cc94aebf8cbb4ac2d21f8936d6f98fc388bea7fc5a6a806",
+    "judge.py": "b8a6959e4fa7a8739a6b39b13804a7b1f3486c58376ba98735d888270216e24b"
+  },
+  "source_hash": "9a9924496d32a53a3faa1b82ae77227e6a14b6cc0d41999364b1c2ed19d20ab5",
+  "commit": "9a3fecaeef97ca4e1293379c7a830ecea3e646a0",
+  "max_attempts": 27,
+  "episodes": [
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.25",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.25",
+            "A": 0.12,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.09116458300000002,
+        "max_tracking_error_m": 0.0001868180375063644,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 3.1946736996447407,
+            "closest_time": 0.900950531900796,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.8911059855911263,
+              "0.075": 0.8847232209813068
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.5035605259363337,
+            "closest_time": 1.247434218694654,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.2389602357239808,
+              "0.05": 1.229519239858177,
+              "0.075": 1.2191534720406196
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 5.103106674394518,
+            "closest_time": 1.2206073289583819,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.196400399089804
+            }
+          }
+        ]
+      },
+      "manifest_hash": "a98fd37c05302b14c4198181e71b685b6e0a084c65bd19479791b1e7714524e5"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.40",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.40",
+            "A": 0.12,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05563820800000002,
+        "max_tracking_error_m": 5.968940559991642e-05,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 0.972067014444729,
+            "closest_time": 0.9687780081381254,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9577019424639436,
+              "0.05": 0.9463247930578966,
+              "0.075": 0.9360748478238683
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.4912518496623622,
+            "closest_time": 1.1876609501203155,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.1661549332041075,
+              "0.05": 0.9918570940503444,
+              "0.075": 0.9719131120039475
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 5.372423764179564,
+            "closest_time": 1.127,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0549617091402386
+            }
+          }
+        ]
+      },
+      "manifest_hash": "a9d3d87de55248dea11dc2209a96ceea573113173f7c25ab7c050b316d2834a6"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.12-D0.55",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.55",
+            "A": 0.12,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05509695799999992,
+        "max_tracking_error_m": 4.248770414707129e-05,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 5.264093548089771,
+            "closest_time": 1.09747507371785,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0185272857070766
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.9701428567904,
+            "closest_time": 1.153,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 18.145261325360757,
+            "closest_time": 1.154,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "968474f1beb27ae993835699cbeeaef04318896ce433e88ccb3d7c2bb547bbe5"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.25",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.25",
+            "A": 0.22,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05564404099999998,
+        "max_tracking_error_m": 0.00031531749810947973,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.0910753152660868,
+            "closest_time": 0.8759388106440893,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.8705940288870109,
+              "0.05": 0.86167678850673,
+              "0.075": 0.8548545300260191
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 3.924199522794586,
+            "closest_time": 0.902396950812204,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.8956999080566254,
+              "0.075": 0.8747913445772217
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 4.333222210584582,
+            "closest_time": 0.9126304984961738,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9064782867057656,
+              "0.075": 0.8991363160166045
+            }
+          }
+        ]
+      },
+      "manifest_hash": "bbd4f3c99a2bddeb8988f8dfed7546ba3a005c686bad6ae4d0c9a917c637190d"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.40",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.40",
+            "A": 0.22,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05980554199999999,
+        "max_tracking_error_m": 0.00010825975729894521,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 9.827159530823936,
+            "closest_time": 0.9305327145538526,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 4.746083701173105,
+            "closest_time": 0.9557452293390761,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9515375902872321,
+              "0.075": 0.9409803081558525
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 0.7273613023730595,
+            "closest_time": 0.9826081810184235,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9744476589639307,
+              "0.05": 0.9665141982411887,
+              "0.075": 0.9593842866699046
+            }
+          }
+        ]
+      },
+      "manifest_hash": "32227abb34b7f599fcc246d4daec79441a5972180541487fa24b51008e4680b1"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.22-D0.55",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.55",
+            "A": 0.22,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05403425000000017,
+        "max_tracking_error_m": 5.8238632602625184e-05,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.022309283774195,
+            "closest_time": 0.9885023626679198,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.371429475175917,
+            "closest_time": 1.035275965984455,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 8.833243261067654,
+            "closest_time": 1.1031577006685451,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "b5774d5c05b1c3f2edae5daac50594404573d06a13089e3460f8cba6472435c5"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.25",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.25",
+            "A": 0.32,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.054539208000000006,
+        "max_tracking_error_m": 0.00044375914385580417,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.094540030396072,
+            "closest_time": 1.3,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 4.564674597483201,
+            "closest_time": 1.3,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 1.2932127005898018,
+              "0.075": 1.0096683061603868
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 2.95595397715034,
+            "closest_time": 1.038680150531348,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 1.0161956561509935,
+              "0.075": 1.0020913706781804
+            }
+          }
+        ]
+      },
+      "manifest_hash": "26e565f738782072d9887cabd1ff20cf713096bc8c08056fc5987a43f699efc9"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.40",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.40",
+            "A": 0.32,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.055048707999999946,
+        "max_tracking_error_m": 0.0001577467827947876,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 2.6749691065138257,
+            "closest_time": 0.907,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.8973309117125611,
+              "0.075": 0.890476154901651
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 9.170698012997027,
+            "closest_time": 0.9177122508752245,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 11.28459609047183,
+            "closest_time": 0.9697971990757215,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "732792e407392c2cebdaa3c66c7e78a828fa04c0f6d7f8651473869de90b8333"
+    },
+    {
+      "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k0-d0-development-k0-d0-0-A0.32-D0.55",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.55",
+            "A": 0.32,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k0-d0-0",
+            "angle": -0.03235897427069459,
+            "speed_gain": 1.0181391949608578
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.054942999999999964,
+        "max_tracking_error_m": 8.394168944142466e-05,
+        "prefix_hash": "15619d0555a7ea091a2ceef40c1dc257251df5ae8c1dc5d5694319d5b5735471",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 12.00720379721719,
+            "closest_time": 0.9507283334050124,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 13.64544736498729,
+            "closest_time": 0.9816360644407224,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 16.260570460765795,
+            "closest_time": 1.0263747394963973,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "a027a9a23b42bc5547648f6e4fb83cf63b621cd900ddd91cb42ec3fe8c77bea2"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.25",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.25",
+            "A": 0.12,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.056257958,
+        "max_tracking_error_m": 0.00017432862703475882,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 2.110111904090561,
+            "closest_time": 0.9102097291894193,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.906186868259833,
+              "0.05": 0.8974672395738621,
+              "0.075": 0.8909897347882314
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.038411551344674534,
+            "closest_time": 1.2295277713148784,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.2185330778559944,
+              "0.05": 1.2067635172867137,
+              "0.075": 1.1938470492574738
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 3.9766223080421637,
+            "closest_time": 1.1933086680927079,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 1.177440250637519,
+              "0.075": 1.156626534198482
+            }
+          }
+        ]
+      },
+      "manifest_hash": "cd13efb752512f8e0399bd1f17006ff3e46d1bacf3207c04a9526b597c4bfa7f"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.40",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.40",
+            "A": 0.12,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.0558049169999999,
+        "max_tracking_error_m": 6.071111024158471e-05,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.4048992776898281,
+            "closest_time": 0.9772350858604786,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9665783009931049,
+              "0.05": 0.9538274911441796,
+              "0.075": 0.9428077508272663
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.5278808734230617,
+            "closest_time": 1.181414779830668,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.154698325233125,
+              "0.05": 0.9974489837995393,
+              "0.075": 0.9794886472518093
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 5.846509533476405,
+            "closest_time": 1.1189732837942543,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0616953226631598
+            }
+          }
+        ]
+      },
+      "manifest_hash": "ba57f5bd2a9c7d86cb11ae519fe560639aef08b9ddb20b076e3a164e31054fae"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.12-D0.55",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.55",
+            "A": 0.12,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05548241599999981,
+        "max_tracking_error_m": 3.983476187932253e-05,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 5.354592112008595,
+            "closest_time": 1.109,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.027603616273204
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 9.433221961654818,
+            "closest_time": 1.1520000000000001,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 18.622290450937438,
+            "closest_time": 1.1520000000000001,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "81be949764358534b86a843090dc53748766b3094d0ee61c9e209c1ace1a0087"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.25",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.25",
+            "A": 0.22,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05450058300000027,
+        "max_tracking_error_m": 0.00029384110843910793,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 4.386078208428701,
+            "closest_time": 0.8778208718907733,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.8732957540985655,
+              "0.075": 0.8642398267865791
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 4.319470837401828,
+            "closest_time": 0.9147356557715854,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9087106046915862,
+              "0.075": 0.9006504740577992
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 2.75157928596105,
+            "closest_time": 0.9311028156238187,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9200218007804176,
+              "0.075": 0.9136952748505538
+            }
+          }
+        ]
+      },
+      "manifest_hash": "8859ddf6df54c9326066dc47e5a5f45001bcaae2c6dcadbe76dc22aed417dbb9"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.40",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.40",
+            "A": 0.22,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05431670799999999,
+        "max_tracking_error_m": 0.00010077139379072175,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 9.942303059355394,
+            "closest_time": 0.9364021816928012,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 5.378781364137174,
+            "closest_time": 0.9628365247936519,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.9485520739598735
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 2.034590433278851,
+            "closest_time": 0.9925886097328327,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.987230923937974,
+              "0.05": 0.9766733686826717,
+              "0.075": 0.9685429915905615
+            }
+          }
+        ]
+      },
+      "manifest_hash": "1a2b8b94b7503cc97c034098051b728ffe78909512335fff6878e1c862dc8714"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.22-D0.55",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.55",
+            "A": 0.22,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05645204200000009,
+        "max_tracking_error_m": 5.487200097054057e-05,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.142760010356227,
+            "closest_time": 0.9951238670235428,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.495159950353203,
+            "closest_time": 1.0443647444497302,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 9.182476875620177,
+            "closest_time": 1.116652481583506,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "adbb08bb25b310aba3778d7422287154a2b60cae4f45bf557b57bc12d1de8d99"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.25",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.25",
+            "A": 0.32,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05500662500000031,
+        "max_tracking_error_m": 0.0004135495901829156,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 16.43553016980293,
+            "closest_time": 1.0918854343852331,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.355527388235956,
+            "closest_time": 1.0783467299845022,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 0.7675251865426647,
+            "closest_time": 1.0898860300006934,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.0645728702018367,
+              "0.05": 1.0438555849659907,
+              "0.075": 1.026613848403574
+            }
+          }
+        ]
+      },
+      "manifest_hash": "156ba786bae89fd4eb50b340b45dd38745036784c0b5c6383305e90ecf449aa6"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.40",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.40",
+            "A": 0.32,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05862895899999998,
+        "max_tracking_error_m": 0.00014660812623384922,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 4.607112528018617,
+            "closest_time": 0.9103086975337155,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9060440010780976,
+              "0.075": 0.8965972246683864
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 10.98180155458175,
+            "closest_time": 0.9225217136692062,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 12.497096516979521,
+            "closest_time": 0.9761769439225862,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "f0e0387a2758ddfafe94c697c517ef81441cfaf24ef5a7e4b2195aad10aea024"
+    },
+    {
+      "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k1-d1-development-k1-d1-0-A0.32-D0.55",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.55",
+            "A": 0.32,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k1-d1-0",
+            "angle": -0.019851931292377653,
+            "speed_gain": 0.9810721455155622
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05532520800000018,
+        "max_tracking_error_m": 7.874578092781359e-05,
+        "prefix_hash": "cac185edc770855cbd9554abe22399d172ad8c9d3671343e7819d105a3d90e2d",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 12.42960446209153,
+            "closest_time": 0.9563033387980652,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 13.847879986422413,
+            "closest_time": 0.9894523858274296,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 16.477971054385538,
+            "closest_time": 1.0343509430893894,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "63f9fa32c01eb3361a14d9f75037e55914bd2b3099eb028179f970b569b5bb1c"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.25",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.25",
+            "A": 0.12,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05506791700000013,
+        "max_tracking_error_m": 0.00017689581078461636,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.3195733277854143,
+            "closest_time": 0.9094527718184994,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9023979909758343,
+              "0.05": 0.8942495887586741,
+              "0.075": 0.8872158903369549
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.408176907642538,
+            "closest_time": 1.203489726756571,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.1897903892883845,
+              "0.05": 1.1744517415451796,
+              "0.075": 1.1571379485091264
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 3.400216646046782,
+            "closest_time": 1.155306303389041,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 1.1278675926378796,
+              "0.075": 1.0971273632722054
+            }
+          }
+        ]
+      },
+      "manifest_hash": "1a0d072acd1635782aee079cf955c099c9f91f745c0bd40b7900bf1ee5009e6a"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.40",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.40",
+            "A": 0.12,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05548320800000006,
+        "max_tracking_error_m": 6.076350580042078e-05,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.7214051437082225,
+            "closest_time": 0.9744100205573644,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9644121892749212,
+              "0.05": 0.9500583272503431,
+              "0.075": 0.9382307088703754
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.574687229506833,
+            "closest_time": 1.1599329111728742,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.1235827158985587,
+              "0.05": 0.9940984185682803,
+              "0.075": 0.9763920192911824
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 6.642475247408116,
+            "closest_time": 1.1031216232761683,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0657349153091922
+            }
+          }
+        ]
+      },
+      "manifest_hash": "c7de4c15ab9107e629d5f2e32d751c35032741cfdedab277ded5d76504fa216c"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.12-D0.55",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.12-D0.55",
+            "A": 0.12,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.055399500000000046,
+        "max_tracking_error_m": 4.0529129787681556e-05,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 5.417512768308087,
+            "closest_time": 1.1066938234039612,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0257353747145148
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 9.696499854691183,
+            "closest_time": 1.1400000000000001,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 18.891881690126645,
+            "closest_time": 1.141,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "f47833a14586165cde8910eb98a59f7a13da3a89839ddaa257a0138531d2483a"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.25",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.25",
+            "A": 0.22,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.06350404199999993,
+        "max_tracking_error_m": 0.0002984061167551899,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 8.471096138509076,
+            "closest_time": 0.8764035673079783,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 4.264100150180821,
+            "closest_time": 0.9151450358882193,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9087196133513784,
+              "0.075": 0.9007267248728045
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 1.6316439365458875,
+            "closest_time": 0.9350272467388079,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9295094086058759,
+              "0.05": 0.9219518197893488,
+              "0.075": 0.9156955127243918
+            }
+          }
+        ]
+      },
+      "manifest_hash": "09e2ad53c037c6a106b0c624b67e5ed66d3cdd9c9daad7753c3d5f58f434ebd5"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.40",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.40",
+            "A": 0.22,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.055154332999999944,
+        "max_tracking_error_m": 0.0001021515469874501,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 9.947191906726744,
+            "closest_time": 0.9314948556144717,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 5.751878123607526,
+            "closest_time": 0.959189188332883,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.9450975357094026
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 2.984196142035154,
+            "closest_time": 0.9913698429921592,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.9763906489384389,
+              "0.075": 0.966899890302991
+            }
+          }
+        ]
+      },
+      "manifest_hash": "8b38d0ca312c7918b729457a415a6d37596d1a0bde67b334060eb8c0e4c3fc49"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.22-D0.55",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.22-D0.55",
+            "A": 0.22,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.058213375000000234,
+        "max_tracking_error_m": 5.595348572107195e-05,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.187203447822029,
+            "closest_time": 0.9903954051341438,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.545437524487934,
+            "closest_time": 1.0404700049609905,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 9.328020521815597,
+            "closest_time": 1.1134699234794005,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "861b1faea0f32e3d55376873c6121c39ac8976d990eaf9b8e6dc3ef3ca213113"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.25",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.25",
+            "A": 0.32,
+            "D": 0.25
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.058693291000000425,
+        "max_tracking_error_m": 0.0004201920970695605,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 17.542252152051354,
+            "closest_time": 1.285629142896667,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 15.10813327552841,
+            "closest_time": 1.026,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 7.013255966237293,
+            "closest_time": 1.0448478966107861,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.8673228636011265
+            }
+          }
+        ]
+      },
+      "manifest_hash": "66b4fafbadb489da35e909584937680eb5ab5d2db866ad1d1c9a7348a93d48ff"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.40",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.40",
+            "A": 0.32,
+            "D": 0.4
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.05675679099999975,
+        "max_tracking_error_m": 0.00014859117297816304,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 6.251380071868729,
+            "closest_time": 0.9041480291148369,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.8948003466121266
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 12.267440462428189,
+            "closest_time": 0.9187217143866281,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 13.317861779109483,
+            "closest_time": 0.9717686157791349,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "f8e3090a0be1a616e5b42208767f183cde85f200f73da4f91c13979f3a489e6c"
+    },
+    {
+      "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "halfstep-k2-d2-development-k2-d2-0-A0.32-D0.55",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "task",
+          "action": {
+            "id": "A0.32-D0.55",
+            "A": 0.32,
+            "D": 0.55
+          },
+          "perturbation": {
+            "id": "development-k2-d2-0",
+            "angle": -0.012061529408969533,
+            "speed_gain": 0.987372058266744
+          },
+          "capture": "none",
+          "config_override": {
+            "dt": 0.001
+          }
+        },
+        "valid": true,
+        "wall_seconds": 0.057954665999999655,
+        "max_tracking_error_m": 8.018097099188326e-05,
+        "prefix_hash": "f69771078560de599840fe20c4bb6b63d25fcc55a4add0d0154d13b4b2df5223",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 12.540390495444845,
+            "closest_time": 0.9511965574748208,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 13.908118519786159,
+            "closest_time": 0.9847893593072925,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 16.529686884419036,
+            "closest_time": 1.0303266731968936,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "4c2babca1c24a2ce51b976328bc08ca5058406c371b08cb5b17f6895fd85a2e9"
+    }
+  ]
+}

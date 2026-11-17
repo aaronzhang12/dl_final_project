@@ -1,0 +1,623 @@
+[
+  {
+    "episode": "reference-A0.12-D0.25",
+    "cable": "reference",
+    "action": "A0.12-D0.25",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 1.1157712211209798,
+    "closest_time": 0.8995232986807911,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 0.8931683541619042,
+      "0.05": 0.8864115659856845,
+      "0.075": 0.8804937526057139
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.25",
+    "cable": "reference",
+    "action": "A0.12-D0.25",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 0.1970161836268543,
+    "closest_time": 1.2274255871162192,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 1.2168867196618012,
+      "0.05": 1.2055966175502129,
+      "0.075": 1.1932839872676606
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.25",
+    "cable": "reference",
+    "action": "A0.12-D0.25",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 3.587580881989977,
+    "closest_time": 1.1919474478092742,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": 1.17396578563431,
+      "0.075": 1.1549250879176223
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.40",
+    "cable": "reference",
+    "action": "A0.12-D0.40",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 1.88205165134573,
+    "closest_time": 0.9669818845599791,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 0.9584679031843288,
+      "0.05": 0.9443635260585208,
+      "0.075": 0.9329670542852495
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.40",
+    "cable": "reference",
+    "action": "A0.12-D0.40",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 0.46326127505930526,
+    "closest_time": 1.1738452242528739,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 1.147763691221961,
+      "0.05": 0.9845198425512924,
+      "0.075": 0.9681341322230813
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.40",
+    "cable": "reference",
+    "action": "A0.12-D0.40",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 5.65817421481373,
+    "closest_time": 1.108,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": 1.0468466492805135
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.55",
+    "cable": "reference",
+    "action": "A0.12-D0.55",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 5.378488568506504,
+    "closest_time": 1.1,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": 1.0153932639546732
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.55",
+    "cable": "reference",
+    "action": "A0.12-D0.55",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 9.448364372097295,
+    "closest_time": 1.1420000000000001,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.12-D0.55",
+    "cable": "reference",
+    "action": "A0.12-D0.55",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 18.638580063510382,
+    "closest_time": 1.1420000000000001,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.25",
+    "cable": "reference",
+    "action": "A0.22-D0.25",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 1.7414308081223542,
+    "closest_time": 0.8663936052344849,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 0.8633684316909519,
+      "0.05": 0.8570871710364398,
+      "0.075": 0.8500375496190703
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.25",
+    "cable": "reference",
+    "action": "A0.22-D0.25",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 6.020989431885618,
+    "closest_time": 0.8954575296599768,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": 0.8853144478386683
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.25",
+    "cable": "reference",
+    "action": "A0.22-D0.25",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 1.0461122900951616,
+    "closest_time": 0.9110894512938206,
+    "hits": {
+      "0.025": true,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": 0.9054502425114288,
+      "0.05": 0.8996637505608962,
+      "0.075": 0.894697111367508
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.40",
+    "cable": "reference",
+    "action": "A0.22-D0.40",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 10.1193233286148,
+    "closest_time": 0.924689457259276,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.40",
+    "cable": "reference",
+    "action": "A0.22-D0.40",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 6.060137670760081,
+    "closest_time": 0.9537419303667143,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": 0.9416686456069087
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.40",
+    "cable": "reference",
+    "action": "A0.22-D0.40",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 2.6801994720486175,
+    "closest_time": 0.9836627405072769,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.969089448616696,
+      "0.075": 0.9605797906841597
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.55",
+    "cable": "reference",
+    "action": "A0.22-D0.55",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 10.207715918507937,
+    "closest_time": 0.9851092675814703,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.55",
+    "cable": "reference",
+    "action": "A0.22-D0.55",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 8.661037245929771,
+    "closest_time": 1.0352584876321305,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.22-D0.55",
+    "cable": "reference",
+    "action": "A0.22-D0.55",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 9.242351692073191,
+    "closest_time": 1.1106849728406842,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.25",
+    "cable": "reference",
+    "action": "A0.32-D0.25",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 22.41144636604042,
+    "closest_time": 1.0337594433089048,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.25",
+    "cable": "reference",
+    "action": "A0.32-D0.25",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 13.997153522532882,
+    "closest_time": 1.0282292903021584,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.25",
+    "cable": "reference",
+    "action": "A0.32-D0.25",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 5.453877108618248,
+    "closest_time": 1.044,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": 1.0100670663057767
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.40",
+    "cable": "reference",
+    "action": "A0.32-D0.40",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 3.644277355216051,
+    "closest_time": 0.9014865243582973,
+    "hits": {
+      "0.025": false,
+      "0.05": true,
+      "0.075": true
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": 0.893567698721956,
+      "0.075": 0.8857252906301013
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.40",
+    "cable": "reference",
+    "action": "A0.32-D0.40",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 9.915221403271467,
+    "closest_time": 0.9135344856201518,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.40",
+    "cable": "reference",
+    "action": "A0.32-D0.40",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 13.34085728597303,
+    "closest_time": 0.9666539911112692,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.55",
+    "cable": "reference",
+    "action": "A0.32-D0.55",
+    "perturbation": null,
+    "goal": 0,
+    "target": [
+      0.64,
+      -0.7
+    ],
+    "distance_cm": 12.163403949919774,
+    "closest_time": 0.9470425737180853,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.55",
+    "cable": "reference",
+    "action": "A0.32-D0.55",
+    "perturbation": null,
+    "goal": 1,
+    "target": [
+      0.72,
+      -0.67
+    ],
+    "distance_cm": 13.77146760673971,
+    "closest_time": 0.9794307226965779,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  },
+  {
+    "episode": "reference-A0.32-D0.55",
+    "cable": "reference",
+    "action": "A0.32-D0.55",
+    "perturbation": null,
+    "goal": 2,
+    "target": [
+      0.78,
+      -0.6
+    ],
+    "distance_cm": 16.761903126989992,
+    "closest_time": 1.0249604108081953,
+    "hits": {
+      "0.025": false,
+      "0.05": false,
+      "0.075": false
+    },
+    "first_entry": {
+      "0.025": null,
+      "0.05": null,
+      "0.075": null
+    }
+  }
+]

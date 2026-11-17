@@ -1,0 +1,878 @@
+{
+  "stage": "setup",
+  "plan": {
+    "stage": "setup",
+    "config": {
+      "dt": 0.002,
+      "links": 20,
+      "length": 0.85,
+      "diameter": 0.006,
+      "mass": 0.085,
+      "reference_stiffness": 0.0024,
+      "reference_damping": 8e-05,
+      "multipliers": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "width": 960,
+      "height": 720,
+      "fps": 60,
+      "horizon": 1.3,
+      "decision": 0.3,
+      "targets": [
+        [
+          0.64,
+          -0.7
+        ],
+        [
+          0.72,
+          -0.67
+        ],
+        [
+          0.78,
+          -0.6
+        ]
+      ],
+      "radii": [
+        0.025,
+        0.05,
+        0.075
+      ],
+      "seed": 18112026
+    },
+    "cases": [
+      {
+        "id": "reference-A0.12-D0.25",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.12-D0.25",
+          "A": 0.12,
+          "D": 0.25
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.12-D0.40",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.12-D0.40",
+          "A": 0.12,
+          "D": 0.4
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.12-D0.55",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.12-D0.55",
+          "A": 0.12,
+          "D": 0.55
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.22-D0.25",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.22-D0.25",
+          "A": 0.22,
+          "D": 0.25
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.22-D0.40",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.22-D0.40",
+          "A": 0.22,
+          "D": 0.4
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.22-D0.55",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.22-D0.55",
+          "A": 0.22,
+          "D": 0.55
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.32-D0.25",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.32-D0.25",
+          "A": 0.32,
+          "D": 0.25
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.32-D0.40",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.32-D0.40",
+          "A": 0.32,
+          "D": 0.4
+        },
+        "capture": "full"
+      },
+      {
+        "id": "reference-A0.32-D0.55",
+        "kind": "task",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "action": {
+          "id": "A0.32-D0.55",
+          "A": 0.32,
+          "D": 0.55
+        },
+        "capture": "full"
+      }
+    ]
+  },
+  "plan_hash": "9c01c09dbccb3addde2177501f4187e32c7bc8bdac041750e1224e81dc67d8bc",
+  "source": {
+    "sim.py": "3df9514217920c5b4360b83dda0b4fc85958d8b9d0bf861ad4a325c5d3a10d04",
+    "runner.py": "b07b862fe96ed5648b35ae42fd41bd166ac5c9366ce2369d77c8cb4411d0fc89",
+    "__init__.py": "b9d17493966d67436cc94aebf8cbb4ac2d21f8936d6f98fc388bea7fc5a6a806",
+    "judge.py": "b8a6959e4fa7a8739a6b39b13804a7b1f3486c58376ba98735d888270216e24b"
+  },
+  "source_hash": "9a9924496d32a53a3faa1b82ae77227e6a14b6cc0d41999364b1c2ed19d20ab5",
+  "commit": "9a3fecaeef97ca4e1293379c7a830ecea3e646a0",
+  "max_attempts": 9,
+  "episodes": [
+    {
+      "id": "reference-A0.12-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.12-D0.25",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.12-D0.25",
+            "A": 0.12,
+            "D": 0.25
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 2.045348083,
+        "max_tracking_error_m": 0.00022279583188339336,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.1157712211209798,
+            "closest_time": 0.8995232986807911,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.8931683541619042,
+              "0.05": 0.8864115659856845,
+              "0.075": 0.8804937526057139
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.1970161836268543,
+            "closest_time": 1.2274255871162192,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.2168867196618012,
+              "0.05": 1.2055966175502129,
+              "0.075": 1.1932839872676606
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 3.587580881989977,
+            "closest_time": 1.1919474478092742,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 1.17396578563431,
+              "0.075": 1.1549250879176223
+            }
+          }
+        ]
+      },
+      "manifest_hash": "196a6db0d2a069aae12d33c34c7c9e3f26a62f2c509ffa1bb7a654d47e4258fd"
+    },
+    {
+      "id": "reference-A0.12-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.12-D0.40",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.12-D0.40",
+            "A": 0.12,
+            "D": 0.4
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.612571875,
+        "max_tracking_error_m": 7.481788184504623e-05,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.88205165134573,
+            "closest_time": 0.9669818845599791,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9584679031843288,
+              "0.05": 0.9443635260585208,
+              "0.075": 0.9329670542852495
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 0.46326127505930526,
+            "closest_time": 1.1738452242528739,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 1.147763691221961,
+              "0.05": 0.9845198425512924,
+              "0.075": 0.9681341322230813
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 5.65817421481373,
+            "closest_time": 1.108,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0468466492805135
+            }
+          }
+        ]
+      },
+      "manifest_hash": "cdfe7dc0e2d981d1c9a437524654b4fe3ac461cf9f9712a69c8ba6590061faaf"
+    },
+    {
+      "id": "reference-A0.12-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.12-D0.55",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.12-D0.55",
+            "A": 0.12,
+            "D": 0.55
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.690084917,
+        "max_tracking_error_m": 5.039468431445801e-05,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 5.378488568506504,
+            "closest_time": 1.1,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0153932639546732
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 9.448364372097295,
+            "closest_time": 1.1420000000000001,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 18.638580063510382,
+            "closest_time": 1.1420000000000001,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "b0d8282f6f49ab7cda066dab7d65783b923f9975d5c797039f3be6baebd492f4"
+    },
+    {
+      "id": "reference-A0.22-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.22-D0.25",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.22-D0.25",
+            "A": 0.22,
+            "D": 0.25
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.6601521669999997,
+        "max_tracking_error_m": 0.00037482337554423095,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 1.7414308081223542,
+            "closest_time": 0.8663936052344849,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.8633684316909519,
+              "0.05": 0.8570871710364398,
+              "0.075": 0.8500375496190703
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 6.020989431885618,
+            "closest_time": 0.8954575296599768,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.8853144478386683
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 1.0461122900951616,
+            "closest_time": 0.9110894512938206,
+            "hits": {
+              "0.025": true,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": 0.9054502425114288,
+              "0.05": 0.8996637505608962,
+              "0.075": 0.894697111367508
+            }
+          }
+        ]
+      },
+      "manifest_hash": "f0ec0bcd11aa48d26989f98c441a7ef893e57c77b239ebbd64f3c12ed5fa6a8f"
+    },
+    {
+      "id": "reference-A0.22-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.22-D0.40",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.22-D0.40",
+            "A": 0.22,
+            "D": 0.4
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.6769033340000004,
+        "max_tracking_error_m": 0.0001287255647146046,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.1193233286148,
+            "closest_time": 0.924689457259276,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 6.060137670760081,
+            "closest_time": 0.9537419303667143,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 0.9416686456069087
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 2.6801994720486175,
+            "closest_time": 0.9836627405072769,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.969089448616696,
+              "0.075": 0.9605797906841597
+            }
+          }
+        ]
+      },
+      "manifest_hash": "3bc35e468e9f35d8e31f2b436b840e058a0d4656197a9f637faea3aa27927dfc"
+    },
+    {
+      "id": "reference-A0.22-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.22-D0.55",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.22-D0.55",
+            "A": 0.22,
+            "D": 0.55
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.7246577080000005,
+        "max_tracking_error_m": 6.975139671927533e-05,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 10.207715918507937,
+            "closest_time": 0.9851092675814703,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 8.661037245929771,
+            "closest_time": 1.0352584876321305,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 9.242351692073191,
+            "closest_time": 1.1106849728406842,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "88428c83eda3f4895c9c147e642353ddceac4de1d8233f19ba415984835e5048"
+    },
+    {
+      "id": "reference-A0.32-D0.25",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.32-D0.25",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.32-D0.25",
+            "A": 0.32,
+            "D": 0.25
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.603900041000001,
+        "max_tracking_error_m": 0.0005269658749342265,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 22.41144636604042,
+            "closest_time": 1.0337594433089048,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 13.997153522532882,
+            "closest_time": 1.0282292903021584,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 5.453877108618248,
+            "closest_time": 1.044,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": 1.0100670663057767
+            }
+          }
+        ]
+      },
+      "manifest_hash": "6db395b940add358e9481f8ab4bb89a35298575b4fc048e98ef90cab52d042d5"
+    },
+    {
+      "id": "reference-A0.32-D0.40",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.32-D0.40",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.32-D0.40",
+            "A": 0.32,
+            "D": 0.4
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.6117613750000004,
+        "max_tracking_error_m": 0.00018719970912611794,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 3.644277355216051,
+            "closest_time": 0.9014865243582973,
+            "hits": {
+              "0.025": false,
+              "0.05": true,
+              "0.075": true
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": 0.893567698721956,
+              "0.075": 0.8857252906301013
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 9.915221403271467,
+            "closest_time": 0.9135344856201518,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 13.34085728597303,
+            "closest_time": 0.9666539911112692,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "48a30d96d558631389aa1f32d3e4f970c148061af233c0189313613f43c5168c"
+    },
+    {
+      "id": "reference-A0.32-D0.55",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "reference-A0.32-D0.55",
+          "kind": "task",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "action": {
+            "id": "A0.32-D0.55",
+            "A": 0.32,
+            "D": 0.55
+          },
+          "capture": "full"
+        },
+        "valid": true,
+        "wall_seconds": 1.654791125000001,
+        "max_tracking_error_m": 0.00010019025071617005,
+        "prefix_hash": "98902f00c7d22fb7356201950759517ef6f53faf4ca725615fa711cc958a22da",
+        "goals": [
+          {
+            "target": [
+              0.64,
+              -0.7
+            ],
+            "distance_cm": 12.163403949919774,
+            "closest_time": 0.9470425737180853,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.72,
+              -0.67
+            ],
+            "distance_cm": 13.77146760673971,
+            "closest_time": 0.9794307226965779,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          },
+          {
+            "target": [
+              0.78,
+              -0.6
+            ],
+            "distance_cm": 16.761903126989992,
+            "closest_time": 1.0249604108081953,
+            "hits": {
+              "0.025": false,
+              "0.05": false,
+              "0.075": false
+            },
+            "first_entry": {
+              "0.025": null,
+              "0.05": null,
+              "0.075": null
+            }
+          }
+        ]
+      },
+      "manifest_hash": "0f1d794053348a035fd8d34364d3a6d6e4c220c48e6a0431b86f499a4a267df6"
+    }
+  ]
+}

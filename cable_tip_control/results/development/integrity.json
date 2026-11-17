@@ -1,0 +1,7 @@
+{
+  "common_state_prefix_groups": 27,
+  "identical_rgb_prefix_groups": 9,
+  "all_pass": true,
+  "minimum_opening_tip_to_goal_m": 0.6318350197180975,
+  "max_tracking_error_m": 0.0005477331228320725
+}

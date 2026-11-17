@@ -1,0 +1,754 @@
+{
+  "stage": "probes",
+  "plan": {
+    "stage": "probes",
+    "config": {
+      "dt": 0.002,
+      "links": 20,
+      "length": 0.85,
+      "diameter": 0.006,
+      "mass": 0.085,
+      "reference_stiffness": 0.0024,
+      "reference_damping": 8e-05,
+      "multipliers": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "width": 960,
+      "height": 720,
+      "fps": 60,
+      "horizon": 1.3,
+      "decision": 0.3,
+      "targets": [
+        [
+          0.64,
+          -0.7
+        ],
+        [
+          0.72,
+          -0.67
+        ],
+        [
+          0.78,
+          -0.6
+        ]
+      ],
+      "radii": [
+        0.025,
+        0.05,
+        0.075
+      ],
+      "seed": 18112026
+    },
+    "cables": [
+      {
+        "id": "k0-d0",
+        "stiffness": 0.0012,
+        "damping": 4e-05
+      },
+      {
+        "id": "k0-d1",
+        "stiffness": 0.0012,
+        "damping": 8e-05
+      },
+      {
+        "id": "k0-d2",
+        "stiffness": 0.0012,
+        "damping": 0.00016
+      },
+      {
+        "id": "k1-d0",
+        "stiffness": 0.0024,
+        "damping": 4e-05
+      },
+      {
+        "id": "k1-d1",
+        "stiffness": 0.0024,
+        "damping": 8e-05
+      },
+      {
+        "id": "k1-d2",
+        "stiffness": 0.0024,
+        "damping": 0.00016
+      },
+      {
+        "id": "k2-d0",
+        "stiffness": 0.0048,
+        "damping": 4e-05
+      },
+      {
+        "id": "k2-d1",
+        "stiffness": 0.0048,
+        "damping": 8e-05
+      },
+      {
+        "id": "k2-d2",
+        "stiffness": 0.0048,
+        "damping": 0.00016
+      }
+    ],
+    "cases": [
+      {
+        "id": "k0-d0-probe",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05113502793325612,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k0-d0-decay",
+        "stiffness": 0.0012,
+        "damping": 4e-05,
+        "cable_id": "k0-d0",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k0-d1-probe",
+        "stiffness": 0.0012,
+        "damping": 8e-05,
+        "cable_id": "k0-d1",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.022981679207396334,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k0-d1-decay",
+        "stiffness": 0.0012,
+        "damping": 8e-05,
+        "cable_id": "k0-d1",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k0-d2-probe",
+        "stiffness": 0.0012,
+        "damping": 0.00016,
+        "cable_id": "k0-d2",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.030909711639713393,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k0-d2-decay",
+        "stiffness": 0.0012,
+        "damping": 0.00016,
+        "cable_id": "k0-d2",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d0-probe",
+        "stiffness": 0.0024,
+        "damping": 4e-05,
+        "cable_id": "k1-d0",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": -0.021584813995491395,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d0-decay",
+        "stiffness": 0.0024,
+        "damping": 4e-05,
+        "cable_id": "k1-d0",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d1-probe",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.03829813503684231,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d1-decay",
+        "stiffness": 0.0024,
+        "damping": 8e-05,
+        "cable_id": "k1-d1",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d2-probe",
+        "stiffness": 0.0024,
+        "damping": 0.00016,
+        "cable_id": "k1-d2",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": -0.03289530829911843,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k1-d2-decay",
+        "stiffness": 0.0024,
+        "damping": 0.00016,
+        "cable_id": "k1-d2",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d0-probe",
+        "stiffness": 0.0048,
+        "damping": 4e-05,
+        "cable_id": "k2-d0",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.029375133833841348,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d0-decay",
+        "stiffness": 0.0048,
+        "damping": 4e-05,
+        "cable_id": "k2-d0",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d1-probe",
+        "stiffness": 0.0048,
+        "damping": 8e-05,
+        "cable_id": "k2-d1",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": -0.020987687478572818,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d1-decay",
+        "stiffness": 0.0048,
+        "damping": 8e-05,
+        "cable_id": "k2-d1",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d2-probe",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "probe",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.026840925968617056,
+          "speed_gain": 1
+        }
+      },
+      {
+        "id": "k2-d2-decay",
+        "stiffness": 0.0048,
+        "damping": 0.00016,
+        "cable_id": "k2-d2",
+        "kind": "decay",
+        "capture": "full",
+        "perturbation": {
+          "angle": 0.05235987755982988,
+          "speed_gain": 1
+        }
+      }
+    ]
+  },
+  "plan_hash": "3593fea4c750a7125039eb405266d2f9582767973fa7ea274a6d7aa6d4c4e3f8",
+  "source": {
+    "sim.py": "3df9514217920c5b4360b83dda0b4fc85958d8b9d0bf861ad4a325c5d3a10d04",
+    "runner.py": "b07b862fe96ed5648b35ae42fd41bd166ac5c9366ce2369d77c8cb4411d0fc89",
+    "__init__.py": "b9d17493966d67436cc94aebf8cbb4ac2d21f8936d6f98fc388bea7fc5a6a806",
+    "judge.py": "b8a6959e4fa7a8739a6b39b13804a7b1f3486c58376ba98735d888270216e24b"
+  },
+  "source_hash": "9a9924496d32a53a3faa1b82ae77227e6a14b6cc0d41999364b1c2ed19d20ab5",
+  "commit": "9a3fecaeef97ca4e1293379c7a830ecea3e646a0",
+  "max_attempts": 18,
+  "episodes": [
+    {
+      "id": "k0-d0-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d0-probe",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05113502793325612,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.8333747079999998,
+        "max_tracking_error_m": 0.00018629507042664667,
+        "prefix_hash": "40793302253bb8f4dcecb014b86ba939930f484cc80e6b9d07bbed75db192234",
+        "goals": null
+      },
+      "manifest_hash": "bba710ff2ba5c328bbff33b543ea41397f846cc7fd8bcca2f819a5d1c3ec2d73"
+    },
+    {
+      "id": "k0-d0-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d0-decay",
+          "stiffness": 0.0012,
+          "damping": 4e-05,
+          "cable_id": "k0-d0",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.471426042,
+        "max_tracking_error_m": 2.0832084420225693e-06,
+        "prefix_hash": "ee14238d8c2ef8228891769c9ce1b3e93e6fe46b65e6000b9b25b4c1ecd95ea4",
+        "goals": null
+      },
+      "manifest_hash": "b5bc30bc58ceb5c18a918368ad33e9a90d7298ed0eb80c0173b1395686bbb319"
+    },
+    {
+      "id": "k0-d1-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d1-probe",
+          "stiffness": 0.0012,
+          "damping": 8e-05,
+          "cable_id": "k0-d1",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.022981679207396334,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.5784308750000005,
+        "max_tracking_error_m": 0.00018639792656702237,
+        "prefix_hash": "7240dadcc02ecf8709063df8ede863fcd65d54fff74ad98958185061ee611899",
+        "goals": null
+      },
+      "manifest_hash": "2712d576d5779333a306750e6b53ba798e622f12dd754eb9eb3973e837ed8ac2"
+    },
+    {
+      "id": "k0-d1-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d1-decay",
+          "stiffness": 0.0012,
+          "damping": 8e-05,
+          "cable_id": "k0-d1",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.410480915999999,
+        "max_tracking_error_m": 2.074140822268687e-06,
+        "prefix_hash": "52f626977fee6f28971bfa913d5e19eb31a5f5f530e84b7b1b28e13b40a2b3ce",
+        "goals": null
+      },
+      "manifest_hash": "9eab8af7995ea843cdc13e06effeabbb7b97272b1cd006799dff112f6c5104ac"
+    },
+    {
+      "id": "k0-d2-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d2-probe",
+          "stiffness": 0.0012,
+          "damping": 0.00016,
+          "cable_id": "k0-d2",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.030909711639713393,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.6167937499999994,
+        "max_tracking_error_m": 0.00018638531521627394,
+        "prefix_hash": "356a28b90171d97ccbf465e0ad04bdb86efc9bebcdde2db0900f3d4fcad6885c",
+        "goals": null
+      },
+      "manifest_hash": "35cd1d2a9c4bb5c31e2f004b5f281f27699df9df86390464ce7ed0769d06ec54"
+    },
+    {
+      "id": "k0-d2-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k0-d2-decay",
+          "stiffness": 0.0012,
+          "damping": 0.00016,
+          "cable_id": "k0-d2",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.6198198329999993,
+        "max_tracking_error_m": 2.059866201529474e-06,
+        "prefix_hash": "6cb95ee9868f4140dd93f62496186491d5d12a3a9e97befbf34d82e7b2e7b833",
+        "goals": null
+      },
+      "manifest_hash": "826f04189e904a38367600b0542a87af6d972cdef28d2dd8d56c1c3a91684bd7"
+    },
+    {
+      "id": "k1-d0-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d0-probe",
+          "stiffness": 0.0024,
+          "damping": 4e-05,
+          "cable_id": "k1-d0",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": -0.021584813995491395,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.9596399999999985,
+        "max_tracking_error_m": 0.00018662776497900546,
+        "prefix_hash": "d538fe32891ab4f6be4d21829c27668aaf9192c12e81b2543f11ddcb39a39efd",
+        "goals": null
+      },
+      "manifest_hash": "bb9cc428582013ae8b054418fec710f4c9505dbd95acef4bd5ca06723d55a505"
+    },
+    {
+      "id": "k1-d0-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d0-decay",
+          "stiffness": 0.0024,
+          "damping": 4e-05,
+          "cable_id": "k1-d0",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.4454652910000014,
+        "max_tracking_error_m": 2.12541617004684e-06,
+        "prefix_hash": "b4f9969a2e443ace2acb95803e1d200686318ac0a9ca2ec351f4de8c56e00b1c",
+        "goals": null
+      },
+      "manifest_hash": "084ced9f97aaf9ce234a2935b145929960a4767f3c74ac7a01ac02b987d94749"
+    },
+    {
+      "id": "k1-d1-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d1-probe",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.03829813503684231,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.5344262499999992,
+        "max_tracking_error_m": 0.00018640098972444452,
+        "prefix_hash": "e6a5f996d57e1ef0dcae7d9adb9105db43480fd73d2cf606234ade76891fdeee",
+        "goals": null
+      },
+      "manifest_hash": "99a0000a749c83f76c7e49e5661b96b92f9cdfef15556225a2fd3b9f188a15a6"
+    },
+    {
+      "id": "k1-d1-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d1-decay",
+          "stiffness": 0.0024,
+          "damping": 8e-05,
+          "cable_id": "k1-d1",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.5262168749999994,
+        "max_tracking_error_m": 2.1147995954562606e-06,
+        "prefix_hash": "08d621419d519de45535cf91f4ef7bf2927b626e4a8d1bdf8addde110b6d63c5",
+        "goals": null
+      },
+      "manifest_hash": "a2b92b204f1be96135dd21aa5b9066376a8dfed8e72677fa8080bbcf0192cb02"
+    },
+    {
+      "id": "k1-d2-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d2-probe",
+          "stiffness": 0.0024,
+          "damping": 0.00016,
+          "cable_id": "k1-d2",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": -0.03289530829911843,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.5801060420000006,
+        "max_tracking_error_m": 0.00018669260746249916,
+        "prefix_hash": "bacea4e5b282e6f45c0a81fe6c876844b11c3138e1a0b7a70d727586d1d46ecd",
+        "goals": null
+      },
+      "manifest_hash": "828d3d0b7209d1c2f5270169d351a5a850a5153ff8ef823697b2d9600704affd"
+    },
+    {
+      "id": "k1-d2-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k1-d2-decay",
+          "stiffness": 0.0024,
+          "damping": 0.00016,
+          "cable_id": "k1-d2",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.6028126249999985,
+        "max_tracking_error_m": 2.097433140224935e-06,
+        "prefix_hash": "3c772cc53955831cff075e83c48efc8af3d447464dda25db152168de0891206b",
+        "goals": null
+      },
+      "manifest_hash": "1ec87bda161d4c9f0c3e0c30711a65aae31675eae245e6c081ce34fde9bd9e62"
+    },
+    {
+      "id": "k2-d0-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d0-probe",
+          "stiffness": 0.0048,
+          "damping": 4e-05,
+          "cable_id": "k2-d0",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.029375133833841348,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.5618578750000012,
+        "max_tracking_error_m": 0.00018654408515673265,
+        "prefix_hash": "3b1f22a51d7c7189375b2d16bbef55094eef7017d7f8c2885f7745611ed9da5f",
+        "goals": null
+      },
+      "manifest_hash": "aa782d6506e8d5e8a5a219ae8ec6a60d5777a2622b81eca9cf427ba2323e6b24"
+    },
+    {
+      "id": "k2-d0-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d0-decay",
+          "stiffness": 0.0048,
+          "damping": 4e-05,
+          "cable_id": "k2-d0",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.5049289169999973,
+        "max_tracking_error_m": 2.2138659763892933e-06,
+        "prefix_hash": "503806f6ccb484efb076f16b6083e9ef80dd21d6b7eaf8fa4a5d639ff7151387",
+        "goals": null
+      },
+      "manifest_hash": "85f45677d70ca274d534dbdded9f466f259f44a54566ac9797e02991de079f59"
+    },
+    {
+      "id": "k2-d1-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d1-probe",
+          "stiffness": 0.0048,
+          "damping": 8e-05,
+          "cable_id": "k2-d1",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": -0.020987687478572818,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.6324797080000018,
+        "max_tracking_error_m": 0.0001867341628409777,
+        "prefix_hash": "d11bb55221b74b1c5369fc2073a9197301d7ec9fcf5f8dd6845127c7d5796eae",
+        "goals": null
+      },
+      "manifest_hash": "b3b6b511d99fc0142179a4e9bb1617408f70c92d92684453d3333fdd38db00f3"
+    },
+    {
+      "id": "k2-d1-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d1-decay",
+          "stiffness": 0.0048,
+          "damping": 8e-05,
+          "cable_id": "k2-d1",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.383110291999998,
+        "max_tracking_error_m": 2.1964793979299276e-06,
+        "prefix_hash": "3fbe40917149967a52299256301168355d84228e23535e98d8d6235681d016e2",
+        "goals": null
+      },
+      "manifest_hash": "80693af416a0d10a019eb04e5bfe4ac647a01e145e51becbcf13c3a021369330"
+    },
+    {
+      "id": "k2-d2-probe",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d2-probe",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "probe",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.026840925968617056,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 1.6000822920000033,
+        "max_tracking_error_m": 0.00018656821423430892,
+        "prefix_hash": "1f8a06d1257b155e65795d1b7180f83643f96139bc46fdbba25d267d11ba7495",
+        "goals": null
+      },
+      "manifest_hash": "1b3e8756d4ffd72fb85d7f5fa54fac9b81600a0d68229c946ff9248aae975b85"
+    },
+    {
+      "id": "k2-d2-decay",
+      "state": "complete",
+      "result": {
+        "case": {
+          "id": "k2-d2-decay",
+          "stiffness": 0.0048,
+          "damping": 0.00016,
+          "cable_id": "k2-d2",
+          "kind": "decay",
+          "capture": "full",
+          "perturbation": {
+            "angle": 0.05235987755982988,
+            "speed_gain": 1
+          }
+        },
+        "valid": true,
+        "wall_seconds": 2.625866541999997,
+        "max_tracking_error_m": 2.169447327374633e-06,
+        "prefix_hash": "ddf75cf1a32ed66f43fca2aa7468937b0ad86e30c9f50fad4b968722148fed31",
+        "goals": null
+      },
+      "manifest_hash": "40804ca4230f6e7195eb0cac4f8922e560fadc3faf8e9bbdb0b7f5fa664f089c"
+    }
+  ]
+}

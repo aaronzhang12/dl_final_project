@@ -1,0 +1,4042 @@
+{
+  "stage": "confirmation",
+  "config": {
+    "dt": 0.002,
+    "links": 20,
+    "length": 0.85,
+    "diameter": 0.006,
+    "mass": 0.085,
+    "reference_stiffness": 0.0024,
+    "reference_damping": 8e-05,
+    "multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "width": 960,
+    "height": 720,
+    "fps": 60,
+    "horizon": 1.3,
+    "decision": 0.3,
+    "targets": [
+      [
+        0.64,
+        -0.7
+      ],
+      [
+        0.72,
+        -0.67
+      ],
+      [
+        0.78,
+        -0.6
+      ]
+    ],
+    "radii": [
+      0.025,
+      0.05,
+      0.075
+    ],
+    "seed": 18112026
+  },
+  "cases": [
+    {
+      "id": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-0",
+        "angle": 0.01635234852328065,
+        "speed_gain": 1.0056750262903613
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-0",
+        "angle": 0.01635234852328065,
+        "speed_gain": 1.0056750262903613
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-0",
+        "angle": 0.01635234852328065,
+        "speed_gain": 1.0056750262903613
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-1",
+        "angle": -0.04685662112536308,
+        "speed_gain": 0.9903848969671264
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-1",
+        "angle": -0.04685662112536308,
+        "speed_gain": 0.9903848969671264
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-1",
+        "angle": -0.04685662112536308,
+        "speed_gain": 0.9903848969671264
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-2",
+        "angle": 0.01831063256993056,
+        "speed_gain": 0.985413082315441
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-2",
+        "angle": 0.01831063256993056,
+        "speed_gain": 0.985413082315441
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-confirmation-k0-d0-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d0-2",
+        "angle": 0.01831063256993056,
+        "speed_gain": 0.985413082315441
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-0",
+        "angle": 0.01345176385817657,
+        "speed_gain": 0.9979164841893635
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-0",
+        "angle": 0.01345176385817657,
+        "speed_gain": 0.9979164841893635
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-0",
+        "angle": 0.01345176385817657,
+        "speed_gain": 0.9979164841893635
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-1",
+        "angle": -0.018171493168342406,
+        "speed_gain": 1.0156803853976495
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-1",
+        "angle": -0.018171493168342406,
+        "speed_gain": 1.0156803853976495
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-1",
+        "angle": -0.018171493168342406,
+        "speed_gain": 1.0156803853976495
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-2",
+        "angle": 0.0009643628624914358,
+        "speed_gain": 0.9931232820465906
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-2",
+        "angle": 0.0009643628624914358,
+        "speed_gain": 0.9931232820465906
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-confirmation-k0-d1-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d1-2",
+        "angle": 0.0009643628624914358,
+        "speed_gain": 0.9931232820465906
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-0",
+        "angle": 0.03310937212907331,
+        "speed_gain": 1.0109747730249834
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-0",
+        "angle": 0.03310937212907331,
+        "speed_gain": 1.0109747730249834
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-0",
+        "angle": 0.03310937212907331,
+        "speed_gain": 1.0109747730249834
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-1",
+        "angle": -0.014519094132977889,
+        "speed_gain": 1.000006251895329
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-1",
+        "angle": -0.014519094132977889,
+        "speed_gain": 1.000006251895329
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-1",
+        "angle": -0.014519094132977889,
+        "speed_gain": 1.000006251895329
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-2",
+        "angle": 0.048867577908221486,
+        "speed_gain": 0.9836425720664446
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-2",
+        "angle": 0.048867577908221486,
+        "speed_gain": 0.9836425720664446
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-confirmation-k0-d2-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k0-d2-2",
+        "angle": 0.048867577908221486,
+        "speed_gain": 0.9836425720664446
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-0",
+        "angle": 0.05073022852145773,
+        "speed_gain": 0.9918220915802617
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-0",
+        "angle": 0.05073022852145773,
+        "speed_gain": 0.9918220915802617
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-1",
+        "angle": -0.009361716167267407,
+        "speed_gain": 0.994500722383092
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-1",
+        "angle": -0.009361716167267407,
+        "speed_gain": 0.994500722383092
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-2",
+        "angle": -0.021901343133140704,
+        "speed_gain": 1.008631904645512
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-confirmation-k1-d0-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d0-2",
+        "angle": -0.021901343133140704,
+        "speed_gain": 1.008631904645512
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-0",
+        "angle": -0.0464699155607946,
+        "speed_gain": 0.982237371987231
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-0",
+        "angle": -0.0464699155607946,
+        "speed_gain": 0.982237371987231
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-1",
+        "angle": -0.015847816020538703,
+        "speed_gain": 0.9908490047255039
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-1",
+        "angle": -0.015847816020538703,
+        "speed_gain": 0.9908490047255039
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-2",
+        "angle": 0.022548974946580945,
+        "speed_gain": 0.9906780367611006
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d1-2",
+        "angle": 0.022548974946580945,
+        "speed_gain": 0.9906780367611006
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-0",
+        "angle": 0.011615511221379778,
+        "speed_gain": 0.9802446688790766
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-0",
+        "angle": 0.011615511221379778,
+        "speed_gain": 0.9802446688790766
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-1",
+        "angle": 0.041235838699431294,
+        "speed_gain": 1.0023643173628987
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-1",
+        "angle": 0.041235838699431294,
+        "speed_gain": 1.0023643173628987
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-2",
+        "angle": 0.007932376206353842,
+        "speed_gain": 0.9895341489853614
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-confirmation-k1-d2-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k1-d2-2",
+        "angle": 0.007932376206353842,
+        "speed_gain": 0.9895341489853614
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-0",
+        "angle": 0.006513342888896087,
+        "speed_gain": 0.9944739733302702
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-0-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-0",
+        "angle": 0.006513342888896087,
+        "speed_gain": 0.9944739733302702
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-0",
+        "angle": 0.006513342888896087,
+        "speed_gain": 0.9944739733302702
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-1",
+        "angle": -0.0478875046800116,
+        "speed_gain": 0.9885237166095422
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-1-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-1",
+        "angle": -0.0478875046800116,
+        "speed_gain": 0.9885237166095422
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-1",
+        "angle": -0.0478875046800116,
+        "speed_gain": 0.9885237166095422
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-2",
+        "angle": -0.009789107862396756,
+        "speed_gain": 1.0188715459758633
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-2-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-2",
+        "angle": -0.009789107862396756,
+        "speed_gain": 1.0188715459758633
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-confirmation-k2-d0-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d0-2",
+        "angle": -0.009789107862396756,
+        "speed_gain": 1.0188715459758633
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-0",
+        "angle": 0.012667676626163311,
+        "speed_gain": 1.0075629404359554
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-0",
+        "angle": 0.012667676626163311,
+        "speed_gain": 1.0075629404359554
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-1",
+        "angle": 0.004818222086598517,
+        "speed_gain": 1.0021603058773592
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-1",
+        "angle": 0.004818222086598517,
+        "speed_gain": 1.0021603058773592
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-2",
+        "angle": -0.05231120296896709,
+        "speed_gain": 1.019863879056514
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-confirmation-k2-d1-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d1-2",
+        "angle": -0.05231120296896709,
+        "speed_gain": 1.019863879056514
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-0",
+        "angle": -0.03079687304401286,
+        "speed_gain": 0.9860234696258748
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-0-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-0",
+        "angle": -0.03079687304401286,
+        "speed_gain": 0.9860234696258748
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-0",
+        "angle": -0.03079687304401286,
+        "speed_gain": 0.9860234696258748
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-1",
+        "angle": 0.01251283209848384,
+        "speed_gain": 1.0025381653725047
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-1-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-1",
+        "angle": 0.01251283209848384,
+        "speed_gain": 1.0025381653725047
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-1",
+        "angle": 0.01251283209848384,
+        "speed_gain": 1.0025381653725047
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-2",
+        "angle": -0.010955805618835128,
+        "speed_gain": 1.0118693705122277
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-2-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-2",
+        "angle": -0.010955805618835128,
+        "speed_gain": 1.0118693705122277
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-confirmation-k2-d2-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "confirmation-k2-d2-2",
+        "angle": -0.010955805618835128,
+        "speed_gain": 1.0118693705122277
+      },
+      "capture": "none"
+    }
+  ],
+  "assignments": [
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d0-confirmation-k0-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d1-confirmation-k0-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k0-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k0-d2-confirmation-k0-d2-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d0-confirmation-k1-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d1-confirmation-k1-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k1-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k1-d2-confirmation-k1-d2-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d0",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d0-confirmation-k2-d0-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d1",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d1-confirmation-k2-d1-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 0,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-0-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 1,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-1-A0.22-D0.25"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 0,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 1,
+      "action": "A0.12-D0.40",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.12-D0.40"
+    },
+    {
+      "strategy": "shared",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.22-D0.25"
+    },
+    {
+      "strategy": "configuration_aware",
+      "cable": "k2-d2",
+      "repeat": 2,
+      "goal": 2,
+      "action": "A0.22-D0.25",
+      "episode": "k2-d2-confirmation-k2-d2-2-A0.22-D0.25"
+    }
+  ],
+  "selection": {
+    "shared": [
+      "A0.12-D0.25",
+      "A0.12-D0.25",
+      "A0.22-D0.25"
+    ],
+    "oracle": {
+      "k0-d0": [
+        "A0.12-D0.40",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k0-d1": [
+        "A0.22-D0.25",
+        "A0.12-D0.40",
+        "A0.22-D0.25"
+      ],
+      "k0-d2": [
+        "A0.12-D0.25",
+        "A0.12-D0.40",
+        "A0.22-D0.25"
+      ],
+      "k1-d0": [
+        "A0.12-D0.25",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k1-d1": [
+        "A0.22-D0.25",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k1-d2": [
+        "A0.12-D0.25",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k2-d0": [
+        "A0.12-D0.40",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k2-d1": [
+        "A0.12-D0.25",
+        "A0.12-D0.25",
+        "A0.22-D0.25"
+      ],
+      "k2-d2": [
+        "A0.12-D0.40",
+        "A0.12-D0.40",
+        "A0.22-D0.25"
+      ]
+    },
+    "development_distances_cm": [
+      [
+        [
+          [
+            3.000785744979215,
+            0.14512124850425814,
+            4.124448152337394
+          ],
+          [
+            1.231988203625201,
+            0.45123283902970146,
+            4.856427525969453
+          ],
+          [
+            2.8790799076658575,
+            0.10919418721810098,
+            4.177137215742633
+          ]
+        ],
+        [
+          [
+            0.9815816444873489,
+            0.5442616331581696,
+            5.295579785016746
+          ],
+          [
+            1.9357672389445424,
+            0.24995228089652077,
+            5.293887546395536
+          ],
+          [
+            1.0425734750094136,
+            0.5250367053716647,
+            5.322378111125237
+          ]
+        ],
+        [
+          [
+            5.2629290720795385,
+            8.955275342810761,
+            18.129622700181855
+          ],
+          [
+            5.370284152109563,
+            9.470419698058969,
+            18.659437795135897
+          ],
+          [
+            5.285730302355372,
+            9.106839624267474,
+            18.28516834294522
+          ]
+        ],
+        [
+          [
+            4.426971034034585,
+            2.2274271732345277,
+            1.9386993735781872
+          ],
+          [
+            4.77780830762776,
+            3.0293862919913104,
+            0.39093615916378116
+          ],
+          [
+            4.107426709922506,
+            3.616271257979834,
+            0.47642854916595384
+          ]
+        ],
+        [
+          [
+            9.843865031635257,
+            4.809718369469575,
+            0.7893683268144989
+          ],
+          [
+            9.979630766804044,
+            6.121902537284423,
+            2.238811654122916
+          ],
+          [
+            9.873632677320575,
+            4.909836515278339,
+            0.9626761726770086
+          ]
+        ],
+        [
+          [
+            10.023205717430752,
+            8.37409237223841,
+            8.836592437870706
+          ],
+          [
+            10.208011645906486,
+            8.704188532118238,
+            9.240407440831335
+          ],
+          [
+            10.060262625213294,
+            8.404956517970232,
+            8.945685864858135
+          ]
+        ],
+        [
+          [
+            23.811689049745063,
+            15.332606268545506,
+            6.907174287119612
+          ],
+          [
+            26.575892339792695,
+            18.032037076052745,
+            10.666818898870718
+          ],
+          [
+            24.498085469135734,
+            16.022117192838817,
+            7.610759328781125
+          ]
+        ],
+        [
+          [
+            2.317649780560222,
+            8.720451028241987,
+            11.548437199177258
+          ],
+          [
+            2.0196853568226536,
+            8.118881835173276,
+            12.99889123786047
+          ],
+          [
+            2.577198198350165,
+            8.968197599295367,
+            11.707268512527255
+          ]
+        ],
+        [
+          [
+            11.989321509214939,
+            13.637370658010587,
+            16.27520195489201
+          ],
+          [
+            11.897073070918934,
+            13.654419604657717,
+            16.842126578146917
+          ],
+          [
+            12.112319711297724,
+            13.703996375401662,
+            16.332718193029702
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1.0670017977552653,
+            0.9125891922182623,
+            5.350154346162013
+          ],
+          [
+            2.4992342743378453,
+            0.10954879685911852,
+            4.253709639029279
+          ],
+          [
+            1.1616889004819273,
+            0.29453906758107434,
+            4.7087963095786485
+          ]
+        ],
+        [
+          [
+            3.0038921117526867,
+            0.04494752611683626,
+            5.298019828914346
+          ],
+          [
+            1.0946361841398027,
+            0.5450218845494086,
+            5.438489435980192
+          ],
+          [
+            1.82802728681604,
+            0.2972372577525943,
+            5.460734283441866
+          ]
+        ],
+        [
+          [
+            5.441034038737747,
+            9.841551095964029,
+            19.041604176194014
+          ],
+          [
+            5.245475928931801,
+            9.040752138564939,
+            18.21962928325137
+          ],
+          [
+            5.338847493469734,
+            9.456159307093799,
+            18.646586835547698
+          ]
+        ],
+        [
+          [
+            0.6306989008145139,
+            6.907558174117355,
+            0.9338866917836052
+          ],
+          [
+            1.4237120429285357,
+            5.135175862163285,
+            2.4531720762800426
+          ],
+          [
+            0.9071215597246715,
+            6.180050925194803,
+            1.2871828409691488
+          ]
+        ],
+        [
+          [
+            9.864929509718484,
+            7.580013745944307,
+            4.211015818692959
+          ],
+          [
+            9.844603203845367,
+            5.045137729571254,
+            1.3133168424562964
+          ],
+          [
+            10.068383105196439,
+            6.04072069288626,
+            2.4236542487662716
+          ]
+        ],
+        [
+          [
+            10.392117878287198,
+            9.02465265139328,
+            9.593848924692974
+          ],
+          [
+            10.05546267693059,
+            8.38068052447826,
+            8.941950703925135
+          ],
+          [
+            10.207239996359839,
+            8.644794906701488,
+            9.25733170447415
+          ]
+        ],
+        [
+          [
+            24.400759744205274,
+            15.95968283987271,
+            7.427118387020077
+          ],
+          [
+            8.34403097603019,
+            7.885856556884306,
+            0.3918016618433425
+          ],
+          [
+            20.3750271803251,
+            11.93828397952272,
+            3.4752027023093475
+          ]
+        ],
+        [
+          [
+            2.623825542092445,
+            8.385203179029837,
+            15.037271616114381
+          ],
+          [
+            3.6367057823628395,
+            10.01016832894173,
+            12.011890729475843
+          ],
+          [
+            3.381677482663703,
+            9.531914556559274,
+            13.140492364267592
+          ]
+        ],
+        [
+          [
+            11.90179629339521,
+            13.6809060767277,
+            17.341727236495803
+          ],
+          [
+            12.210236541310818,
+            13.72241470211667,
+            16.31182688723752
+          ],
+          [
+            12.149803897425585,
+            13.759642654323075,
+            16.757151368887286
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1.1617016171804015,
+            0.5848134307691887,
+            4.877394378535487
+          ],
+          [
+            1.7503533361822352,
+            0.12286697226615209,
+            4.289603546777709
+          ],
+          [
+            0.7728203718809042,
+            0.5187650535486121,
+            4.845669504703957
+          ]
+        ],
+        [
+          [
+            2.9563144110986155,
+            0.12575931806678048,
+            5.37447056653783
+          ],
+          [
+            1.3308436404412398,
+            0.5253814797644403,
+            5.69127160632772
+          ],
+          [
+            2.738900839013735,
+            0.12508082820119396,
+            5.53691375921255
+          ]
+        ],
+        [
+          [
+            5.373100241062985,
+            9.49424624847893,
+            18.68782827525925
+          ],
+          [
+            5.220103805286981,
+            9.102455168356949,
+            18.28520551579088
+          ],
+          [
+            5.372337290593112,
+            9.600064853186465,
+            18.796137193323638
+          ]
+        ],
+        [
+          [
+            4.054594184025972,
+            7.44944082726005,
+            0.9288478396438766
+          ],
+          [
+            6.19631791977401,
+            4.760544867807524,
+            2.0491328709624845
+          ],
+          [
+            4.4378622522184985,
+            7.066622146200357,
+            0.5163147258696918
+          ]
+        ],
+        [
+          [
+            10.050353323884407,
+            7.55178739885336,
+            4.55502120507436
+          ],
+          [
+            9.854539247194586,
+            5.441772958005018,
+            2.1395831495623128
+          ],
+          [
+            10.11696093166806,
+            7.2793865294691615,
+            4.244957416974419
+          ]
+        ],
+        [
+          [
+            10.358839412526484,
+            8.993264494962396,
+            9.591212226831262
+          ],
+          [
+            10.090506394663896,
+            8.411114105266096,
+            9.078600549939395
+          ],
+          [
+            10.34939176058837,
+            8.920570170071725,
+            9.558500012346942
+          ]
+        ],
+        [
+          [
+            22.29664823224834,
+            13.759723503331223,
+            6.274943090613832
+          ],
+          [
+            11.823370225647444,
+            3.86653027456126,
+            4.7443806801903765
+          ],
+          [
+            23.327413700113954,
+            14.807883466533145,
+            6.580212279091348
+          ]
+        ],
+        [
+          [
+            3.9177581980196328,
+            9.590090728166714,
+            15.341482784087104
+          ],
+          [
+            5.154765768617575,
+            11.250318352714066,
+            12.79844972803714
+          ],
+          [
+            4.239432328621701,
+            9.96704912491504,
+            15.005576603008286
+          ]
+        ],
+        [
+          [
+            11.929238423539385,
+            13.639529665196848,
+            17.30447086494971
+          ],
+          [
+            12.369462904304841,
+            13.77895194943627,
+            16.38938832872488
+          ],
+          [
+            12.086048886218858,
+            13.741392768200509,
+            17.197427542869516
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.043434123462990075,
+            0.19155659406311032,
+            3.8842679503636806
+          ],
+          [
+            1.7781673988836522,
+            0.25365394166217425,
+            3.385415363792092
+          ],
+          [
+            0.6258344072744375,
+            0.30241329914227927,
+            3.966104195452346
+          ]
+        ],
+        [
+          [
+            2.5365485792327442,
+            0.2430519857248919,
+            5.522581641399209
+          ],
+          [
+            1.6153719056812583,
+            0.5006226812320003,
+            5.5812429097380285
+          ],
+          [
+            2.9097066684247106,
+            0.25500048067761316,
+            5.242717855682561
+          ]
+        ],
+        [
+          [
+            5.501102478862541,
+            9.959147259596472,
+            19.159291198503727
+          ],
+          [
+            5.389921917404773,
+            9.4273916943674,
+            18.615685079047054
+          ],
+          [
+            5.48959220275793,
+            9.780833717219075,
+            18.976878069987354
+          ]
+        ],
+        [
+          [
+            2.7028572580798094,
+            5.6536117359645495,
+            0.07560711548613462
+          ],
+          [
+            2.24552014380867,
+            5.844493031014332,
+            1.4016354439288985
+          ],
+          [
+            4.220460394231378,
+            4.11379362253504,
+            0.8095163491599815
+          ]
+        ],
+        [
+          [
+            10.099061582056367,
+            6.901474021528039,
+            3.5312880155527187
+          ],
+          [
+            10.075282120036071,
+            5.6674145948423025,
+            2.1371709401772043
+          ],
+          [
+            9.891943053299936,
+            7.374587333774928,
+            3.9734867214211684
+          ]
+        ],
+        [
+          [
+            10.33897594583824,
+            8.900553773112527,
+            9.501610245656455
+          ],
+          [
+            10.174833428882904,
+            8.602077463857002,
+            9.183394707059234
+          ],
+          [
+            10.351181289225401,
+            9.017037168164958,
+            9.531937364550034
+          ]
+        ],
+        [
+          [
+            21.169035306151088,
+            12.673162856371825,
+            4.543353192191922
+          ],
+          [
+            19.663702840555676,
+            11.75874369686616,
+            2.564410562269516
+          ],
+          [
+            21.09095023529343,
+            12.657127856155768,
+            4.196254407040248
+          ]
+        ],
+        [
+          [
+            2.6121944707552784,
+            8.715466546236767,
+            14.265805394200084
+          ],
+          [
+            2.9972416377955273,
+            9.39868986020378,
+            12.803851492192244
+          ],
+          [
+            1.8916881220919162,
+            7.865615296217306,
+            14.758553172213462
+          ]
+        ],
+        [
+          [
+            12.094969181072143,
+            13.80196084503201,
+            17.13435354863485
+          ],
+          [
+            12.19798823270391,
+            13.78093325971049,
+            16.65604581419624
+          ],
+          [
+            11.80016609364449,
+            13.628799696444736,
+            17.310231020124856
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1.975826925673278,
+            0.42206100603463215,
+            3.3785118519637134
+          ],
+          [
+            0.8452020482160908,
+            0.1757726967734031,
+            3.898279011493129
+          ],
+          [
+            0.8096281250671387,
+            0.21970572975439825,
+            3.9799744801581225
+          ]
+        ],
+        [
+          [
+            1.412840220171105,
+            0.5726362454580614,
+            5.7803291017059575
+          ],
+          [
+            2.9479183136320293,
+            0.30716970941066,
+            5.289531847689907
+          ],
+          [
+            2.9093998910246937,
+            0.20753405208335982,
+            5.522438164358321
+          ]
+        ],
+        [
+          [
+            5.354167793807265,
+            9.424259242307045,
+            18.613001998234317
+          ],
+          [
+            5.453776248585447,
+            9.597603646598134,
+            18.7904577869339
+          ],
+          [
+            5.492798151920899,
+            9.926662743004464,
+            19.127026643697405
+          ]
+        ],
+        [
+          [
+            2.796844948784519,
+            5.09302945018347,
+            1.9578937378537935
+          ],
+          [
+            0.04095524707156634,
+            7.589041901199822,
+            0.9916291703894449
+          ],
+          [
+            0.589018815201695,
+            7.63509553478061,
+            0.839941221807662
+          ]
+        ],
+        [
+          [
+            9.959588788584941,
+            5.430851652683378,
+            2.0844830185902627
+          ],
+          [
+            9.976038318692954,
+            7.448421559110373,
+            4.199763769575401
+          ],
+          [
+            10.068396611849582,
+            7.4047253517441085,
+            4.24258500261951
+          ]
+        ],
+        [
+          [
+            10.143517590831303,
+            8.497423693401666,
+            9.185598288427135
+          ],
+          [
+            10.337726467490338,
+            9.014524640327481,
+            9.526684030617254
+          ],
+          [
+            10.384449583081674,
+            9.000557303208067,
+            9.578488656537115
+          ]
+        ],
+        [
+          [
+            15.72760076226598,
+            17.512352371141642,
+            12.96348402740336
+          ],
+          [
+            17.94425019812948,
+            9.644144707706248,
+            0.7977558987512509
+          ],
+          [
+            20.687281430798194,
+            12.317111005945515,
+            3.612628017871696
+          ]
+        ],
+        [
+          [
+            4.326090844749729,
+            10.67648005352123,
+            12.693393861119102
+          ],
+          [
+            2.6172807259264625,
+            8.567558672304806,
+            14.963511136417562
+          ],
+          [
+            3.095398364161075,
+            9.041892843755917,
+            14.99802797814043
+          ]
+        ],
+        [
+          [
+            12.416632192790601,
+            13.843901612986652,
+            16.489427529654243
+          ],
+          [
+            11.778243977635396,
+            13.587557477269236,
+            17.314618803630992
+          ],
+          [
+            12.023573739947855,
+            13.761410463473615,
+            17.28936540368199
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.8001276457138675,
+            0.28902896746570783,
+            3.655156070522376
+          ],
+          [
+            0.07472787754394751,
+            0.14410420559016304,
+            3.7625121633331355
+          ],
+          [
+            0.8255444619968475,
+            0.3002924834300591,
+            3.6530584615169412
+          ]
+        ],
+        [
+          [
+            1.912588644233619,
+            0.4919909011519136,
+            5.910704838376441
+          ],
+          [
+            2.3192338952444698,
+            0.3809447363959628,
+            5.904903536479116
+          ],
+          [
+            1.900196772614332,
+            0.48060049709906594,
+            5.966034133497007
+          ]
+        ],
+        [
+          [
+            5.338922685670085,
+            9.414784812910144,
+            18.60552514375583
+          ],
+          [
+            5.400369730723561,
+            9.662292500649809,
+            18.858568265964966
+          ],
+          [
+            5.356335651558697,
+            9.518104341067193,
+            18.710980832415313
+          ]
+        ],
+        [
+          [
+            6.041173239576043,
+            5.481755990876646,
+            0.9920880163789659
+          ],
+          [
+            5.6074385159317615,
+            6.128835630177084,
+            0.24819639303319355
+          ],
+          [
+            6.176097765968481,
+            5.432095185718592,
+            1.0098737865961689
+          ]
+        ],
+        [
+          [
+            10.091957824297737,
+            6.15126989698618,
+            3.077540184590612
+          ],
+          [
+            10.186829236836829,
+            6.681218106353024,
+            3.7009076896386714
+          ],
+          [
+            10.088160330932434,
+            6.133544906243733,
+            3.085565069185607
+          ]
+        ],
+        [
+          [
+            10.203928613381795,
+            8.627745095897193,
+            9.281355769333791
+          ],
+          [
+            10.290026990210684,
+            8.776719053883184,
+            9.46027908895818
+          ],
+          [
+            10.214414129845066,
+            8.625349085125167,
+            9.331409083769216
+          ]
+        ],
+        [
+          [
+            17.6583930683591,
+            9.157298729343937,
+            1.3716993272616573
+          ],
+          [
+            14.89131980632157,
+            14.51640461830789,
+            6.760789135973018
+          ],
+          [
+            17.638970674362493,
+            9.500800053205023,
+            1.9234148939701503
+          ]
+        ],
+        [
+          [
+            5.014222959409712,
+            11.045885150957153,
+            13.703389579250363
+          ],
+          [
+            4.873042868920597,
+            10.784811897839226,
+            14.348953299330072
+          ],
+          [
+            5.181884923184951,
+            11.187174889404275,
+            13.699022523928061
+          ]
+        ],
+        [
+          [
+            12.276309003267945,
+            13.804930879949632,
+            16.720024102949374
+          ],
+          [
+            12.270170282111055,
+            13.835855703936309,
+            16.955325425804194
+          ],
+          [
+            12.363602089428035,
+            13.845337883124188,
+            16.714371996388465
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1.1718708333912617,
+            0.4099810552603264,
+            2.7634971304889655
+          ],
+          [
+            3.5732198503636345,
+            0.9724738601718396,
+            2.315480626717172
+          ],
+          [
+            0.9073335203045975,
+            0.3589387026389384,
+            2.7957160305628226
+          ]
+        ],
+        [
+          [
+            1.9326955952687068,
+            0.544870790701651,
+            6.214414992860749
+          ],
+          [
+            0.604367517905078,
+            0.8852308552630495,
+            6.229894201877721
+          ],
+          [
+            2.0751795233584134,
+            0.5251178853489172,
+            6.170434537939268
+          ]
+        ],
+        [
+          [
+            5.4420260065597175,
+            9.630420326243197,
+            18.825936263868982
+          ],
+          [
+            5.203622141739119,
+            8.815076451337573,
+            17.994130340755586
+          ],
+          [
+            5.45429663929428,
+            9.653943779373476,
+            18.849830130400374
+          ]
+        ],
+        [
+          [
+            1.6346374436845934,
+            5.443518712602432,
+            0.6733217705533582
+          ],
+          [
+            2.323016318927864,
+            3.428742013005479,
+            2.8633773911701863
+          ],
+          [
+            1.333063254618504,
+            5.062254515993269,
+            0.3906876930007795
+          ]
+        ],
+        [
+          [
+            10.136536983023772,
+            6.002734207681779,
+            3.0379384155145575
+          ],
+          [
+            9.214762807466839,
+            4.177105650713192,
+            1.1403000699869725
+          ],
+          [
+            10.183618035103697,
+            6.1919023718562,
+            3.2265644916813003
+          ]
+        ],
+        [
+          [
+            10.239980917376815,
+            8.682695015747898,
+            9.278704781690312
+          ],
+          [
+            9.95305025974059,
+            8.137538803132836,
+            8.671789222446744
+          ],
+          [
+            10.26076738428072,
+            8.735066308031762,
+            9.307469731614217
+          ]
+        ],
+        [
+          [
+            1.0220111270549705,
+            7.82543928216644,
+            6.137367922392415
+          ],
+          [
+            9.669737487076658,
+            1.8255608257721347,
+            7.378038335197592
+          ],
+          [
+            2.6155977664332686,
+            7.804592064026851,
+            10.834743048906947
+          ]
+        ],
+        [
+          [
+            4.109048135902013,
+            10.586427055899374,
+            13.525106112486295
+          ],
+          [
+            4.841823460554363,
+            11.684197485612222,
+            11.577901843808636
+          ],
+          [
+            3.925698876719292,
+            10.377923217386947,
+            13.730198204112071
+          ]
+        ],
+        [
+          [
+            12.358987601484412,
+            13.8705744732051,
+            16.755496769607987
+          ],
+          [
+            12.51775582616665,
+            13.763056740390283,
+            15.824160490027314
+          ],
+          [
+            12.302087073998704,
+            13.856446336260422,
+            16.841276309477855
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0.36095872757234065,
+            0.40332415420370576,
+            2.857803612278905
+          ],
+          [
+            3.1897577601444063,
+            0.9235740379201027,
+            2.5796306253102874
+          ],
+          [
+            0.503640391606001,
+            0.4083169258918486,
+            2.8882501598106054
+          ]
+        ],
+        [
+          [
+            2.338426257554948,
+            0.5755254341942884,
+            6.022238095537818
+          ],
+          [
+            0.7324930148131904,
+            0.8284176680791483,
+            6.3218748726601355
+          ],
+          [
+            2.252674140139113,
+            0.534060617184348,
+            6.177758311069549
+          ]
+        ],
+        [
+          [
+            5.423370866942918,
+            9.40163121552507,
+            18.59226944750378
+          ],
+          [
+            5.191570422891687,
+            8.797072755497046,
+            17.97662243182043
+          ],
+          [
+            5.450798670743963,
+            9.636874645858427,
+            18.832116598166206
+          ]
+        ],
+        [
+          [
+            3.017166562933533,
+            6.3004095846442745,
+            0.03596666367276677
+          ],
+          [
+            4.976828452236037,
+            3.7988147381612816,
+            2.6691544798679527
+          ],
+          [
+            3.607566582972531,
+            6.041562572540147,
+            0.15851847812298536
+          ]
+        ],
+        [
+          [
+            10.21926837190812,
+            6.550756822514395,
+            3.586722201243766
+          ],
+          [
+            9.340674813131535,
+            4.383636384904871,
+            1.3333349627002955
+          ],
+          [
+            10.216483327769241,
+            6.447159355963724,
+            3.537686052654871
+          ]
+        ],
+        [
+          [
+            10.25294391238508,
+            8.809832897969109,
+            9.28374416852166
+          ],
+          [
+            9.951220421092343,
+            8.152474582416195,
+            8.620839540566825
+          ],
+          [
+            10.275123720098504,
+            8.77869991576702,
+            9.347833525428012
+          ]
+        ],
+        [
+          [
+            15.450439709959268,
+            20.825625989405406,
+            12.137811830431232
+          ],
+          [
+            9.941085761377455,
+            2.2836649503246114,
+            6.93584656208656
+          ],
+          [
+            25.288912706953308,
+            17.934196507828652,
+            9.16947816058665
+          ]
+        ],
+        [
+          [
+            3.857291279755882,
+            10.184073835955127,
+            14.134914820755595
+          ],
+          [
+            5.06647809307237,
+            11.769077592301946,
+            11.811512586056317
+          ],
+          [
+            4.298382881293817,
+            10.583530555746279,
+            14.06146785915431
+          ]
+        ],
+        [
+          [
+            12.016457255152318,
+            13.722742109350003,
+            16.966653156785345
+          ],
+          [
+            12.37005661915309,
+            13.733207959832471,
+            15.854163836280225
+          ],
+          [
+            12.217886064942693,
+            13.827445049539907,
+            16.913396209652948
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            1.2241317543072257,
+            0.6649856920756189,
+            2.989779493450688
+          ],
+          [
+            2.5645163443164742,
+            0.9298200539254345,
+            2.8675080711194836
+          ],
+          [
+            2.4153752862513014,
+            0.8951778713262498,
+            2.886074930273063
+          ]
+        ],
+        [
+          [
+            1.7286522062795635,
+            0.6132938139454895,
+            6.587140021513885
+          ],
+          [
+            0.9384028129931017,
+            0.7974529711742803,
+            6.595848514125742
+          ],
+          [
+            1.0272666259156833,
+            0.7741297374544662,
+            6.593727808052064
+          ]
+        ],
+        [
+          [
+            5.417648521928542,
+            9.689681448471603,
+            18.88488314837058
+          ],
+          [
+            5.286447524488801,
+            9.271202901569383,
+            18.456668335661146
+          ],
+          [
+            5.298396948359403,
+            9.304585365988508,
+            18.491038177948663
+          ]
+        ],
+        [
+          [
+            7.7284163518811235,
+            4.788689953182946,
+            1.0882824961035527
+          ],
+          [
+            8.601575255262395,
+            3.5994918204152544,
+            2.3489023316871394
+          ],
+          [
+            8.492265001354722,
+            3.7351863577677515,
+            2.2138074885822534
+          ]
+        ],
+        [
+          [
+            9.963518899956732,
+            5.795817853845634,
+            3.0282426919307985
+          ],
+          [
+            9.410818002020632,
+            4.725852934236833,
+            1.8800814783741966
+          ],
+          [
+            9.486105689404086,
+            4.849209908988613,
+            2.005383095791576
+          ]
+        ],
+        [
+          [
+            10.188030641749995,
+            8.547638376104759,
+            9.330590729700473
+          ],
+          [
+            10.003067646087464,
+            8.21327944238444,
+            8.978219013838963
+          ],
+          [
+            10.02434565684555,
+            8.252039031112401,
+            9.009387956211619
+          ]
+        ],
+        [
+          [
+            19.550057067797166,
+            16.552840370614355,
+            8.368898226363045
+          ],
+          [
+            21.75807593144755,
+            13.265657482885263,
+            4.921071151954952
+          ],
+          [
+            22.965812749251334,
+            15.276550971238557,
+            7.321212289823078
+          ]
+        ],
+        [
+          [
+            6.028402499395246,
+            12.056012641468486,
+            13.483139705326161
+          ],
+          [
+            6.458098975505666,
+            12.63586666656226,
+            12.31627253086433
+          ],
+          [
+            6.387605459970133,
+            12.558171737332618,
+            12.445802776572002
+          ]
+        ],
+        [
+          [
+            12.528566460575984,
+            13.90426829261692,
+            16.541069670399423
+          ],
+          [
+            12.61750957927926,
+            13.820248707221866,
+            15.977741527796452
+          ],
+          [
+            12.596442454983373,
+            13.82923009690369,
+            16.04421337288838
+          ]
+        ]
+      ]
+    ],
+    "common_prefix_groups": 27,
+    "common_prefix_pass": true,
+    "selected_development_shared_mean_cm": 1.0181580846458615,
+    "selected_development_oracle_mean_cm": 0.8964686195150816,
+    "attainable_cells": 27,
+    "unique_confirmation_episodes": 69,
+    "virtual_strategy_goals": 162
+  }
+}
