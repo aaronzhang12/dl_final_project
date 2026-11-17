@@ -1,0 +1,4512 @@
+{
+  "stage": "development",
+  "config": {
+    "dt": 0.002,
+    "links": 20,
+    "length": 0.85,
+    "diameter": 0.006,
+    "mass": 0.085,
+    "reference_stiffness": 0.0024,
+    "reference_damping": 8e-05,
+    "multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "width": 960,
+    "height": 720,
+    "fps": 60,
+    "horizon": 1.3,
+    "decision": 0.3,
+    "targets": [
+      [
+        0.64,
+        -0.7
+      ],
+      [
+        0.72,
+        -0.67
+      ],
+      [
+        0.78,
+        -0.6
+      ]
+    ],
+    "radii": [
+      0.025,
+      0.05,
+      0.075
+    ],
+    "seed": 18112026
+  },
+  "cables": [
+    {
+      "id": "k0-d0",
+      "stiffness": 0.0012,
+      "damping": 4e-05
+    },
+    {
+      "id": "k0-d1",
+      "stiffness": 0.0012,
+      "damping": 8e-05
+    },
+    {
+      "id": "k0-d2",
+      "stiffness": 0.0012,
+      "damping": 0.00016
+    },
+    {
+      "id": "k1-d0",
+      "stiffness": 0.0024,
+      "damping": 4e-05
+    },
+    {
+      "id": "k1-d1",
+      "stiffness": 0.0024,
+      "damping": 8e-05
+    },
+    {
+      "id": "k1-d2",
+      "stiffness": 0.0024,
+      "damping": 0.00016
+    },
+    {
+      "id": "k2-d0",
+      "stiffness": 0.0048,
+      "damping": 4e-05
+    },
+    {
+      "id": "k2-d1",
+      "stiffness": 0.0048,
+      "damping": 8e-05
+    },
+    {
+      "id": "k2-d2",
+      "stiffness": 0.0048,
+      "damping": 0.00016
+    }
+  ],
+  "actions": [
+    {
+      "id": "A0.12-D0.25",
+      "A": 0.12,
+      "D": 0.25
+    },
+    {
+      "id": "A0.12-D0.40",
+      "A": 0.12,
+      "D": 0.4
+    },
+    {
+      "id": "A0.12-D0.55",
+      "A": 0.12,
+      "D": 0.55
+    },
+    {
+      "id": "A0.22-D0.25",
+      "A": 0.22,
+      "D": 0.25
+    },
+    {
+      "id": "A0.22-D0.40",
+      "A": 0.22,
+      "D": 0.4
+    },
+    {
+      "id": "A0.22-D0.55",
+      "A": 0.22,
+      "D": 0.55
+    },
+    {
+      "id": "A0.32-D0.25",
+      "A": 0.32,
+      "D": 0.25
+    },
+    {
+      "id": "A0.32-D0.40",
+      "A": 0.32,
+      "D": 0.4
+    },
+    {
+      "id": "A0.32-D0.55",
+      "A": 0.32,
+      "D": 0.55
+    }
+  ],
+  "cases": [
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-0-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-0",
+        "angle": -0.03235897427069459,
+        "speed_gain": 1.0181391949608578
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-1-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-1",
+        "angle": 0.004832941887191411,
+        "speed_gain": 1.0069416592143718
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d0-development-k0-d0-2-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 4e-05,
+      "cable_id": "k0-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d0-2",
+        "angle": -0.029748978973207548,
+        "speed_gain": 1.0039260502620093
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-0-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-0",
+        "angle": 0.045817653423964426,
+        "speed_gain": 0.9910732772809724
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-1-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-1",
+        "angle": -0.033556109160294764,
+        "speed_gain": 1.0052691721411091
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d1-development-k0-d1-2-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 8e-05,
+      "cable_id": "k0-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d1-2",
+        "angle": -0.0036742103985250157,
+        "speed_gain": 0.9944916180286005
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-0-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-0",
+        "angle": 0.03841976579296163,
+        "speed_gain": 1.0141865506108214
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-1-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-1",
+        "angle": -0.032245294744351505,
+        "speed_gain": 1.0029450231416845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.12-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.12-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.12-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.22-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.22-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.22-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.32-D0.25",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.32-D0.40",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k0-d2-development-k0-d2-2-A0.32-D0.55",
+      "stiffness": 0.0012,
+      "damping": 0.00016,
+      "cable_id": "k0-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k0-d2-2",
+        "angle": 0.029228856037714725,
+        "speed_gain": 0.9995221508739736
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-0-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-0",
+        "angle": 0.0320413135357989,
+        "speed_gain": 0.980881083456182
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-1-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-1",
+        "angle": -0.006351035529931416,
+        "speed_gain": 0.9934725141691063
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d0-development-k1-d0-2-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 4e-05,
+      "cable_id": "k1-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d0-2",
+        "angle": 0.04630854778408463,
+        "speed_gain": 1.0046198841866043
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-0-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-0",
+        "angle": -0.019851931292377653,
+        "speed_gain": 0.9810721455155622
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-1-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-1",
+        "angle": 0.04431657789196763,
+        "speed_gain": 1.0163503816800168
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d1-development-k1-d1-2-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 8e-05,
+      "cable_id": "k1-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d1-2",
+        "angle": 0.04422322665222211,
+        "speed_gain": 0.98776035437598
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-0-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-0",
+        "angle": -0.005591999480325176,
+        "speed_gain": 1.0038967129204661
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-1-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-1",
+        "angle": 0.01248394961440704,
+        "speed_gain": 0.9926425760152845
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.12-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.12-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.12-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.22-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.22-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.22-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.32-D0.25",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.32-D0.40",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k1-d2-development-k1-d2-2-A0.32-D0.55",
+      "stiffness": 0.0024,
+      "damping": 0.00016,
+      "cable_id": "k1-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k1-d2-2",
+        "angle": -0.0061677572763571,
+        "speed_gain": 0.9926819604481719
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-0-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-0",
+        "angle": 0.006469896669717139,
+        "speed_gain": 0.9840088304798873
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-1-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-1",
+        "angle": -0.051860104755479065,
+        "speed_gain": 0.994891362636816
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d0-development-k2-d0-2-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 4e-05,
+      "cable_id": "k2-d0",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d0-2",
+        "angle": 0.01279417844930398,
+        "speed_gain": 0.9870914785852517
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-0-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-0",
+        "angle": 0.020653281438985212,
+        "speed_gain": 1.019050882596136
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-1-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-1",
+        "angle": -0.04898926711100751,
+        "speed_gain": 1.0165456946676426
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d1-development-k2-d1-2-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 8e-05,
+      "cable_id": "k2-d1",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d1-2",
+        "angle": 0.0173447790957064,
+        "speed_gain": 0.998419693143412
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-0-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-0",
+        "angle": -0.012061529408969533,
+        "speed_gain": 0.987372058266744
+      },
+      "capture": "opening"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-1-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-1",
+        "angle": -0.04782512721842193,
+        "speed_gain": 0.9968268419503455
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.12-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.25",
+        "A": 0.12,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.12-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.40",
+        "A": 0.12,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.12-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.12-D0.55",
+        "A": 0.12,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.22-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.25",
+        "A": 0.22,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.22-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.40",
+        "A": 0.22,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.22-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.22-D0.55",
+        "A": 0.22,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.32-D0.25",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.25",
+        "A": 0.32,
+        "D": 0.25
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.32-D0.40",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.40",
+        "A": 0.32,
+        "D": 0.4
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    },
+    {
+      "id": "k2-d2-development-k2-d2-2-A0.32-D0.55",
+      "stiffness": 0.0048,
+      "damping": 0.00016,
+      "cable_id": "k2-d2",
+      "kind": "task",
+      "action": {
+        "id": "A0.32-D0.55",
+        "A": 0.32,
+        "D": 0.55
+      },
+      "perturbation": {
+        "id": "development-k2-d2-2",
+        "angle": -0.043748175579377616,
+        "speed_gain": 0.9973533474293487
+      },
+      "capture": "none"
+    }
+  ]
+}
