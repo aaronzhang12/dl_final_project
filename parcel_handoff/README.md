@@ -65,3 +65,16 @@ distance. TinyRenderer derives clipping limits from projection entries using
 perspective assumptions; a broad orthographic slab produced blank frames. The
 narrow slab passes the rendered position/scale and reset tests. This is a camera
 configuration fix, not a physics modification.
+
+## Faster sampling follow-up
+
+The nine-slide [240 fps follow-up](results/sampling-240-v1/report.md) preserves
+all physics and camera parameters. Use `--config configs/...` relative to the
+repository root as shown in that report, and a separate `--output` directory.
+The runner now reads frame strides, included probe types and the attempt cap
+from the resolved config. Default smoke behavior remains unchanged.
+
+Higher sampling fixes the frame-count shortage but not high-friction measurement
+accuracy at 320×240. A returned `rgb_features.valid` means the numerical fit had
+enough unclipped samples; it does **not** certify accurate physical measurement.
+The current high-friction fit remains unresolved after diagnostic review.

@@ -1,0 +1,479 @@
+[
+  {
+    "id": "slide-f0-r0",
+    "friction": 0.15,
+    "restitution": 0.1,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        },
+        "diagnostic_deceleration_same_window": 1.4711753747719643,
+        "relative_error": 0.0416893636325511,
+        "fit_frames": 19
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4934347302768356,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.30833333333333335
+          ],
+          "rmse": 0.001080305375345953
+        },
+        "diagnostic_deceleration_same_window": 1.4711391664279192,
+        "relative_error": 0.015155305737017646,
+        "fit_frames": 38
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        },
+        "diagnostic_deceleration_same_window": 1.4711239286575861,
+        "relative_error": 0.011039393579339122,
+        "fit_frames": 76
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.834374166,
+    "max_centroid_error_m": 0.0036855938805580024,
+    "max_rotation_rad": 0.002094619880454574
+  },
+  {
+    "id": "slide-f0-r1",
+    "friction": 0.15,
+    "restitution": 0.4,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        },
+        "diagnostic_deceleration_same_window": 1.4711753747719643,
+        "relative_error": 0.0416893636325511,
+        "fit_frames": 19
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4934347302768356,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.30833333333333335
+          ],
+          "rmse": 0.001080305375345953
+        },
+        "diagnostic_deceleration_same_window": 1.4711391664279192,
+        "relative_error": 0.015155305737017646,
+        "fit_frames": 38
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        },
+        "diagnostic_deceleration_same_window": 1.4711239286575861,
+        "relative_error": 0.011039393579339122,
+        "fit_frames": 76
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.592001042,
+    "max_centroid_error_m": 0.0036855938805580024,
+    "max_rotation_rad": 0.002094619880454574
+  },
+  {
+    "id": "slide-f0-r2",
+    "friction": 0.15,
+    "restitution": 0.75,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.5325077399380873,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3
+          ],
+          "rmse": 0.000988311599395869
+        },
+        "diagnostic_deceleration_same_window": 1.4711753747719643,
+        "relative_error": 0.0416893636325511,
+        "fit_frames": 19
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4934347302768356,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.30833333333333335
+          ],
+          "rmse": 0.001080305375345953
+        },
+        "diagnostic_deceleration_same_window": 1.4711391664279192,
+        "relative_error": 0.015155305737017646,
+        "fit_frames": 38
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        },
+        "diagnostic_deceleration_same_window": 1.4711239286575861,
+        "relative_error": 0.011039393579339122,
+        "fit_frames": 76
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.582225416,
+    "max_centroid_error_m": 0.0036855938805580024,
+    "max_rotation_rad": 0.002094619880454574
+  },
+  {
+    "id": "slide-f1-r0",
+    "friction": 0.4,
+    "restitution": 0.1,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.057195208145829665,
+        "fit_frames": 7
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.315684315684316,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0011997607922651652
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.09188531449165796,
+        "fit_frames": 13
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.13724866572174282,
+        "fit_frames": 25
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.607723125,
+    "max_centroid_error_m": 0.003738420812003908,
+    "max_rotation_rad": 0.002096165327451183
+  },
+  {
+    "id": "slide-f1-r1",
+    "friction": 0.4,
+    "restitution": 0.4,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.057195208145829665,
+        "fit_frames": 7
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.315684315684316,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0011997607922651652
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.09188531449165796,
+        "fit_frames": 13
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.13724866572174282,
+        "fit_frames": 25
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 6.006350000000001,
+    "max_centroid_error_m": 0.003738420812003908,
+    "max_rotation_rad": 0.002096165327451183
+  },
+  {
+    "id": "slide-f1-r2",
+    "friction": 0.4,
+    "restitution": 0.75,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.178571428571431,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010258147583103725
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.057195208145829665,
+        "fit_frames": 7
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.315684315684316,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0011997607922651652
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.09188531449165796,
+        "fit_frames": 13
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        },
+        "diagnostic_deceleration_same_window": 3.9525069697393462,
+        "relative_error": 0.13724866572174282,
+        "fit_frames": 25
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.909327207999997,
+    "max_centroid_error_m": 0.003738420812003908,
+    "max_rotation_rad": 0.002096165327451183
+  },
+  {
+    "id": "slide-f2-r0",
+    "friction": 0.75,
+    "restitution": 0.1,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": -7.948193191421546e-14,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.03333333333333333
+          ],
+          "rmse": 1.2806442590615301e-17
+        },
+        "diagnostic_deceleration_same_window": 7.80268633157412,
+        "relative_error": 1.0000000000000102,
+        "fit_frames": 5
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        },
+        "diagnostic_deceleration_same_window": 7.68845987983824,
+        "relative_error": 0.7026698838915479,
+        "fit_frames": 10
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.588632249999996,
+    "max_centroid_error_m": 0.0034661350624295133,
+    "max_rotation_rad": 0.00015956908451269968
+  },
+  {
+    "id": "slide-f2-r1",
+    "friction": 0.75,
+    "restitution": 0.4,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": -7.948193191421546e-14,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.03333333333333333
+          ],
+          "rmse": 1.2806442590615301e-17
+        },
+        "diagnostic_deceleration_same_window": 7.80268633157412,
+        "relative_error": 1.0000000000000102,
+        "fit_frames": 5
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        },
+        "diagnostic_deceleration_same_window": 7.68845987983824,
+        "relative_error": 0.7026698838915479,
+        "fit_frames": 10
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 5.625730874999995,
+    "max_centroid_error_m": 0.0034661350624295133,
+    "max_rotation_rad": 0.00015956908451269968
+  },
+  {
+    "id": "slide-f2-r2",
+    "friction": 0.75,
+    "restitution": 0.75,
+    "rates": {
+      "60": {
+        "rgb": {
+          "valid": false,
+          "reason": "too few moving frames"
+        }
+      },
+      "120": {
+        "rgb": {
+          "valid": true,
+          "deceleration": -7.948193191421546e-14,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.03333333333333333
+          ],
+          "rmse": 1.2806442590615301e-17
+        },
+        "diagnostic_deceleration_same_window": 7.80268633157412,
+        "relative_error": 1.0000000000000102,
+        "fit_frames": 5
+      },
+      "240": {
+        "rgb": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        },
+        "diagnostic_deceleration_same_window": 7.68845987983824,
+        "relative_error": 0.7026698838915479,
+        "fit_frames": 10
+      }
+    },
+    "trace_identical_to_60hz": true,
+    "wall_seconds": 6.1728168340000025,
+    "max_centroid_error_m": 0.0034661350624295133,
+    "max_rotation_rad": 0.00015956908451269968
+  }
+]

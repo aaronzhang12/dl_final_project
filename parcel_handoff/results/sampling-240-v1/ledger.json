@@ -1,0 +1,296 @@
+{
+  "config_hash": "e58398a3ad4bf97da1db6c18bf2796ddc0677cfd40896af41e34eb38490e0ed2",
+  "source_hash": "1b0b55fe6af305d4f3ee4849cd4691dda1059bf6e89227144d5b8da6cc656e81",
+  "phase": "sampling-240-v1",
+  "max_attempts": 9,
+  "episodes": [
+    {
+      "id": "slide-f0-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r0",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r0",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.834374166,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        }
+      },
+      "manifest_sha256": "88cbcae1e118d01cf7f5c5bf866d2e47653c80844edfbed64c7ba36731e2e1b3"
+    },
+    {
+      "id": "slide-f0-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r1",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r1",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.592001042,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        }
+      },
+      "manifest_sha256": "194c2dc54f03a00415ebe93298e641276a7ef0cd3fcbe79679b48be5ae8f5c3c"
+    },
+    {
+      "id": "slide-f0-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f0-r2",
+        "kind": "slide",
+        "friction": 0.15,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f0-r2",
+          "kind": "slide",
+          "friction": 0.15,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.582225416,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 1.4873642447100208,
+          "stop_distance": 0.12,
+          "fit_window": [
+            0.0,
+            0.3125
+          ],
+          "rmse": 0.001069638755305864
+        }
+      },
+      "manifest_sha256": "defb101b3d945a8fb81963c5013cd154db8206ea3ab327cf5e1548c884e0dc04"
+    },
+    {
+      "id": "slide-f1-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r0",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r0",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.607723125,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        }
+      },
+      "manifest_sha256": "7745d3e91f68cf8312abaf71e1b7d2a943f4e35f0ee8623b38862c8a4c05d818"
+    },
+    {
+      "id": "slide-f1-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r1",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r1",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.006350000000001,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        }
+      },
+      "manifest_sha256": "7900710545bd21c4ab98b6e3e2c9f1414e7e870be16972b07443d3a04768e6a6"
+    },
+    {
+      "id": "slide-f1-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f1-r2",
+        "kind": "slide",
+        "friction": 0.4,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f1-r2",
+          "kind": "slide",
+          "friction": 0.4,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.909327207999997,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 4.4949832775919605,
+          "stop_distance": 0.044999999999999984,
+          "fit_window": [
+            0.0,
+            0.1
+          ],
+          "rmse": 0.0010842865200329124
+        }
+      },
+      "manifest_sha256": "06d664681814be792a3793168068bffaa560f61b21bb87fb96430c1006ede297"
+    },
+    {
+      "id": "slide-f2-r0",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r0",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.1
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r0",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.1
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.588632249999996,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        }
+      },
+      "manifest_sha256": "c97c8cf6e12db9c464711697617514f4933b2f7b010c0d30bced97b0e7b8c28a"
+    },
+    {
+      "id": "slide-f2-r1",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r1",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.4
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r1",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.4
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 5.625730874999995,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        }
+      },
+      "manifest_sha256": "00fd249c7356ee73f632560efce6f4f0ffcf0d1f23fbd543684d1715d300b29d"
+    },
+    {
+      "id": "slide-f2-r2",
+      "state": "complete",
+      "case": {
+        "id": "slide-f2-r2",
+        "kind": "slide",
+        "friction": 0.75,
+        "restitution": 0.75
+      },
+      "result": {
+        "case": {
+          "id": "slide-f2-r2",
+          "kind": "slide",
+          "friction": 0.75,
+          "restitution": 0.75
+        },
+        "outcome": "no_tray_contact",
+        "retained": false,
+        "wall_seconds": 6.1728168340000025,
+        "rgb_features": {
+          "valid": true,
+          "deceleration": 13.090909090909001,
+          "stop_distance": 0.022499999999999964,
+          "fit_window": [
+            0.0,
+            0.0375
+          ],
+          "rmse": 0.001019692467007932
+        }
+      },
+      "manifest_sha256": "7c7ab131d3e32dd192eb325665ff75c954a1198a8d885d6fea3388be0c9bdc0e"
+    }
+  ]
+}

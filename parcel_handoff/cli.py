@@ -29,7 +29,8 @@ def episode(cfg,case,dest):
         else: velocity=case['action']['velocity']
         scene.reset(pos,velocity)
         horizon={'slide':2.,'drop':1.2}.get(kind,cfg['horizon'])
-        stride=2 if kind=='drop' else 4 if kind=='slide' else 8
+        stride=cfg.get('frame_strides', {}).get(kind, 2 if kind=='drop' else 4 if kind=='slide' else 8)
+        if not isinstance(stride, int) or stride < 1: raise ValueError('Invalid frame stride')
         trace=[]; frames=[]; images=[]
         for step in range(round(horizon/cfg['dt'])+1):
             t=step*cfg['dt']; state=scene.state(t); trace.append(state)
@@ -60,8 +61,9 @@ def episode(cfg,case,dest):
 
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('command',choices=['doctor','smoke','report'])
-    parser.add_argument('--output',default='parcel_handoff/runs/smoke-v1'); a=parser.parse_args()
-    cfg=json.loads((ROOT/'parcel_handoff/configs/smoke.json').read_text())
+    parser.add_argument('--output',default='parcel_handoff/runs/smoke-v1')
+    parser.add_argument('--config', default='parcel_handoff/configs/smoke.json'); a=parser.parse_args()
+    cfg=json.loads((ROOT/a.config).read_text())
     if a.command=='doctor':
         print(json.dumps(dict(pybullet=importlib.metadata.version('pybullet'),actions=actions()),indent=2));return
     base=ROOT/a.output; base.mkdir(parents=True,exist_ok=True)
@@ -75,13 +77,14 @@ def main():
         (base/'index.html').write_text('<html><body><h1>Parcel smoke — development only</h1>'+''.join(rows)+'</body></html>'); return
     lock=base/'.lock'; fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY)
     try:
-        cases=[dict(id=f'{kind}-f{i}-r{j}',kind=kind,friction=f,restitution=r) for i,f in enumerate(cfg['frictions']) for j,r in enumerate(cfg['restitutions']) for kind in ('slide','drop')]
-        cases += [dict(id='retained-fixture',kind='rest',friction=.4,restitution=.4)]
-        for index in (0,2,4,12):
+        cases=[dict(id=f'{kind}-f{i}-r{j}',kind=kind,friction=f,restitution=r) for i,f in enumerate(cfg['frictions']) for j,r in enumerate(cfg['restitutions']) for kind in cfg.get('probe_kinds', ['slide','drop'])]
+        if cfg.get('include_launch_smoke', True):
+            cases += [dict(id='retained-fixture',kind='rest',friction=.4,restitution=.4)]
+        for index in ((0,2,4,12) if cfg.get('include_launch_smoke', True) else ()):
             cases.append(dict(id=f'launch-{index}',kind='launch',friction=.4,restitution=.4,action=actions()[index]))
         source_hash=digest({p.name:p.read_text() for p in (ROOT/'parcel_handoff').glob('*.py')})
         lp=base/'ledger.json'
-        ledger=json.loads(lp.read_text()) if lp.exists() else dict(config_hash=digest(cfg),source_hash=source_hash,phase='smoke',max_attempts=23,episodes=[])
+        ledger=json.loads(lp.read_text()) if lp.exists() else dict(config_hash=digest(cfg),source_hash=source_hash,phase=cfg['phase'],max_attempts=cfg['max_smoke_episodes'],episodes=[])
         if ledger['config_hash']!=digest(cfg) or ledger['source_hash']!=source_hash: raise ValueError('Resume provenance mismatch')
         for case in cases:
             existing=[e for e in ledger['episodes'] if e['id']==case['id']]
