@@ -1,0 +1,539 @@
+{
+  "stage": "feasibility",
+  "plan": {
+    "stage": "feasibility",
+    "config": {
+      "phase": "smoke-only",
+      "dt": 0.004166666666666667,
+      "solver_iterations": 50,
+      "gravity": 9.81,
+      "restitution_velocity_threshold": 0.2,
+      "dimensions": [
+        0.18,
+        0.12,
+        0.06
+      ],
+      "mass": 0.35,
+      "liner": {
+        "lateralFriction": 1.0,
+        "restitution": 1.0
+      },
+      "frictions": [
+        0.15,
+        0.4,
+        0.75
+      ],
+      "restitutions": [
+        0.1,
+        0.4,
+        0.75
+      ],
+      "release": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "tray": [
+        0.55,
+        0.95,
+        -0.15,
+        0.15
+      ],
+      "rim_height": 0.04,
+      "horizon": 3.0,
+      "dwell": 0.25,
+      "linear_tolerance": 0.02,
+      "angular_tolerance": 0.1,
+      "containment_tolerance": 0.001,
+      "width": 320,
+      "height": 240,
+      "max_smoke_episodes": 23,
+      "frame_strides": {
+        "launch": 8
+      },
+      "diagnostic_top": true
+    },
+    "cases": [
+      {
+        "id": "candidate-success-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.63",
+          "angle": 20,
+          "speed": 2.1013234797528684,
+          "velocity": [
+            1.9745981678079376,
+            0,
+            0.718694957718669
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      {
+        "id": "candidate-success-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.63",
+          "angle": 20,
+          "speed": 2.1013234797528684,
+          "velocity": [
+            1.9745981678079376,
+            0,
+            0.718694957718669
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      },
+      {
+        "id": "hard-bounce-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.75,
+        "action": {
+          "id": "a0-x0.75",
+          "angle": 0,
+          "speed": 3.1966779631361053,
+          "velocity": [
+            3.1966779631361053,
+            0,
+            0.0
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      {
+        "id": "hard-bounce-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.75,
+        "action": {
+          "id": "a0-x0.75",
+          "angle": 0,
+          "speed": 3.1966779631361053,
+          "velocity": [
+            3.1966779631361053,
+            0,
+            0.0
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      },
+      {
+        "id": "near-threshold-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.75",
+          "angle": 20,
+          "speed": 2.3988548239896583,
+          "velocity": [
+            2.2541861764397613,
+            0,
+            0.8204566707184148
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      {
+        "id": "near-threshold-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.75",
+          "angle": 20,
+          "speed": 2.3988548239896583,
+          "velocity": [
+            2.2541861764397613,
+            0,
+            0.8204566707184148
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      }
+    ]
+  },
+  "plan_hash": "fb12656ced5d7ed51dc6624505b8fe9650839871589bc8d361d8a0c9f0364ea2",
+  "source_hash": "c3ba79725ecf0767078440bfcd960b33ed54402c084693412c3dbbc130cf251f",
+  "source": {
+    "parcel_handoff/sim.py": "5ddafdec73d3b1c6c67b82fff3e717e793431526e4d3d2fa0998efa38914f1cf",
+    "parcel_handoff/__init__.py": "7ac2416c6f37aebccc2b6c9034cc7af5016c5fa9efdc46766d6b5c77fab3ae95",
+    "parcel_handoff/cli.py": "2aa4840f702d3323313add555c2e34fd2679010f429af470e076eab069e2ea39",
+    "parcel_handoff/rgb.py": "4e283fa7e07f872d45053974d6a8dce999d97fdcf9b9d9ae1469a6b3328bdff2",
+    "parcel_handoff/scripts/launch_review.py": "5ea375674345ea3ae2dbb65f7e29b32880fdd39a6656e11c61605f008e087551",
+    "parcel_handoff/scripts/prepare_launch.py": "eb063cc86a6349fa9329280a0b9bee1924cb78392ae9a3cdf59ff41b69a6da0a",
+    "parcel_handoff/scripts/probe_review.py": "806f40c3f8a873b90446d25e93691e2336bd00db92f3e839e6e4aa6688089c99",
+    "parcel_handoff/scripts/sampling_review.py": "9b9685508750068e25565dc9f8215c7609eefab6cc28b1a5f1576220bb8f77cf",
+    "parcel_handoff/scripts/campaign.py": "203dc027de094d79712c5808b89521ea2848374b9d3004f2b9db28a2fbd1b7d1"
+  },
+  "commit": "5d7f58e3d263c342ab5f65b7feac443f6501adad",
+  "max_attempts": 6,
+  "episodes": [
+    {
+      "id": "candidate-success-240",
+      "state": "complete",
+      "case": {
+        "id": "candidate-success-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.63",
+          "angle": 20,
+          "speed": 2.1013234797528684,
+          "velocity": [
+            1.9745981678079376,
+            0,
+            0.718694957718669
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "candidate-success-240",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a20-x0.63",
+            "angle": 20,
+            "speed": 2.1013234797528684,
+            "velocity": [
+              1.9745981678079376,
+              0,
+              0.718694957718669
+            ]
+          },
+          "config_override": {
+            "dt": 0.004166666666666667,
+            "frame_strides": {
+              "launch": 8
+            }
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 1.001593625,
+        "rgb_features": null
+      },
+      "manifest_sha256": "e64056cf530ba26ee25afb6877f293a53b4f1b24dafce4d41085a86cb1f50f88"
+    },
+    {
+      "id": "candidate-success-480",
+      "state": "complete",
+      "case": {
+        "id": "candidate-success-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.63",
+          "angle": 20,
+          "speed": 2.1013234797528684,
+          "velocity": [
+            1.9745981678079376,
+            0,
+            0.718694957718669
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "candidate-success-480",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a20-x0.63",
+            "angle": 20,
+            "speed": 2.1013234797528684,
+            "velocity": [
+              1.9745981678079376,
+              0,
+              0.718694957718669
+            ]
+          },
+          "config_override": {
+            "dt": 0.0020833333333333333,
+            "frame_strides": {
+              "launch": 16
+            }
+          }
+        },
+        "outcome": "retained",
+        "retained": true,
+        "wall_seconds": 0.9489285839999999,
+        "rgb_features": null
+      },
+      "manifest_sha256": "05febf6e00f3ffc41c5effc84cc544fd112e64427446d0c3124d5cc1c638215d"
+    },
+    {
+      "id": "hard-bounce-240",
+      "state": "complete",
+      "case": {
+        "id": "hard-bounce-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.75,
+        "action": {
+          "id": "a0-x0.75",
+          "angle": 0,
+          "speed": 3.1966779631361053,
+          "velocity": [
+            3.1966779631361053,
+            0,
+            0.0
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "hard-bounce-240",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.75,
+          "action": {
+            "id": "a0-x0.75",
+            "angle": 0,
+            "speed": 3.1966779631361053,
+            "velocity": [
+              3.1966779631361053,
+              0,
+              0.0
+            ]
+          },
+          "config_override": {
+            "dt": 0.004166666666666667,
+            "frame_strides": {
+              "launch": 8
+            }
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.88688425,
+        "rgb_features": null
+      },
+      "manifest_sha256": "428b31205d0dc0806f4a5139a4d4dce71ac695776a5fdfea9da3bcf0030cb3a9"
+    },
+    {
+      "id": "hard-bounce-480",
+      "state": "complete",
+      "case": {
+        "id": "hard-bounce-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.75,
+        "action": {
+          "id": "a0-x0.75",
+          "angle": 0,
+          "speed": 3.1966779631361053,
+          "velocity": [
+            3.1966779631361053,
+            0,
+            0.0
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "hard-bounce-480",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.75,
+          "action": {
+            "id": "a0-x0.75",
+            "angle": 0,
+            "speed": 3.1966779631361053,
+            "velocity": [
+              3.1966779631361053,
+              0,
+              0.0
+            ]
+          },
+          "config_override": {
+            "dt": 0.0020833333333333333,
+            "frame_strides": {
+              "launch": 16
+            }
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.9601032919999994,
+        "rgb_features": null
+      },
+      "manifest_sha256": "1aca48537f5a67bf23c3ba63577434ed726dc9f9e0e1f47ce61d7fe2184cc20c"
+    },
+    {
+      "id": "near-threshold-240",
+      "state": "complete",
+      "case": {
+        "id": "near-threshold-240",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.75",
+          "angle": 20,
+          "speed": 2.3988548239896583,
+          "velocity": [
+            2.2541861764397613,
+            0,
+            0.8204566707184148
+          ]
+        },
+        "config_override": {
+          "dt": 0.004166666666666667,
+          "frame_strides": {
+            "launch": 8
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "near-threshold-240",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a20-x0.75",
+            "angle": 20,
+            "speed": 2.3988548239896583,
+            "velocity": [
+              2.2541861764397613,
+              0,
+              0.8204566707184148
+            ]
+          },
+          "config_override": {
+            "dt": 0.004166666666666667,
+            "frame_strides": {
+              "launch": 8
+            }
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.8698856250000002,
+        "rgb_features": null
+      },
+      "manifest_sha256": "4bfd1479e55da57aeb6c1784440cb061a3797ac7ceb7205e0acbcc04380c3c4a"
+    },
+    {
+      "id": "near-threshold-480",
+      "state": "complete",
+      "case": {
+        "id": "near-threshold-480",
+        "kind": "launch",
+        "friction": 0.4,
+        "restitution": 0.4,
+        "action": {
+          "id": "a20-x0.75",
+          "angle": 20,
+          "speed": 2.3988548239896583,
+          "velocity": [
+            2.2541861764397613,
+            0,
+            0.8204566707184148
+          ]
+        },
+        "config_override": {
+          "dt": 0.0020833333333333333,
+          "frame_strides": {
+            "launch": 16
+          }
+        }
+      },
+      "result": {
+        "case": {
+          "id": "near-threshold-480",
+          "kind": "launch",
+          "friction": 0.4,
+          "restitution": 0.4,
+          "action": {
+            "id": "a20-x0.75",
+            "angle": 20,
+            "speed": 2.3988548239896583,
+            "velocity": [
+              2.2541861764397613,
+              0,
+              0.8204566707184148
+            ]
+          },
+          "config_override": {
+            "dt": 0.0020833333333333333,
+            "frame_strides": {
+              "launch": 16
+            }
+          }
+        },
+        "outcome": "tray_contact_without_retention",
+        "retained": false,
+        "wall_seconds": 0.9880995410000004,
+        "rgb_features": null
+      },
+      "manifest_sha256": "137739e36e1a063e4c61890d8b665d9656cc32a3ad741d1ab221ef48ec6b72de"
+    }
+  ],
+  "retries": 0
+}

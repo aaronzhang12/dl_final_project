@@ -1,8 +1,13 @@
 # Parcel handoff pilot
 
-Implements the reference-scene/probe milestone of [the pilot assignment](../PARCEL_HANDOFF_PILOT.md).
+Implements the bounded probe and launch screen from [the pilot assignment](../PARCEL_HANDOFF_PILOT.md).
 This is an isolated CPU PyBullet project; it does not use SoftGym or any existing
 campaign reservation. No neural training is implemented.
+
+**Current status: closed at the scientific stop gate.** The repaired RGB probes
+pass their measurement audit; the 135-launch screen has two settings with no
+retained action and an adaptation gain confined to one extreme setting. Read the
+[complete report and renders](results/report.md). No confirmation or training ran.
 
 ## Local development smoke
 
@@ -36,19 +41,18 @@ config on resume, and blocks automatic retries. A crash leaves its reservation
 unresolved. Do not remove a lock from a live process. Outputs are ignored by Git.
 The local smoke is development data and cannot support an adaptation claim.
 
-## Remaining gates
+## Campaign and analysis
 
-Review probe renders and RGB/state agreement; verify distinct skid/rebound levels
-and orientation reliability. Check representative success, bounce, and threshold
-at 1/480 s. Freeze settings/action table, explicit development/confirmation
-perturbations and the provisional 10-point gain criterion before screening.
-Then implement scored `screen`/`confirm` commands and grouped RGB descriptor
-selection, respecting the assignment's stop rules. No scored commands are exposed
-yet; running the smoke is not running the 135-cell screen.
+`python -m parcel_handoff.scripts.campaign --plan <plan> --output <directory>`
+was used for bounded local CPU launch execution. The closed campaign registry now
+rejects further runs. See `PROTOCOL.md` for limits and `results/report.md` for
+analysis-only reproduction commands and source provenance. Historical run
+resumption requires its recorded source revision; do not clear a ledger to bypass
+a source mismatch. The smoke commands above describe initial development usage,
+not a request to repeat or expand a closed pilot.
 
-Oscar orchestration must use a separate parcel ledger, CPU allocation, immutable
-pushed source snapshot, locks and duplicate checks. Profile local CPU smoke first;
-do not reuse the liquid/cloth GPU budgets or submit directly with sbatch.
+No Oscar jobs were needed. Any future cluster work must use a separately authorized
+plan and dedicated parcel ledger with immutable source, locks and duplicate checks.
 
 ## macOS build note
 
@@ -77,4 +81,5 @@ from the resolved config. Default smoke behavior remains unchanged.
 Higher sampling fixes the frame-count shortage but not high-friction measurement
 accuracy at 320×240. A returned `rgb_features.valid` means the numerical fit had
 enough unclipped samples; it does **not** certify accurate physical measurement.
-The current high-friction fit remains unresolved after diagnostic review.
+That low-resolution fit remained unresolved. The subsequent fixed-camera resolution
+repair passed; see the current report linked above.

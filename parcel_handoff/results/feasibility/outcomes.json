@@ -1,0 +1,813 @@
+[
+  {
+    "id": "candidate-success-240",
+    "case": {
+      "id": "candidate-success-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    "retained": false,
+    "outcome": "tray_contact_without_retention",
+    "first_contact": {
+      "t": 0.30416666666666664,
+      "position": [
+        0.5975822582561838,
+        -1.804755632695682e-07,
+        0.06615069863001466
+      ],
+      "quaternion": [
+        1.2610555813020913e-06,
+        0.06847998219524723,
+        1.4508295131798572e-06,
+        0.9976524906172707
+      ],
+      "velocity": [
+        1.2486738993127413,
+        -4.331413518469637e-05,
+        -0.45036928454063485
+      ],
+      "angular_velocity": [
+        0.0006057807786056474,
+        32.89613681444869,
+        0.0006969436122796918
+      ],
+      "contacts": [
+        "near_rim"
+      ],
+      "contained": false,
+      "supported": false,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        0.8571223310485194,
+        8.99935867299606e-05,
+        0.049406717898955135
+      ],
+      "quaternion": [
+        -0.00026624484614926053,
+        0.9936119370679344,
+        5.689110789178235e-06,
+        0.1128505542628086
+      ],
+      "velocity": [
+        -1.3835818917640351e-05,
+        1.1202329103064562e-05,
+        -1.323855529151985e-06
+      ],
+      "angular_velocity": [
+        -5.6394780359374244e-09,
+        1.635010841944089e-05,
+        2.7342334635904842e-05
+      ],
+      "contacts": [
+        "far_rim",
+        "tray_floor"
+      ],
+      "contained": false,
+      "supported": true,
+      "settled": false
+    },
+    "diagnostics": {
+      "reason": "rim_interference",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 2.1013234797528684,
+      "actual_angle_degrees": 20.0,
+      "pre_contact": {
+        "t": 0.3,
+        "position": [
+          0.5923794503423807,
+          0.0,
+          0.06802723731560063
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          1.9745981678079376,
+          0.0,
+          -2.224305042281332
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": false,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.16574700527471706,
+      "settle_time": null
+    },
+    "wall_seconds": 1.001593625
+  },
+  {
+    "id": "candidate-success-480",
+    "case": {
+      "id": "candidate-success-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    },
+    "retained": true,
+    "outcome": "retained",
+    "first_contact": {
+      "t": 0.30416666666666664,
+      "position": [
+        0.5991608136555933,
+        -1.0623696123039925e-07,
+        0.06531251314592881
+      ],
+      "quaternion": [
+        8.138330417868952e-07,
+        0.0352380014546062,
+        9.214269386944994e-07,
+        0.9993789487736741
+      ],
+      "velocity": [
+        1.2804562225335183,
+        -5.0993741390591644e-05,
+        -0.5298250591609783
+      ],
+      "angular_velocity": [
+        0.0007814414985479707,
+        33.83548620987736,
+        0.0008847530277155346
+      ],
+      "contacts": [
+        "near_rim"
+      ],
+      "contained": false,
+      "supported": false,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        0.673029178882294,
+        -0.0005842875520531518,
+        0.02998924235689207
+      ],
+      "quaternion": [
+        -7.957685308829611e-06,
+        4.585714605508883e-08,
+        -0.0068123925718694515,
+        0.9999767953528321
+      ],
+      "velocity": [
+        3.1639130451452876e-05,
+        5.847235213790273e-05,
+        2.8443205776773617e-10
+      ],
+      "angular_velocity": [
+        5.312727086535422e-09,
+        3.8920164825170944e-10,
+        0.00023865507036649003
+      ],
+      "contacts": [
+        "tray_floor"
+      ],
+      "contained": true,
+      "supported": true,
+      "settled": true
+    },
+    "diagnostics": {
+      "reason": "retained",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a20-x0.63",
+        "angle": 20,
+        "speed": 2.1013234797528684,
+        "velocity": [
+          1.9745981678079376,
+          0,
+          0.718694957718669
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 2.1013234797528684,
+      "actual_angle_degrees": 20.0,
+      "pre_contact": {
+        "t": 0.3020833333333333,
+        "position": [
+          0.5964931965253151,
+          0.0,
+          0.06641631535251419
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          1.9745981678079376,
+          0.0,
+          -2.244742542281335
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": false,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.17987921213162747,
+      "settle_time": 1.0770833333333334
+    },
+    "wall_seconds": 0.9489285839999999
+  },
+  {
+    "id": "hard-bounce-240",
+    "case": {
+      "id": "hard-bounce-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    "retained": false,
+    "outcome": "tray_contact_without_retention",
+    "first_contact": {
+      "t": 0.2375,
+      "position": [
+        0.7523576817385134,
+        2.6506672959615552e-09,
+        0.03560677376580413
+      ],
+      "quaternion": [
+        -2.807493280499422e-07,
+        -2.029346314716121e-08,
+        4.0187913426136596e-08,
+        0.9999999999999596
+      ],
+      "velocity": [
+        1.5518776816213034,
+        6.361601510307733e-07,
+        1.7821257037929912
+      ],
+      "angular_velocity": [
+        -0.00013475967746397408,
+        -9.740862310637512e-06,
+        1.9290198444545827e-05
+      ],
+      "contacts": [
+        "tray_floor"
+      ],
+      "contained": true,
+      "supported": true,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        1.6062119808752962,
+        0.1993471463783325,
+        -0.4319700477100645
+      ],
+      "quaternion": [
+        -0.29968891222996674,
+        0.0006904537942050218,
+        -0.00038392203620470755,
+        0.9540366511638049
+      ],
+      "velocity": [
+        0.0007941646212742567,
+        0.39295420625860245,
+        -0.865683818000667
+      ],
+      "angular_velocity": [
+        -6.54344243798158,
+        0.014617110158546031,
+        0.0014159474814503816
+      ],
+      "contacts": [],
+      "contained": false,
+      "supported": false,
+      "settled": false
+    },
+    "diagnostics": {
+      "reason": "bounce_out",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 3.1966779631361053,
+      "actual_angle_degrees": 0.0,
+      "pre_contact": {
+        "t": 0.23333333333333334,
+        "position": [
+          0.7458915247317579,
+          0.0,
+          0.028181249999999998
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          3.1966779631361053,
+          0.0,
+          -2.2890000000000015
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": true,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.19378867069538175,
+      "settle_time": null
+    },
+    "wall_seconds": 0.88688425
+  },
+  {
+    "id": "hard-bounce-480",
+    "case": {
+      "id": "hard-bounce-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.75,
+      "action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    },
+    "retained": false,
+    "outcome": "tray_contact_without_retention",
+    "first_contact": {
+      "t": 0.2375,
+      "position": [
+        0.7556777453291368,
+        1.2720372953689516e-09,
+        0.029733567914229393
+      ],
+      "quaternion": [
+        -2.2999703451763285e-07,
+        4.597723985370134e-09,
+        2.5034516784549137e-08,
+        0.9999999999999732
+      ],
+      "velocity": [
+        1.5007079236067633,
+        6.105779017770968e-07,
+        1.9100500988303781
+      ],
+      "angular_velocity": [
+        -0.0002207971531369295,
+        4.413815025955368e-06,
+        2.4033136113167383e-05
+      ],
+      "contacts": [
+        "tray_floor"
+      ],
+      "contained": true,
+      "supported": true,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        1.640793507717073,
+        0.18023587390690252,
+        -0.4700098889030852
+      ],
+      "quaternion": [
+        1.6134358582490082e-07,
+        -2.499689710038859e-07,
+        -0.24063095867596312,
+        0.9706166811499782
+      ],
+      "velocity": [
+        3.9314494834729064e-07,
+        6.23083987958049e-06,
+        -6.511423344957024e-13
+      ],
+      "angular_velocity": [
+        1.705715502782037e-10,
+        -3.542563510122502e-11,
+        -5.5947614027918936e-05
+      ],
+      "contacts": [
+        "catch_floor"
+      ],
+      "contained": false,
+      "supported": false,
+      "settled": false
+    },
+    "diagnostics": {
+      "reason": "bounce_out",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a0-x0.75",
+        "angle": 0,
+        "speed": 3.1966779631361053,
+        "velocity": [
+          3.1966779631361053,
+          0,
+          0.0
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 3.1966779631361053,
+      "actual_angle_degrees": 0.0,
+      "pre_contact": {
+        "t": 0.23541666666666666,
+        "position": [
+          0.7525512704882894,
+          0.0,
+          0.025754296874999437
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          3.1966779631361053,
+          0.0,
+          -2.3094375000000036
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": true,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.21369679018761478,
+      "settle_time": null
+    },
+    "wall_seconds": 0.9601032919999994
+  },
+  {
+    "id": "near-threshold-240",
+    "case": {
+      "id": "near-threshold-240",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "config_override": {
+        "dt": 0.004166666666666667,
+        "frame_strides": {
+          "launch": 8
+        }
+      }
+    },
+    "retained": false,
+    "outcome": "tray_contact_without_retention",
+    "first_contact": {
+      "t": 0.3375,
+      "position": [
+        0.754710703207335,
+        -1.50034834892179e-08,
+        0.026489142221272213
+      ],
+      "quaternion": [
+        -9.003293435852275e-07,
+        1.5738406072413628e-07,
+        9.127991345565315e-08,
+        0.9999999999995781
+      ],
+      "velocity": [
+        0.7956746545794207,
+        -3.6008360374122967e-06,
+        1.1558604756321653
+      ],
+      "angular_velocity": [
+        -0.00043215808492097,
+        7.554434914759604e-05,
+        4.381435845871966e-05
+      ],
+      "contacts": [
+        "tray_floor"
+      ],
+      "contained": true,
+      "supported": true,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        0.9263681226563555,
+        -1.5249238087088907e-05,
+        0.06258482105329483
+      ],
+      "quaternion": [
+        -1.3723205513809773e-06,
+        -0.198091626335622,
+        4.973113237584589e-05,
+        0.9801835058297194
+      ],
+      "velocity": [
+        1.600336973820668e-07,
+        -1.6384677192458682e-07,
+        4.6532171434701675e-06
+      ],
+      "angular_velocity": [
+        -5.943683448904979e-05,
+        -5.607082845906278e-05,
+        3.3163331232306036e-05
+      ],
+      "contacts": [
+        "far_rim",
+        "tray_floor"
+      ],
+      "contained": false,
+      "supported": true,
+      "settled": false
+    },
+    "diagnostics": {
+      "reason": "rim_interference",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 2.3988548239896588,
+      "actual_angle_degrees": 20.0,
+      "pre_contact": {
+        "t": 0.3333333333333333,
+        "position": [
+          0.7513953921465875,
+          0.0,
+          0.021673056906138192
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          2.2541861764397613,
+          0.0,
+          -2.449543329281587
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": true,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.09219265604502484,
+      "settle_time": null
+    },
+    "wall_seconds": 0.8698856250000002
+  },
+  {
+    "id": "near-threshold-480",
+    "case": {
+      "id": "near-threshold-480",
+      "kind": "launch",
+      "friction": 0.4,
+      "restitution": 0.4,
+      "action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "config_override": {
+        "dt": 0.0020833333333333333,
+        "frame_strides": {
+          "launch": 16
+        }
+      }
+    },
+    "retained": false,
+    "outcome": "tray_contact_without_retention",
+    "first_contact": {
+      "t": 0.33541666666666664,
+      "position": [
+        0.753052820330626,
+        -7.500955844499498e-09,
+        0.027530496054544353
+      ],
+      "quaternion": [
+        -4.507768871326941e-07,
+        7.877543553262535e-08,
+        4.569770542297428e-08,
+        0.9999999999998942
+      ],
+      "velocity": [
+        0.7955655283384686,
+        -3.6004588053597587e-06,
+        1.1765707912350853
+      ],
+      "angular_velocity": [
+        -0.0004327458116474015,
+        7.562441811132298e-05,
+        4.386979720605685e-05
+      ],
+      "contacts": [
+        "tray_floor"
+      ],
+      "contained": true,
+      "supported": true,
+      "settled": false
+    },
+    "final": {
+      "t": 3.0,
+      "position": [
+        0.9285055026459393,
+        -1.076063612524418e-05,
+        0.06336052379246712
+      ],
+      "quaternion": [
+        -2.381704063579791e-06,
+        -0.20344697224679592,
+        2.5717684276657927e-05,
+        0.9790859659991761
+      ],
+      "velocity": [
+        1.1913453510234956e-06,
+        -4.982642892304805e-07,
+        5.210311547314272e-07
+      ],
+      "angular_velocity": [
+        -1.3750250600824355e-05,
+        -1.7283230244812118e-05,
+        2.413286834848691e-05
+      ],
+      "contacts": [
+        "far_rim",
+        "tray_floor"
+      ],
+      "contained": false,
+      "supported": true,
+      "settled": false
+    },
+    "diagnostics": {
+      "reason": "rim_interference",
+      "reason_is_trace_heuristic": true,
+      "commanded_action": {
+        "id": "a20-x0.75",
+        "angle": 20,
+        "speed": 2.3988548239896583,
+        "velocity": [
+          2.2541861764397613,
+          0,
+          0.8204566707184148
+        ]
+      },
+      "perturbation": {},
+      "actual_speed": 2.3988548239896588,
+      "actual_angle_degrees": 20.0,
+      "pre_contact": {
+        "t": 0.3333333333333333,
+        "position": [
+          0.7513953921465876,
+          0.0,
+          0.025079306906137924
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "velocity": [
+          2.2541861764397613,
+          0.0,
+          -2.449543329281588
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "contacts": [],
+        "contained": true,
+        "supported": false,
+        "settled": false
+      },
+      "max_height_after_floor": 0.09686663688871075,
+      "settle_time": null
+    },
+    "wall_seconds": 0.9880995410000004
+  }
+]

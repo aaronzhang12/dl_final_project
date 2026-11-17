@@ -58,3 +58,10 @@ shared policy is close to oracle, or the apparent effect depends on a single
 extreme setting/lucky repeat. Report an inconclusive comparison if the shared
 baseline is evidently underselected. Do not rescue a negative result by retuning
 hardware, contact settings or the success criterion.
+
+## Closure — 2026-11-17
+
+Closed after the 135-launch screen: two settings have no retained action, and the
+only nominal adaptation gain is confined to the high-friction/high-rebound cell.
+No shared challenge, development, confirmation or training follows this stop gate.
+See `results/report.md`; preserve remaining allowances as unused.

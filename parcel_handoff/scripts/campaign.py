@@ -27,6 +27,7 @@ def run(plan_path, output):
     lock=registry_path.parent/'.campaign.lock'; fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY)
     try:
         registry=json.loads(registry_path.read_text()) if registry_path.exists() else {}
+        if registry.get('_closed'):raise ValueError('Pilot closed at scientific stop gate; no further submissions')
         registered=registry.get(stage)
         intent=dict(plan_hash=digest(plan),output=str(base.resolve()),attempts=len(cases))
         if registered is not None and registered!=intent:raise ValueError('Stage already reserved; resume its recorded plan/output')

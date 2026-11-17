@@ -1,0 +1,25 @@
+{
+  "feasibility": {
+    "plan_hash": "fb12656ced5d7ed51dc6624505b8fe9650839871589bc8d361d8a0c9f0364ea2",
+    "output": "/Users/aaronzhang/Desktop/dl_final_project/parcel_handoff/runs/feasibility",
+    "attempts": 6
+  },
+  "screen": {
+    "plan_hash": "3dae00c1357363a425358d2fdf104505d7c4e1d9993d9732052134cb28571dbd",
+    "output": "/Users/aaronzhang/Desktop/dl_final_project/parcel_handoff/runs/screen",
+    "attempts": 135
+  },
+  "_closed": {
+    "date": "2026-11-17",
+    "reason": "Two settings lack retained actions; nominal adaptation benefit confined to one extreme setting; no confirmation or training justified",
+    "executed_stages": [
+      "feasibility",
+      "screen"
+    ],
+    "unused_stages": [
+      "shared_challenge",
+      "development",
+      "confirmation"
+    ]
+  }
+}
