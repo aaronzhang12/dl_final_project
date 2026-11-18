@@ -1,0 +1,157 @@
+{
+  "status": "Protocol frozen before outcomes; archive-dependent axis IDs not resolved",
+  "authors_repository_commit": "bf3c3bcb88ae3a3948037ff27f81e166d96d924d",
+  "lengths_m_requested": [
+    1.0,
+    0.8
+  ],
+  "length_rule": "Nearest available value; lower numerical length on exact tie; all densities; analyze lengths separately",
+  "target_seed": 0,
+  "target_rule": "Cartesian 5x5 grid at centers of five equal bins over published [-3,3] m raster workspace, both axes; shared across all densities and both lengths; no reachable-goal filtering",
+  "target_coordinates_m": [
+    [
+      -2.4,
+      -2.4
+    ],
+    [
+      -2.4,
+      -1.2
+    ],
+    [
+      -2.4,
+      0.0
+    ],
+    [
+      -2.4,
+      1.2
+    ],
+    [
+      -2.4,
+      2.4
+    ],
+    [
+      -1.2,
+      -2.4
+    ],
+    [
+      -1.2,
+      -1.2
+    ],
+    [
+      -1.2,
+      0.0
+    ],
+    [
+      -1.2,
+      1.2
+    ],
+    [
+      -1.2,
+      2.4
+    ],
+    [
+      0.0,
+      -2.4
+    ],
+    [
+      0.0,
+      -1.2
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.2
+    ],
+    [
+      0.0,
+      2.4
+    ],
+    [
+      1.2,
+      -2.4
+    ],
+    [
+      1.2,
+      -1.2
+    ],
+    [
+      1.2,
+      0.0
+    ],
+    [
+      1.2,
+      1.2
+    ],
+    [
+      1.2,
+      2.4
+    ],
+    [
+      2.4,
+      -2.4
+    ],
+    [
+      2.4,
+      -1.2
+    ],
+    [
+      2.4,
+      0.0
+    ],
+    [
+      2.4,
+      1.2
+    ],
+    [
+      2.4,
+      2.4
+    ]
+  ],
+  "target_limitation": "Raster workspace is broader than rope-specific reachable goal masks. Retain all goals, including unreachable ones; distinguish this from the authors reachable-goal benchmark.",
+  "banks": {
+    "coarse": "sorted unique round-to-even(linspace(0,n_axis-1,9)) per axis; Cartesian product",
+    "dense": "union coarse axis indices with sorted unique round-to-even(linspace(0,n_axis-1,17)); Cartesian product"
+  },
+  "validity": "Requested coordinate equals nn_valid_action at every included density, nn_dist zero; all three starts present and nonempty; exclude missing/invalid cells explicitly, never treat them as large misses",
+  "coverage": "Report requested, identity mapped, fully recorded candidates per length and bank; flag retention below 50%; retain all densities",
+  "score": "100 * min Euclidean distance between occupied trajectory grid coordinates and floating target grid coordinate / mean(grid_shape/(high-low)); archive transformer overrides expected scale; do not round or clip in-workspace targets",
+  "expected_not_verified_transformer": {
+    "low": [
+      -3,
+      -3
+    ],
+    "high": [
+      3,
+      3
+    ],
+    "grid_shape": [
+      256,
+      256
+    ],
+    "cm_per_pixel": 2.34375
+  },
+  "primary_held_out_start": 2,
+  "stability_held_out_starts": [
+    0,
+    1
+  ],
+  "starts": "Require exactly 3 explicit stored start indices; no evaluator random-start shortcut",
+  "selection": "Other two starts only; shared averages equally over densities and starts; aware averages starts separately for each density",
+  "tie_rule": "Exact equal means: lexicographically smallest original 3D grid coordinate; both selectors identical tie rule",
+  "report": [
+    "mean held-out cm each selector",
+    "mean and median paired gain cm",
+    "hit rate <=5cm",
+    "same action fraction",
+    "density,target,start breakdown",
+    "coarse/dense and length separate",
+    "gain heatmaps",
+    "median gain and shared-win path overlays"
+  ],
+  "example_rule": "Primary start 2 per length/bank: closest to median paired gain, then lowest target ID and density ID; shared-win example closest to median of negative gains with same tie rule",
+  "decision": "Recommend RGB probes only for several-centimeter repeatable gains across multiple densities and targets surviving dense bank; interpret versus 5cm radius, raster scale and start variation. Rotations are dependent stability checks, not independent replications.",
+  "execution": "CPU only; chunk aligned reads; score each trajectory against all 25 goals; cache scores; no training or simulator"
+}
