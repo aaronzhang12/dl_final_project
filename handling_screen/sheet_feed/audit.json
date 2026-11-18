@@ -1,0 +1,20 @@
+{
+  "n": 108,
+  "replay_max_abs_difference": 0.0,
+  "double_timestep_resolution": {
+    "median_p90_max_tip_change_mm": [
+      0.10150471133345215,
+      1.9817542137719069,
+      50.59475067265524
+    ],
+    "success_disagreement": 0.0
+  },
+  "nine_links_and_1800_hz": {
+    "median_p90_max_tip_change_mm": [
+      0.4930134875583022,
+      4.849716154073157,
+      86.6910048298961
+    ],
+    "success_disagreement": 0.037037037037037035
+  }
+}

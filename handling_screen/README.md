@@ -1,5 +1,7 @@
 # Which physical interactions are worth learning from?
 
+The newer pilots include the [swivel cart and loose-load tote](docking/README.md) and [flexible stock feeding](sheet_feed/README.md), with animated probes, execution replays and matched-material controls.
+
 The follow-up tests actual robot trajectory choices, mixed continuous object dynamics, nonuniform and combined probes, and visible carton reorientation. [Trajectory-selection experiments and replay animations](motion_v2/README.md)
 
 ## Shortlist

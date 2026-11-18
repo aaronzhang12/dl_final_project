@@ -1,0 +1,114 @@
+{
+  "pooled-31-scratch-8": {
+    "all_success": 0.3463541666666667,
+    "intermediate_success": 0.3020833333333333,
+    "source_range_success": 0.390625,
+    "log_rigidity_mae": 0.2858053424227599,
+    "intermediate_rigidity_order": 1.0
+  },
+  "pooled-31-scratch-36": {
+    "all_success": 0.4583333333333333,
+    "intermediate_success": 0.3385416666666667,
+    "source_range_success": 0.578125,
+    "log_rigidity_mae": 0.2630295691522521,
+    "intermediate_rigidity_order": 1.0
+  },
+  "pooled-31-pretrained-8": {
+    "all_success": 0.4192708333333333,
+    "intermediate_success": 0.3697916666666667,
+    "source_range_success": 0.46875,
+    "log_rigidity_mae": 0.35979820272118324,
+    "intermediate_rigidity_order": 0.8333333333333334
+  },
+  "pooled-31-pretrained-36": {
+    "all_success": 0.5104166666666666,
+    "intermediate_success": 0.3854166666666667,
+    "source_range_success": 0.6354166666666666,
+    "log_rigidity_mae": 0.33022884578906414,
+    "intermediate_rigidity_order": 0.8333333333333334
+  },
+  "ordered-31-scratch-8": {
+    "all_success": 0.515625,
+    "intermediate_success": 0.4739583333333333,
+    "source_range_success": 0.5572916666666666,
+    "log_rigidity_mae": 0.3946864325392638,
+    "intermediate_rigidity_order": 0.9166666666666666
+  },
+  "ordered-31-scratch-36": {
+    "all_success": 0.5338541666666666,
+    "intermediate_success": 0.46875,
+    "source_range_success": 0.5989583333333334,
+    "log_rigidity_mae": 0.3052969547310433,
+    "intermediate_rigidity_order": 0.8333333333333334
+  },
+  "ordered-31-pretrained-8": {
+    "all_success": 0.40625,
+    "intermediate_success": 0.3697916666666667,
+    "source_range_success": 0.4427083333333333,
+    "log_rigidity_mae": 0.3374439441979808,
+    "intermediate_rigidity_order": 0.875
+  },
+  "ordered-31-pretrained-36": {
+    "all_success": 0.5572916666666666,
+    "intermediate_success": 0.5416666666666666,
+    "source_range_success": 0.5729166666666666,
+    "log_rigidity_mae": 0.2837074450585491,
+    "intermediate_rigidity_order": 0.9166666666666666
+  },
+  "pooled-67-scratch-8": {
+    "all_success": 0.3619791666666667,
+    "intermediate_success": 0.3177083333333333,
+    "source_range_success": 0.40625,
+    "log_rigidity_mae": 0.3687840498226107,
+    "intermediate_rigidity_order": 1.0
+  },
+  "pooled-67-scratch-36": {
+    "all_success": 0.4635416666666667,
+    "intermediate_success": 0.3854166666666667,
+    "source_range_success": 0.5416666666666666,
+    "log_rigidity_mae": 0.3054802169398953,
+    "intermediate_rigidity_order": 0.9166666666666666
+  },
+  "pooled-67-pretrained-8": {
+    "all_success": 0.421875,
+    "intermediate_success": 0.3697916666666667,
+    "source_range_success": 0.4739583333333333,
+    "log_rigidity_mae": 0.43037075152948107,
+    "intermediate_rigidity_order": 0.7916666666666666
+  },
+  "pooled-67-pretrained-36": {
+    "all_success": 0.4765625,
+    "intermediate_success": 0.3489583333333333,
+    "source_range_success": 0.6041666666666666,
+    "log_rigidity_mae": 0.36156791315263526,
+    "intermediate_rigidity_order": 0.8333333333333334
+  },
+  "ordered-67-scratch-8": {
+    "all_success": 0.34375,
+    "intermediate_success": 0.3541666666666667,
+    "source_range_success": 0.3333333333333333,
+    "log_rigidity_mae": 0.40049880320557474,
+    "intermediate_rigidity_order": 0.875
+  },
+  "ordered-67-scratch-36": {
+    "all_success": 0.5286458333333334,
+    "intermediate_success": 0.4635416666666667,
+    "source_range_success": 0.59375,
+    "log_rigidity_mae": 0.36937827763735437,
+    "intermediate_rigidity_order": 0.9166666666666666
+  },
+  "ordered-67-pretrained-8": {
+    "all_success": 0.3723958333333333,
+    "intermediate_success": 0.3489583333333333,
+    "source_range_success": 0.3958333333333333,
+    "log_rigidity_mae": 0.43506456699865925,
+    "intermediate_rigidity_order": 0.75
+  },
+  "ordered-67-pretrained-36": {
+    "all_success": 0.5807291666666666,
+    "intermediate_success": 0.5,
+    "source_range_success": 0.6614583333333334,
+    "log_rigidity_mae": 0.3337534795439945,
+    "intermediate_rigidity_order": 0.75
+  }
+}
