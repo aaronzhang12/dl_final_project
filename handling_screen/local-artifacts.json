@@ -1,0 +1,52 @@
+{
+  "runtime": {
+    "python": "3.9.13",
+    "device": "Apple silicon CPU",
+    "pybullet": "3.2.7",
+    "torch": "2.5.1",
+    "pymunk": "6.9.0",
+    "numpy": "1.26.4"
+  },
+  "local_files": {
+    "runs.npz": {
+      "bytes": 959525,
+      "sha256": "186e2d3faa9d15debb8a86ea77c2a2cb74d6fd73496df563f570f94923b60c11"
+    },
+    "confirmation.npz": {
+      "bytes": 773065,
+      "sha256": "9c8fa8683388c13ae5b3c1faf13e09edb9273d3d4f15b04c8683303b0865bfa4"
+    },
+    "novel.npz": {
+      "bytes": 677525,
+      "sha256": "421e877bf6e7996e58b2d647c44be287475fdf9763daa1d3f5890109ff9ae665"
+    },
+    "granular.npz": {
+      "bytes": 2317435,
+      "sha256": "a96eb860ecce8ad81f8fe7f71a4db7891efa2b176ac47582ee4807c55614720e"
+    },
+    "granular-fresh.npz": {
+      "bytes": 1467969,
+      "sha256": "95c356f3fce6887d16b78034cfa2fc95e5f0fb3a2142efed37cb1804fe3a5a7d"
+    },
+    "granular-routing.npz": {
+      "bytes": 1232456,
+      "sha256": "6dd9fdf2a6dd39ee363a591c09c9e0b339b13a8f0fe0ac94990f8338318ea78d"
+    },
+    "runs-conveyor.npy": {
+      "bytes": 36992,
+      "sha256": "dd7657296e5dcd6af0553e272231194fc411847f5e4fd7c68b4804cfb75fd0a2"
+    },
+    "confirmation-conveyor.npy": {
+      "bytes": 27776,
+      "sha256": "07ce9d07ca256594d8727617b07ae98b8e98550232246110c09633684b4e67be"
+    },
+    "shock-encoder-11.pt": {
+      "bytes": 53238,
+      "sha256": "8bdfdb01d8a914e306afbcbfd2a83ed11f620183c036ffb6583ffc3b3f8a9062"
+    },
+    "shock-encoder-54.pt": {
+      "bytes": 53238,
+      "sha256": "ab1df8abd5613bf329af21149574a9d3e1d1e4f4e879c74608b1ef4ea317b44a"
+    }
+  }
+}

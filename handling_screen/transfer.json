@@ -1,0 +1,251 @@
+{
+  "16": {
+    "static": {
+      "mae_N": 2.1536376142273923,
+      "median_absolute_N": 1.7005481474595427,
+      "support_resample_mean_N": 2.276924380922818,
+      "support_resample_range_N": [
+        2.0397865830409065,
+        2.453894121519475
+      ]
+    },
+    "spectrum": {
+      "mae_N": 2.238455274071429,
+      "median_absolute_N": 1.7121322359955284,
+      "support_resample_mean_N": 2.1008052339804757,
+      "support_resample_range_N": [
+        1.6105294977067368,
+        2.838577010741398
+      ]
+    },
+    "ordered_trajectory": {
+      "mae_N": 2.3554436157933893,
+      "median_absolute_N": 1.9492623992864009,
+      "support_resample_mean_N": 2.6389808396685703,
+      "support_resample_range_N": [
+        2.0326801472012335,
+        3.810002349244015
+      ]
+    },
+    "random11": {
+      "mae_N": 1.9641411380677603,
+      "median_absolute_N": 1.59290401327877,
+      "support_resample_mean_N": 2.143450860237036,
+      "support_resample_range_N": [
+        1.8743248844582538,
+        2.57053850846571
+      ]
+    },
+    "frozen11": {
+      "mae_N": 1.7656213162602776,
+      "median_absolute_N": 1.4103228778082206,
+      "support_resample_mean_N": 1.7065122542774644,
+      "support_resample_range_N": [
+        1.5441870689074928,
+        2.1167198947418795
+      ]
+    },
+    "random54": {
+      "mae_N": 2.2170156347466854,
+      "median_absolute_N": 1.8267842840425106,
+      "support_resample_mean_N": 2.397344926178952,
+      "support_resample_range_N": [
+        1.9743595663229152,
+        2.877687462648014
+      ]
+    },
+    "frozen54": {
+      "mae_N": 1.5850324901144979,
+      "median_absolute_N": 1.2584766634747453,
+      "support_resample_mean_N": 1.7361107300857423,
+      "support_resample_range_N": [
+        1.5009121784217585,
+        2.282728286797042
+      ]
+    },
+    "spectral_frozen11": {
+      "mae_N": 2.164746627052746,
+      "median_absolute_N": 1.6433149885389464,
+      "support_resample_mean_N": 1.6247240295612322,
+      "support_resample_range_N": [
+        1.5001398050056982,
+        1.8263915315066384
+      ]
+    },
+    "spectral_frozen54": {
+      "mae_N": 1.9746142150194228,
+      "median_absolute_N": 1.471460227896296,
+      "support_resample_mean_N": 1.8038023491725823,
+      "support_resample_range_N": [
+        1.5515186507126129,
+        2.1212911619584798
+      ]
+    }
+  },
+  "64": {
+    "static": {
+      "mae_N": 2.0379256229812026,
+      "median_absolute_N": 1.6183716024513197,
+      "support_resample_mean_N": 2.065034873192426,
+      "support_resample_range_N": [
+        1.9936594828657093,
+        2.210011420548554
+      ]
+    },
+    "spectrum": {
+      "mae_N": 1.805144980073597,
+      "median_absolute_N": 1.4379059100129932,
+      "support_resample_mean_N": 1.662079736658456,
+      "support_resample_range_N": [
+        1.5477650811542114,
+        1.95008490070106
+      ]
+    },
+    "ordered_trajectory": {
+      "mae_N": 1.757899887534145,
+      "median_absolute_N": 1.4024673841271422,
+      "support_resample_mean_N": 1.7678535818051944,
+      "support_resample_range_N": [
+        1.579892648084705,
+        1.8883800492271783
+      ]
+    },
+    "random11": {
+      "mae_N": 1.8075885628206205,
+      "median_absolute_N": 1.483614741012555,
+      "support_resample_mean_N": 1.8144545190721175,
+      "support_resample_range_N": [
+        1.7119343154082691,
+        1.9404496069982258
+      ]
+    },
+    "frozen11": {
+      "mae_N": 1.4659819652312995,
+      "median_absolute_N": 1.194090677377205,
+      "support_resample_mean_N": 1.4531498891905674,
+      "support_resample_range_N": [
+        1.4090306284868848,
+        1.5704525593983025
+      ]
+    },
+    "random54": {
+      "mae_N": 1.9511526027878574,
+      "median_absolute_N": 1.5408849952478119,
+      "support_resample_mean_N": 1.9711034630384403,
+      "support_resample_range_N": [
+        1.8653183034590313,
+        2.111790736703875
+      ]
+    },
+    "frozen54": {
+      "mae_N": 1.4078702637110843,
+      "median_absolute_N": 1.163121916580879,
+      "support_resample_mean_N": 1.4165832625372015,
+      "support_resample_range_N": [
+        1.3649159762715188,
+        1.492936823918265
+      ]
+    },
+    "spectral_frozen11": {
+      "mae_N": 1.5243037466267437,
+      "median_absolute_N": 1.1585986385027995,
+      "support_resample_mean_N": 1.4812896607476507,
+      "support_resample_range_N": [
+        1.427810692170735,
+        1.592278032374569
+      ]
+    },
+    "spectral_frozen54": {
+      "mae_N": 1.6197829261489967,
+      "median_absolute_N": 1.1926918120076682,
+      "support_resample_mean_N": 1.5220531062753186,
+      "support_resample_range_N": [
+        1.4378047333451898,
+        1.6224651771097582
+      ]
+    }
+  },
+  "160": {
+    "static": {
+      "mae_N": 2.0179742746102955,
+      "median_absolute_N": 1.5818303555114914,
+      "support_resample_mean_N": 2.017974274610296,
+      "support_resample_range_N": [
+        2.0179742746102955,
+        2.0179742746102964
+      ]
+    },
+    "spectrum": {
+      "mae_N": 1.5010732095252142,
+      "median_absolute_N": 1.1654159107849709,
+      "support_resample_mean_N": 1.501073209525214,
+      "support_resample_range_N": [
+        1.5010732095252137,
+        1.501073209525215
+      ]
+    },
+    "ordered_trajectory": {
+      "mae_N": 1.5780614579174908,
+      "median_absolute_N": 1.2084767333292605,
+      "support_resample_mean_N": 1.57806145791749,
+      "support_resample_range_N": [
+        1.5780614579174879,
+        1.5780614579174923
+      ]
+    },
+    "random11": {
+      "mae_N": 1.7367650378551227,
+      "median_absolute_N": 1.360411509206843,
+      "support_resample_mean_N": 1.7367648927489956,
+      "support_resample_range_N": [
+        1.7367647548997023,
+        1.7367650825235839
+      ]
+    },
+    "frozen11": {
+      "mae_N": 1.3882136266741119,
+      "median_absolute_N": 1.0858785767765258,
+      "support_resample_mean_N": 1.3882135325046019,
+      "support_resample_range_N": [
+        1.388213145091559,
+        1.3882138938088344
+      ]
+    },
+    "random54": {
+      "mae_N": 1.907364667775055,
+      "median_absolute_N": 1.4927520776565566,
+      "support_resample_mean_N": 1.9073646121206402,
+      "support_resample_range_N": [
+        1.9073644161160626,
+        1.9073649260929193
+      ]
+    },
+    "frozen54": {
+      "mae_N": 1.3568757274713286,
+      "median_absolute_N": 1.1431343452825073,
+      "support_resample_mean_N": 1.3568757777789955,
+      "support_resample_range_N": [
+        1.3568753298295833,
+        1.3568760317832937
+      ]
+    },
+    "spectral_frozen11": {
+      "mae_N": 1.4288013738786143,
+      "median_absolute_N": 1.0772758823859618,
+      "support_resample_mean_N": 1.428801436013217,
+      "support_resample_range_N": [
+        1.4288010606838994,
+        1.4288016739860363
+      ]
+    },
+    "spectral_frozen54": {
+      "mae_N": 1.4408023153235796,
+      "median_absolute_N": 1.19512391326339,
+      "support_resample_mean_N": 1.4408022813995047,
+      "support_resample_range_N": [
+        1.4408021918026839,
+        1.4408023663132241
+      ]
+    }
+  }
+}
