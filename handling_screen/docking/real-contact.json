@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "83953ede5e3d0ac153e44ade77218b2d7b6f343ac4df02cb9a1b359e153fe7eb",
+  "trials_in_archive": 44,
+  "matched_pairs": 1,
+  "results": [
+    {
+      "trial": "motion_surface=plywood_shape=rect1_a=0_v=100_i=3.000_s=0.200_t=0.000.json",
+      "displacement_mm": 37.89391770903267,
+      "yaw_deg": -27.061736076498466,
+      "body_frame_xy_mm": [
+        -34.973058447553406,
+        14.588837587791344
+      ]
+    },
+    {
+      "trial": "motion_surface=plywood_shape=rect1_a=0_v=100_i=3.000_s=0.200_t=-0.349.json",
+      "displacement_mm": 45.058366868745054,
+      "yaw_deg": -16.954491169080512,
+      "body_frame_xy_mm": [
+        -41.83220325993077,
+        16.742855052178502
+      ]
+    }
+  ]
+}

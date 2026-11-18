@@ -1,0 +1,12 @@
+{
+  "cart": {
+    "sampled": 192,
+    "geometric_overlap_at_a_sample": 94,
+    "overlap_but_no_contact_flag": 6
+  },
+  "tote": {
+    "sampled": 192,
+    "geometric_overlap_at_a_sample": 71,
+    "overlap_but_no_contact_flag": 0
+  }
+}
