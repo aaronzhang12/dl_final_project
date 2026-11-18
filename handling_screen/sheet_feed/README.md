@@ -2,7 +2,9 @@
 
 A gripper holds the back of a blank and advances it toward a 10 mm-high horizontal inlet. A flexible leading edge can droop below the opening, stick against the entrance, or pass above a guide. The robot chooses its clamp height, pitch and feed duration. Before feeding, it can hold a fresh blank horizontally and watch it sag, then flick the clamp in a second independent probe. The question is whether a representation of bending behavior helps choose the first feed on a new stock. Paper jamming at guide plates and the effects of sheet curvature are documented in the machine-design literature. [Engineering study of sheet sticking and jamming](https://www.jstage.jst.go.jp/article/kikaic1979/61/590/61_590_3945/_article/-char/en)
 
-![Matched stock with two bending rigidities, first with a common recipe, then a selected recipe](sheet.gif)
+![Side view of matched sheets sagging, approaching the slot and ending the feed](feed-sequence.png)
+
+[Watch the sheet enter the slot](sheet.gif). The separate [friction test](tilt.gif) shows a stock-faced sled sliding on an inclined sample of the guide surface.
 
 The two panels have the same length, mass per length, guide friction and camera. The green dot is the leading edge. It must reach at least 18 mm into the channel by 1.42 seconds, finish inside the opening and avoid bypassing the outside of either jaw at any earlier step. The GIF shows the first matched pair in the evaluation bank, including misses. Colors and labels in this enlarged replay aid interpretation. The models see 17 separate 48 × 40 RGB frames per probe, with no inertia, rigidity, friction, contact or machine labels.
 
