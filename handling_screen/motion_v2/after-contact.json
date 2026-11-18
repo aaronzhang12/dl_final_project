@@ -1,0 +1,32 @@
+{
+  "static31": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.08024921541069727,
+    "after_contact_dx_mae_mm": 49.65429543064431
+  },
+  "static67": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.08045653055651705,
+    "after_contact_dx_mae_mm": 49.7605395009565
+  },
+  "pooled31": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.05194085296145857,
+    "after_contact_dx_mae_mm": 25.117292150976418
+  },
+  "pooled67": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.04784980940625599,
+    "after_contact_dx_mae_mm": 23.575345428553135
+  },
+  "ordered31": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.053575924869600035,
+    "after_contact_dx_mae_mm": 24.835533291188202
+  },
+  "ordered67": {
+    "engaged_fraction": 0.8944444444444445,
+    "contact_brier": 0.044014751452888856,
+    "after_contact_dx_mae_mm": 23.865726465140696
+  }
+}

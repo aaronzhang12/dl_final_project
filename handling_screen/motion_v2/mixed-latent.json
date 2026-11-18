@@ -1,0 +1,58 @@
+{
+  "static31": {
+    "ballast_sign_accuracy": 0.5875,
+    "friction_level_accuracy": 0.6
+  },
+  "static67": {
+    "ballast_sign_accuracy": 0.625,
+    "friction_level_accuracy": 0.60625
+  },
+  "pooled31": {
+    "ballast_sign_accuracy": 0.79375,
+    "friction_level_accuracy": 0.68125
+  },
+  "pooled67": {
+    "ballast_sign_accuracy": 0.875,
+    "friction_level_accuracy": 0.65625
+  },
+  "ordered31": {
+    "ballast_sign_accuracy": 0.86875,
+    "friction_level_accuracy": 0.61875
+  },
+  "ordered67": {
+    "ballast_sign_accuracy": 0.875,
+    "friction_level_accuracy": 0.65
+  },
+  "endpoints31": {
+    "ballast_sign_accuracy": 0.80625,
+    "friction_level_accuracy": 0.61875
+  },
+  "endpoints67": {
+    "ballast_sign_accuracy": 0.8875,
+    "friction_level_accuracy": 0.625
+  },
+  "tracked31": {
+    "ballast_sign_accuracy": 0.75625,
+    "friction_level_accuracy": 0.59375
+  },
+  "tracked67": {
+    "ballast_sign_accuracy": 0.79375,
+    "friction_level_accuracy": 0.60625
+  },
+  "nudge31": {
+    "ballast_sign_accuracy": 0.85,
+    "friction_level_accuracy": 0.625
+  },
+  "nudge67": {
+    "ballast_sign_accuracy": 0.88125,
+    "friction_level_accuracy": 0.59375
+  },
+  "pulse31": {
+    "ballast_sign_accuracy": 0.61875,
+    "friction_level_accuracy": 0.625
+  },
+  "pulse67": {
+    "ballast_sign_accuracy": 0.6375,
+    "friction_level_accuracy": 0.5875
+  }
+}

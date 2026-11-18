@@ -1,5 +1,7 @@
 # Which physical interactions are worth learning from?
 
+The follow-up tests actual robot trajectory choices, mixed continuous object dynamics, nonuniform and combined probes, and visible carton reorientation. [Trajectory-selection experiments and replay animations](motion_v2/README.md)
+
 ## Shortlist
 
 1. **Opaque-package inspection** has the strongest evidence for learning a compact, reusable temporal representation. Gentle exterior motion predicts the peak contact force on an internal insert during an unseen handling pulse. An eight-number embedding transfers to a different braking waveform with few labels.

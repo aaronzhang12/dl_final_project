@@ -1,0 +1,26 @@
+{
+  "static31": {
+    "ballast_sign_accuracy": 0.65625,
+    "friction_level_accuracy": 0.6
+  },
+  "static67": {
+    "ballast_sign_accuracy": 0.6,
+    "friction_level_accuracy": 0.56875
+  },
+  "pooled31": {
+    "ballast_sign_accuracy": 0.89375,
+    "friction_level_accuracy": 0.58125
+  },
+  "pooled67": {
+    "ballast_sign_accuracy": 0.90625,
+    "friction_level_accuracy": 0.63125
+  },
+  "ordered31": {
+    "ballast_sign_accuracy": 0.90625,
+    "friction_level_accuracy": 0.64375
+  },
+  "ordered67": {
+    "ballast_sign_accuracy": 0.93125,
+    "friction_level_accuracy": 0.6375
+  }
+}

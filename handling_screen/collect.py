@@ -22,9 +22,19 @@ def body(kind, dims, mass, pos, color, offset=0):
     )
 
 
-def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
+def run(
+    obj,
+    seed,
+    task,
+    action,
+    rate=240,
+    capture=False,
+    lookahead=0.0,
+    stop_x=None,
+    capture_origin=False,
+):
     dt = 1 / rate
-    kind, x, y, h, shift, friction = obj
+    kind, x, y, h, shift, friction = obj[:6]
     rng = np.random.default_rng(seed)
     p.resetSimulation()
     p.setGravity(0, 0, -9.81)
@@ -32,7 +42,7 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
     p.setPhysicsEngineParameter(numSolverIterations=40)
     tray = body(
         p.GEOM_BOX,
-        dict(halfExtents=[0.23, 0.17, 0.01]),
+        dict(halfExtents=[1.0, 0.70, 0.01] if len(obj) > 6 else [0.23, 0.17, 0.01]),
         0,
         [0, 0, -0.01],
         [0.7, 0.7, 0.7, 1],
@@ -80,6 +90,21 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
         linearDamping=0.002,
         angularDamping=0.002,
     )
+    if len(obj) > 6:
+        stiffness, damping = obj[6:8]
+        p.changeDynamics(target, -1, contactStiffness=stiffness, contactDamping=damping)
+    if len(obj) > 8:
+        mass, rolling, restitution = obj[8:11]
+        inertia = np.asarray(p.getDynamicsInfo(target, -1)[2]) * mass / 0.25
+        p.changeDynamics(
+            target,
+            -1,
+            mass=mass,
+            localInertiaDiagonal=inertia,
+            rollingFriction=rolling,
+            restitution=restitution,
+        )
+        p.changeDynamics(tray, -1, restitution=0.35)
     p.changeDynamics(tray, -1, lateralFriction=1)
     yaw = rng.uniform(-0.09, 0.09)
     com, _ = p.getBasePositionAndOrientation(target)
@@ -94,13 +119,23 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
         return np.array(p.multiplyTransforms(com, ori, [0, -shift, 0], [0, 0, 0, 1])[0])
 
     start = center()
-    push = task in ("push", "nudge", "feedback", "brake")
-    probe = task in ("pulse", "nudge")
+    push = task in ("push", "nudge", "feedback", "brake", "parking", "coast", "explore")
+    probe = task in ("pulse", "nudge", "explore")
     duration = 0.3 if probe else (0.45 if push else action)
     length = (0.045 if probe else (0.12 if push else 0.30)) * rng.uniform(0.98, 1.02)
+    if task == "explore":
+        action, stroke, duration = action
+        length *= stroke / 0.045
+    if task in ("parking", "coast"):
+        action, stroke, duration = action
+        length *= stroke / 0.12
     if push:
         # Sphere fingertip starts outside every silhouette, at the target mid-height.
-        offset = (0.012 if probe else action) + pos[1] + rng.uniform(-0.0015, 0.0015)
+        offset = (
+            (0.012 if task == "nudge" else action)
+            + pos[1]
+            + rng.uniform(-0.0015, 0.0015)
+        )
         origin = np.array(
             [
                 pos[0]
@@ -135,7 +170,9 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
             np.asarray(rgb, dtype=np.uint8).reshape(64, 64, 4)[:, :, :3].copy()
         )
 
-    steps = round((duration + (0.30 if probe else 0.45)) / dt)
+    steps = round(
+        (duration + (0.30 if probe else 1.20 if task == "coast" else 0.45)) / dt
+    )
     sample = set(np.linspace(0, steps - 1, 12).astype(int))
     stopped_at = None
     for i in range(steps):
@@ -144,18 +181,24 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
 
         def displacement(t):
             u = min(1, t / duration)
+            if task == "coast":
+                return length * u * u
             return length * (1 - np.cos(np.pi * u)) / 2
 
         d, e = displacement(i * dt), displacement((i + 1) * dt)
-        if task == "brake":
+        if task == "brake" or stop_x is not None:
             if stopped_at is None and i % round(rate / 30) == 0:
-                if (
-                    center()[0] - start[0] + lookahead * p.getBaseVelocity(target)[0][0]
-                    >= 0.105
-                ):
+                if center()[0] - start[0] + lookahead * p.getBaseVelocity(target)[0][
+                    0
+                ] >= (0.105 if stop_x is None else stop_x):
                     stopped_at = d
             if stopped_at is not None:
                 d = e = stopped_at
+        if task == "coast" and i == round(duration * rate):
+            p.removeBody(mover)
+        if task == "coast" and i >= round(duration * rate):
+            p.stepSimulation()
+            continue
         if task == "feedback":
             if i % max(1, round(rate / 30)) == 0:
                 point = np.array(p.getBasePositionAndOrientation(mover)[0])
@@ -176,8 +219,14 @@ def run(obj, seed, task, action, rate=240, capture=False, lookahead=0.0):
         if task == "tray":
             max_slip = max(max_slip, np.linalg.norm((center() - start - [e, 0, 0])[:2]))
     if capture:
-        return frames
+        return (frames, start, yaw) if capture_origin else frames
     delta = center() - start
+    if task in ("coast", "parking"):
+        return [
+            *delta[:2],
+            p.getEulerFromQuaternion(p.getBasePositionAndOrientation(target)[1])[2]
+            - yaw,
+        ]
     if task == "tray":
         # Record maximum planar slip and travel duration separately.
         return [max_slip, duration]

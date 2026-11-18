@@ -1,0 +1,36 @@
+{
+  "carton": {
+    "static31": {
+      "count": 60,
+      "original_mean_pose_mm": 52.07602721924503,
+      "finer_mean_pose_mm": 52.173984676598735,
+      "median_position_drift_mm": 1.3111464429434818,
+      "p95_position_drift_mm": 11.860940068884002,
+      "tip_class_disagreement": 0.03333333333333333
+    },
+    "ordered31": {
+      "count": 60,
+      "original_mean_pose_mm": 31.60285846096432,
+      "finer_mean_pose_mm": 31.849171234703544,
+      "median_position_drift_mm": 1.4468656961307502,
+      "p95_position_drift_mm": 4.490357492245891,
+      "tip_class_disagreement": 0.0
+    }
+  },
+  "coast": {
+    "static31": {
+      "count": 40,
+      "original_mean_pose_mm": 84.37830901051124,
+      "finer_mean_pose_mm": 80.65880808605556,
+      "median_position_drift_mm": 0.7503561058925752,
+      "p95_position_drift_mm": 22.106098898254757
+    },
+    "ordered31": {
+      "count": 40,
+      "original_mean_pose_mm": 59.207573413639466,
+      "finer_mean_pose_mm": 56.864348967263844,
+      "median_position_drift_mm": 1.1097835481469884,
+      "p95_position_drift_mm": 14.994750770031832
+    }
+  }
+}

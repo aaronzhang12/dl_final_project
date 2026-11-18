@@ -1,0 +1,262 @@
+{
+  "shared31_both": {
+    "pose_mm": 43.15874481201172,
+    "position_mm": 40.306861877441406,
+    "success": 0.23499999940395355,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      -5.473157799243927,
+      -0.7394491016864791
+    ]
+  },
+  "shared31_direct": {
+    "pose_mm": 43.15874481201172,
+    "position_mm": 40.306861877441406,
+    "success": 0.23499999940395355,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      -5.473157799243927,
+      -0.7394491016864791
+    ]
+  },
+  "shared31_release": {
+    "pose_mm": 55.15440368652344,
+    "position_mm": 53.16446304321289,
+    "success": 0.08124999701976776,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -19.430414819717406,
+      -11.402946591377258
+    ]
+  },
+  "shared67_both": {
+    "pose_mm": 42.1670036315918,
+    "position_mm": 39.527278900146484,
+    "success": 0.23499999940395355,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      -3.6583789467811583,
+      0.2534804381430147
+    ]
+  },
+  "shared67_direct": {
+    "pose_mm": 42.1670036315918,
+    "position_mm": 39.527278900146484,
+    "success": 0.23499999940395355,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      -3.6583789467811583,
+      0.2534804381430147
+    ]
+  },
+  "shared67_release": {
+    "pose_mm": 54.12846374511719,
+    "position_mm": 52.39214324951172,
+    "success": 0.09875000268220901,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -20.337503671646118,
+      -8.493608045578004
+    ]
+  },
+  "static31_both": {
+    "pose_mm": 40.21367645263672,
+    "position_mm": 37.27598190307617,
+    "success": 0.29374998807907104,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      0.0,
+      0.0
+    ]
+  },
+  "static31_direct": {
+    "pose_mm": 40.21367645263672,
+    "position_mm": 37.27598190307617,
+    "success": 0.29374998807907104,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      0.0,
+      0.0
+    ]
+  },
+  "static31_release": {
+    "pose_mm": 54.86308288574219,
+    "position_mm": 53.09402847290039,
+    "success": 0.1287499964237213,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -22.41451497077942,
+      -9.136333441734315
+    ]
+  },
+  "static67_both": {
+    "pose_mm": 41.81117630004883,
+    "position_mm": 38.67831039428711,
+    "success": 0.26750001311302185,
+    "release_fraction": 0.009999999776482582,
+    "gain_ci_vs_static31": [
+      -3.3898372650146484,
+      0.5081130102276802
+    ]
+  },
+  "static67_direct": {
+    "pose_mm": 41.81504821777344,
+    "position_mm": 38.68217849731445,
+    "success": 0.26750001311302185,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      -3.41871634721756,
+      0.5258592173457105
+    ]
+  },
+  "static67_release": {
+    "pose_mm": 56.029090881347656,
+    "position_mm": 53.80759811401367,
+    "success": 0.13625000417232513,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -24.221768522262572,
+      -9.435804033279423
+    ]
+  },
+  "pooled31_both": {
+    "pose_mm": 36.709049224853516,
+    "position_mm": 33.90007781982422,
+    "success": 0.30000001192092896,
+    "release_fraction": 0.08250000327825546,
+    "gain_ci_vs_static31": [
+      -0.34640448167920107,
+      8.118274068832394
+    ]
+  },
+  "pooled31_direct": {
+    "pose_mm": 36.442989349365234,
+    "position_mm": 33.6340217590332,
+    "success": 0.3062500059604645,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      0.7505470275878906,
+      7.495783805847167
+    ]
+  },
+  "pooled31_release": {
+    "pose_mm": 47.2611198425293,
+    "position_mm": 45.5855827331543,
+    "success": 0.16750000417232513,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -10.07649199962616,
+      -3.9033675730228445
+    ]
+  },
+  "pooled67_both": {
+    "pose_mm": 37.288230895996094,
+    "position_mm": 34.46474838256836,
+    "success": 0.30250000953674316,
+    "release_fraction": 0.375,
+    "gain_ci_vs_static31": [
+      -0.7246805310249328,
+      7.308507978916165
+    ]
+  },
+  "pooled67_direct": {
+    "pose_mm": 35.650962829589844,
+    "position_mm": 32.58204650878906,
+    "success": 0.3400000035762787,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      1.2983488827943803,
+      8.258805418014518
+    ]
+  },
+  "pooled67_release": {
+    "pose_mm": 45.834312438964844,
+    "position_mm": 43.45395278930664,
+    "success": 0.19875000417232513,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -8.942332029342651,
+      -2.377094674110414
+    ]
+  },
+  "ordered31_both": {
+    "pose_mm": 35.44309997558594,
+    "position_mm": 32.729637145996094,
+    "success": 0.3512499928474426,
+    "release_fraction": 0.054999999701976776,
+    "gain_ci_vs_static31": [
+      0.08625550977885725,
+      10.052868938446034
+    ]
+  },
+  "ordered31_direct": {
+    "pose_mm": 34.894283294677734,
+    "position_mm": 32.180824279785156,
+    "success": 0.3499999940395355,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      2.1064552783966066,
+      9.417493844032286
+    ]
+  },
+  "ordered31_release": {
+    "pose_mm": 46.52781295776367,
+    "position_mm": 44.76451873779297,
+    "success": 0.19625000655651093,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -9.800087308883667,
+      -3.0394481539726335
+    ]
+  },
+  "ordered67_both": {
+    "pose_mm": 36.45344161987305,
+    "position_mm": 33.38035202026367,
+    "success": 0.3400000035762787,
+    "release_fraction": 0.14749999344348907,
+    "gain_ci_vs_static31": [
+      -1.2885213524103165,
+      9.172283267974853
+    ]
+  },
+  "ordered67_direct": {
+    "pose_mm": 35.572547912597656,
+    "position_mm": 32.482208251953125,
+    "success": 0.3412500023841858,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      1.4331454902887344,
+      8.457189297676086
+    ]
+  },
+  "ordered67_release": {
+    "pose_mm": 45.281707763671875,
+    "position_mm": 43.15110397338867,
+    "success": 0.20999999344348907,
+    "release_fraction": 1.0,
+    "gain_ci_vs_static31": [
+      -9.836782884597778,
+      -0.8221304863691403
+    ]
+  },
+  "forward31_both": {
+    "pose_mm": 35.23051452636719,
+    "position_mm": 32.57320022583008,
+    "success": 0.375,
+    "release_fraction": 0.375,
+    "gain_ci_vs_static31": [
+      -0.3893529668450355,
+      11.129519009590148
+    ]
+  },
+  "forward31_direct": {
+    "pose_mm": 32.49174499511719,
+    "position_mm": 29.546398162841797,
+    "success": 0.42875000834465027,
+    "release_fraction": 0.0,
+    "gain_ci_vs_static31": [
+      3.677842265367508,
+      12.576403903961177
+    ]
+  }
+}

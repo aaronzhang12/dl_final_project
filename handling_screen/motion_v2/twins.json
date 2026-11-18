@@ -1,0 +1,17 @@
+{
+  "laydown": {
+    "geometry": 31.471662977814674,
+    "friction": 21.75067311896081,
+    "load_or_mount": 30.289592990965286,
+    "both": 21.44262304332893,
+    "displacement_delta_median_mm": 4.73790131878782,
+    "displacement_delta_p90_mm": 34.65717919205405,
+    "tip_class_changed": 0.06180555555555556
+  },
+  "parking": {
+    "geometry": 44.68918658831741,
+    "friction": 43.19964352958052,
+    "load_or_mount": 35.30454755408023,
+    "both": 32.419779039897016
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "shape": 70.98292518125815,
+  "shape_and_slide": 71.0136968569763,
+  "shape_and_visible_motion": 68.07703857871381,
+  "shape_and_true_friction": 65.80204094496086,
+  "oracle_geometry": 44.24523167677731,
+  "oracle_friction": 34.5066873862393,
+  "oracle_compliance": 43.50869186368314,
+  "oracle_both": 32.40951647286004
+}

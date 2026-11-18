@@ -1,0 +1,22 @@
+{
+  "parking-transfer": {
+    "geometry_specific_mm": 47.69948895966592,
+    "object_specific_mm": 35.00756930527071,
+    "median_gain_mm": 11.398232792914825,
+    "fraction_gain_over_5mm": 0.7916666666666666,
+    "gain_ci": [
+      10.5413642589164,
+      14.988760650020572
+    ]
+  },
+  "mixed-fresh": {
+    "geometry_specific_mm": 34.581608011987804,
+    "object_specific_mm": 26.835581709351676,
+    "median_gain_mm": 3.4328860758912993,
+    "fraction_gain_over_5mm": 0.4125,
+    "gain_ci": [
+      5.478811635405074,
+      10.353758285211597
+    ]
+  }
+}

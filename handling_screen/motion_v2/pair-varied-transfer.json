@@ -1,0 +1,389 @@
+{
+  "static31_matched": {
+    "pose_mm": 45.11290533724572,
+    "position_mm": 41.74184158266014,
+    "all_actions_xy_prediction_mm": 28.971733846833324,
+    "per_shape": [
+      24.591749121063444,
+      27.042066232483226,
+      103.62672635341063,
+      45.26032843647228,
+      25.04365654279904
+    ],
+    "within_pose_fraction": 0.26875,
+    "release_fraction": 0.290625,
+    "direct_only_pose_mm": 40.847629123853615,
+    "release_only_pose_mm": 53.546990913221904,
+    "gain_ci_vs_static31_matched": [
+      0.0,
+      0.0
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -10.399723413136273,
+      -1.7220486862759548
+    ]
+  },
+  "static31_wrong_twin": {
+    "pose_mm": 46.97434439517119,
+    "position_mm": 43.75536522920677,
+    "all_actions_xy_prediction_mm": 38.71249368537643,
+    "per_shape": [
+      24.467688682099286,
+      26.47521353170126,
+      114.0391611007482,
+      45.499294667584124,
+      24.390363993723067
+    ],
+    "within_pose_fraction": 0.27421875,
+    "release_fraction": 0.290625,
+    "direct_only_pose_mm": 43.02573196464026,
+    "release_only_pose_mm": 56.21890095903477,
+    "gain_ci_vs_static31_matched": [
+      -5.605399296915749,
+      0.9862348266829971
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -13.05024101023542,
+      -2.5632143474615297
+    ]
+  },
+  "static67_matched": {
+    "pose_mm": 43.058065960155105,
+    "position_mm": 39.45185963781626,
+    "all_actions_xy_prediction_mm": 30.237797479629997,
+    "per_shape": [
+      25.202192916558833,
+      23.47156416738352,
+      95.51705631848657,
+      44.9388680615298,
+      26.16064833681682
+    ],
+    "within_pose_fraction": 0.26171875,
+    "release_fraction": 0.290625,
+    "direct_only_pose_mm": 40.125709235846344,
+    "release_only_pose_mm": 52.57248626068865,
+    "gain_ci_vs_static31_matched": [
+      -0.2868662054656996,
+      5.021198741788383
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -6.340703385732041,
+      -0.6743279925551763
+    ]
+  },
+  "static67_wrong_twin": {
+    "pose_mm": 47.541295903513785,
+    "position_mm": 44.05948765549844,
+    "all_actions_xy_prediction_mm": 38.665023748426755,
+    "per_shape": [
+      24.69819284487122,
+      22.43389902100163,
+      119.71289514918439,
+      43.61317317487115,
+      27.248319327640516
+    ],
+    "within_pose_fraction": 0.2734375,
+    "release_fraction": 0.290625,
+    "direct_only_pose_mm": 42.7660841865095,
+    "release_only_pose_mm": 57.005469563881285,
+    "gain_ci_vs_static31_matched": [
+      -6.484785557242998,
+      0.7294546737271501
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -13.848263731136255,
+      -3.164825379159786
+    ]
+  },
+  "pooled31_matched": {
+    "pose_mm": 39.6875644685045,
+    "position_mm": 36.91920846782532,
+    "all_actions_xy_prediction_mm": 22.122810659610188,
+    "per_shape": [
+      23.334754981751143,
+      19.67505309902999,
+      90.95655377691591,
+      41.49089570136255,
+      22.980564783462896
+    ],
+    "within_pose_fraction": 0.33828125,
+    "release_fraction": 0.2984375,
+    "direct_only_pose_mm": 37.78996898024736,
+    "release_only_pose_mm": 48.10036562413243,
+    "gain_ci_vs_static31_matched": [
+      1.7220486862759545,
+      10.39972341313627
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      0.0,
+      0.0
+    ]
+  },
+  "pooled31_wrong_twin": {
+    "pose_mm": 46.10771454433323,
+    "position_mm": 42.46578705530707,
+    "all_actions_xy_prediction_mm": 40.72685023364725,
+    "per_shape": [
+      27.97956465003808,
+      21.52364021827662,
+      108.29557455332423,
+      47.59297874655164,
+      25.146814553475537
+    ],
+    "within_pose_fraction": 0.275,
+    "release_fraction": 0.2984375,
+    "direct_only_pose_mm": 44.391322717872654,
+    "release_only_pose_mm": 57.754990070108605,
+    "gain_ci_vs_static31_matched": [
+      -4.649269796760792,
+      3.158426960934458
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -9.59193911379866,
+      -3.678973361673647
+    ]
+  },
+  "pooled67_matched": {
+    "pose_mm": 39.184362619592356,
+    "position_mm": 36.51841649525058,
+    "all_actions_xy_prediction_mm": 21.96405819037742,
+    "per_shape": [
+      24.100950826328926,
+      20.77907112346265,
+      88.12322881025398,
+      41.504250051468446,
+      21.414312286447757
+    ],
+    "within_pose_fraction": 0.34765625,
+    "release_fraction": 0.334375,
+    "direct_only_pose_mm": 36.328464906201646,
+    "release_only_pose_mm": 46.11330547090873,
+    "gain_ci_vs_static31_matched": [
+      3.033562731968535,
+      9.463043382262617
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -1.56242664990193,
+      2.369175382901785
+    ]
+  },
+  "pooled67_wrong_twin": {
+    "pose_mm": 46.26402279893659,
+    "position_mm": 42.54600604889671,
+    "all_actions_xy_prediction_mm": 40.14045542278718,
+    "per_shape": [
+      29.91248574301,
+      23.057819566818317,
+      104.01700525561151,
+      47.47500904608885,
+      26.857794383154257
+    ],
+    "within_pose_fraction": 0.26015625,
+    "release_fraction": 0.334375,
+    "direct_only_pose_mm": 42.958260256260964,
+    "release_only_pose_mm": 55.27966286890596,
+    "gain_ci_vs_static31_matched": [
+      -4.920552964540603,
+      3.3662643820214426
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -9.727335042469395,
+      -3.614914999998244
+    ]
+  },
+  "ordered31_matched": {
+    "pose_mm": 41.37775084823066,
+    "position_mm": 38.70999871391659,
+    "all_actions_xy_prediction_mm": 22.990333664984366,
+    "per_shape": [
+      25.41011910179467,
+      21.275659490253446,
+      97.48818551821657,
+      40.742056866849,
+      21.97273326403966
+    ],
+    "within_pose_fraction": 0.34609375,
+    "release_fraction": 0.3296875,
+    "direct_only_pose_mm": 37.806498297529195,
+    "release_only_pose_mm": 48.016561033827216,
+    "gain_ci_vs_static31_matched": [
+      1.53461738423348,
+      5.942701298312367
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -6.173625349691383,
+      1.4115012119147399
+    ]
+  },
+  "ordered31_wrong_twin": {
+    "pose_mm": 49.14530698630265,
+    "position_mm": 45.47342619688554,
+    "all_actions_xy_prediction_mm": 41.46165590885974,
+    "per_shape": [
+      28.543322280695683,
+      24.84649526898236,
+      115.95642187335663,
+      50.2664786126781,
+      26.11381689580046
+    ],
+    "within_pose_fraction": 0.2515625,
+    "release_fraction": 0.3296875,
+    "direct_only_pose_mm": 44.74607353342852,
+    "release_only_pose_mm": 57.560076974808055,
+    "gain_ci_vs_static31_matched": [
+      -7.731715879087824,
+      -0.639140266867271
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -16.67337697472913,
+      -4.246758829001335
+    ]
+  },
+  "ordered67_matched": {
+    "pose_mm": 39.752247106355526,
+    "position_mm": 36.93147038044616,
+    "all_actions_xy_prediction_mm": 22.067605076869963,
+    "per_shape": [
+      23.100240277078967,
+      19.610134398791985,
+      93.63064225284961,
+      39.61733236749879,
+      22.802886235558255
+    ],
+    "within_pose_fraction": 0.34921875,
+    "release_fraction": 0.2984375,
+    "direct_only_pose_mm": 36.241069852186406,
+    "release_only_pose_mm": 47.18098812568085,
+    "gain_ci_vs_static31_matched": [
+      3.081126749629092,
+      7.676495448363051
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -4.071763755025388,
+      2.8135639374506014
+    ]
+  },
+  "ordered67_wrong_twin": {
+    "pose_mm": 46.10855352960613,
+    "position_mm": 42.34798621594952,
+    "all_actions_xy_prediction_mm": 41.59145361072025,
+    "per_shape": [
+      28.101341197910163,
+      22.58866356662524,
+      103.5418270655325,
+      50.802792417908435,
+      25.508143400054273
+    ],
+    "within_pose_fraction": 0.26953125,
+    "release_fraction": 0.2984375,
+    "direct_only_pose_mm": 43.49461329492635,
+    "release_only_pose_mm": 56.59451491792621,
+    "gain_ci_vs_static31_matched": [
+      -4.86276663188564,
+      3.416845799365215
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -9.840489237876607,
+      -3.1065872314876746
+    ]
+  },
+  "shuffle31_matched": {
+    "pose_mm": 38.452481335339975,
+    "position_mm": 35.55419557518134,
+    "all_actions_xy_prediction_mm": 24.04031061972997,
+    "per_shape": [
+      24.281222633141873,
+      20.97353144946023,
+      84.45860475018455,
+      40.33345566710526,
+      22.215592176807945
+    ],
+    "within_pose_fraction": 0.33203125,
+    "release_fraction": 0.275,
+    "direct_only_pose_mm": 37.040404129112645,
+    "release_only_pose_mm": 46.498567308243395,
+    "gain_ci_vs_static31_matched": [
+      2.778732695806034,
+      12.103791206071742
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -0.42974290526930364,
+      3.030920742896854
+    ]
+  },
+  "shuffle31_wrong_twin": {
+    "pose_mm": 45.12721424669464,
+    "position_mm": 41.6050901527391,
+    "all_actions_xy_prediction_mm": 41.483725100094105,
+    "per_shape": [
+      29.34119182637642,
+      24.245868819305684,
+      100.76261084942495,
+      46.297363500925826,
+      24.989036237440367
+    ],
+    "within_pose_fraction": 0.2625,
+    "release_fraction": 0.275,
+    "direct_only_pose_mm": 43.195319737425834,
+    "release_only_pose_mm": 55.522783766131134,
+    "gain_ci_vs_static31_matched": [
+      -3.659080433267264,
+      4.586274085619264
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -8.265849826889376,
+      -2.8294948319501225
+    ]
+  },
+  "shuffle67_matched": {
+    "pose_mm": 38.79843402960099,
+    "position_mm": 36.2098281730102,
+    "all_actions_xy_prediction_mm": 23.696260312885858,
+    "per_shape": [
+      20.649798985703306,
+      20.52784029357566,
+      90.66775373910633,
+      40.4463275651911,
+      21.700449564428588
+    ],
+    "within_pose_fraction": 0.36171875,
+    "release_fraction": 0.2640625,
+    "direct_only_pose_mm": 35.63430345651345,
+    "release_only_pose_mm": 46.20375517493343,
+    "gain_ci_vs_static31_matched": [
+      3.371350007237543,
+      9.615540741173868
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -2.0283152598005163,
+      3.602849374251904
+    ]
+  },
+  "shuffle67_wrong_twin": {
+    "pose_mm": 45.59269992563766,
+    "position_mm": 41.86232143363485,
+    "all_actions_xy_prediction_mm": 41.961705390035874,
+    "per_shape": [
+      28.49839695264795,
+      22.69018637173965,
+      102.24250159113153,
+      49.102593733405804,
+      25.42982097926339
+    ],
+    "within_pose_fraction": 0.26953125,
+    "release_fraction": 0.2640625,
+    "direct_only_pose_mm": 43.72312967362093,
+    "release_only_pose_mm": 57.014617637003596,
+    "gain_ci_vs_static31_matched": [
+      -3.959607003217826,
+      3.7857757584109564
+    ],
+    "gain_ci_vs_pooled31_matched": [
+      -8.753203091171963,
+      -3.325444641429584
+    ]
+  },
+  "other_repeat": {
+    "pose_mm": 26.835581709351676
+  }
+}
