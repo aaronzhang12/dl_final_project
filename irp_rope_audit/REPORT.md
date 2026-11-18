@@ -82,3 +82,18 @@ The scoring/selection/plotting pipeline has not been implemented against an
 unavailable, unverified archive schema. Inspector validation used a small synthetic
 Zarr fixture, explicitly not IRP data; missing input exits with a clear error.
 No Oscar allocation, simulation, training, or encoder extraction was performed.
+
+## Follow-up public-access search (2026-11-18)
+
+Exact archive-name and paper-title searches found no usable alternate download.
+Checked the official repository and the three forks returned by GitHub's fork
+listing (TTimelord/irp, kurazhv1/irp_project, albiLo17/irp): their README links
+repeat the original URLs, and their complete current file trees contain no Zarr
+archive. The official repository has no releases. Wayback's exact archive URL
+index returned an empty list; the broader data-directory query timed out.
+Alternate Drive public download and preview endpoints also returned 404.
+Direct Zarr metadata access on the Columbia host returned 404. Candidate migrated
+author URLs and Hugging Face searches did not yield a usable copy. Machine-readable
+checks are in `results/mirror_search*.json`. This search is not proof that no copy
+exists; the next practical route is a restored author link or a copy from a prior
+user of the dataset.
