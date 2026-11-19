@@ -1,5 +1,7 @@
 # Which physical interactions are worth learning from?
 
+The final project evaluates first-push placement on 80 fresh container exteriors. Watching a small fingertip nudge reduced executed placement error by 9.77 mm. A separate tray translation alone increased it by 4.14 mm. [Held-out experiment, paired comparisons and replays](zero_shot/README.md)
+
 The [general pushing study](general_push/README.md) tests whether short observations help select a goal-directed push on unfamiliar objects, with matched friction/loading controls and separate measured robot data.
 
 The [everyday-container pushing pilot](container_push/README.md) tests which persistent properties of loaded and empty household objects help a robot choose a push. It includes matched friction controls, held-out scans and actual probe and push replays.

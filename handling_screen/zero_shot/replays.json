@@ -1,0 +1,82 @@
+{
+  "tray_gain": {
+    "exterior": 10255,
+    "family": "box",
+    "build": 0,
+    "donor": 1,
+    "repeat": 0,
+    "goal_id": 3,
+    "target_mm_deg": [
+      125.0,
+      20.0,
+      29.999999999999996
+    ],
+    "matched_action": 0,
+    "exchanged_action": 1,
+    "matched_error_mm": 48.06282000192266,
+    "exchanged_error_mm": 52.47069221304016,
+    "difference_mm": 4.4078722111175,
+    "eligible": 120,
+    "group_median_mm": 4.400713407333441
+  },
+  "tray_failure": {
+    "exterior": 10296,
+    "family": "cylinder",
+    "build": 2,
+    "donor": 3,
+    "repeat": 0,
+    "goal_id": 1,
+    "target_mm_deg": [
+      90.0,
+      20.0,
+      29.999999999999996
+    ],
+    "matched_action": 1,
+    "exchanged_action": 0,
+    "matched_error_mm": 31.70801594709619,
+    "exchanged_error_mm": 24.78699433177159,
+    "difference_mm": -6.921021615324598,
+    "eligible": 116,
+    "group_median_mm": -6.949128151261629
+  },
+  "nudge_gain": {
+    "exterior": 10284,
+    "family": "chamfered",
+    "build": 2,
+    "donor": 3,
+    "repeat": 0,
+    "goal_id": 3,
+    "target_mm_deg": [
+      125.0,
+      20.0,
+      29.999999999999996
+    ],
+    "matched_action": 11,
+    "exchanged_action": 3,
+    "matched_error_mm": 8.368009895064349,
+    "exchanged_error_mm": 39.53356221564563,
+    "difference_mm": 31.165552320581284,
+    "eligible": 2144,
+    "group_median_mm": 31.164594710160216
+  },
+  "nudge_failure": {
+    "exterior": 10254,
+    "family": "chamfered",
+    "build": 2,
+    "donor": 3,
+    "repeat": 0,
+    "goal_id": 1,
+    "target_mm_deg": [
+      90.0,
+      20.0,
+      29.999999999999996
+    ],
+    "matched_action": 9,
+    "exchanged_action": 1,
+    "matched_error_mm": 24.686970594037106,
+    "exchanged_error_mm": 14.581315482021488,
+    "difference_mm": -10.105655112015619,
+    "eligible": 261,
+    "group_median_mm": -10.105655112015619
+  }
+}

@@ -22,6 +22,14 @@ def body(kind, dims, mass, pos, color, offset=0):
     )
 
 
+def camera_rgb():
+    rgb = p.getCameraImage(
+        64, 64, VIEW, PROJ, renderer=p.ER_TINY_RENDERER,
+        flags=p.ER_NO_SEGMENTATION_MASK,
+    )[2]
+    return np.asarray(rgb, dtype=np.uint8).reshape(64, 64, 4)[:, :, :3].copy()
+
+
 def run(
     obj,
     seed,
@@ -121,6 +129,9 @@ def run(
         com, ori = p.getBasePositionAndOrientation(target)
         return np.array(p.multiplyTransforms(com, ori, [0, -shift, 0], [0, 0, 0, 1])[0])
 
+    if task == "initial_view":
+        return camera_rgb()
+
     start = center()
     push = task in ("push", "nudge", "feedback", "brake", "parking", "coast", "explore")
     probe = task in ("pulse", "nudge", "explore")
@@ -162,19 +173,6 @@ def run(
     frames = []
     max_slip = 0.0
 
-    def render():
-        rgb = p.getCameraImage(
-            64,
-            64,
-            VIEW,
-            PROJ,
-            renderer=p.ER_TINY_RENDERER,
-            flags=p.ER_NO_SEGMENTATION_MASK,
-        )[2]
-        frames.append(
-            np.asarray(rgb, dtype=np.uint8).reshape(64, 64, 4)[:, :, :3].copy()
-        )
-
     steps = round(
         (duration + (0.30 if probe else 1.20 if task == "coast" else 0.45)) / dt
     )
@@ -182,7 +180,7 @@ def run(
     stopped_at = None
     for i in range(steps):
         if (probe or capture) and i in sample:
-            render()
+            frames.append(camera_rgb())
 
         def displacement(t):
             u = min(1, t / duration)

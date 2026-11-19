@@ -1,0 +1,26 @@
+{
+  "split_counts": [
+    160,
+    40,
+    80
+  ],
+  "distinct_seeds": 1680,
+  "matched_ballast_rgb": {
+    "nudge": {
+      "first_frame_fraction_identical": 0.0375,
+      "first_frame_mean_fraction_pixels_changed": 0.016786956787109376,
+      "final_frame_mean_fraction_pixels_changed": 0.03802642822265625,
+      "median_change_in_visible_center_travel_px": 1.5541220783637273
+    },
+    "tray": {
+      "first_frame_fraction_identical": 0.01875,
+      "first_frame_mean_fraction_pixels_changed": 0.016640472412109374,
+      "final_frame_mean_fraction_pixels_changed": 0.016867828369140626,
+      "median_change_in_visible_center_travel_px": 0.10905884605526892
+    }
+  },
+  "replay_checks": 80,
+  "max_endpoint_discrepancy": 0,
+  "max_metric_discrepancy": 1.4210854715202004e-14,
+  "finite_choices": true
+}

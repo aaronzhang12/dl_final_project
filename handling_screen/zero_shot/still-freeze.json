@@ -1,0 +1,76 @@
+{
+  "checkpoints": {
+    "static-both_31": {
+      "epoch": 90,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 42.51595687866211,
+        "90": 39.675804138183594
+      },
+      "sha256": "408b96c4315da2ccff54dcafb49e01943842b733210e1f3910af9089f99297d4"
+    },
+    "static-both_67": {
+      "epoch": 50,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 41.30290222167969,
+        "90": 42.079627990722656
+      },
+      "sha256": "d2c8dd8bdfa03a2f8a3fdddfb978b0d8841f460ae956ed3ddb35f467d729530c"
+    },
+    "static-tray_31": {
+      "epoch": 90,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 41.41123962402344,
+        "90": 40.14750289916992
+      },
+      "sha256": "f03a063c7f975a95db1cae3b9f94a73153e1a517a2cd2be3f716baae7a552d94"
+    },
+    "static-tray_67": {
+      "epoch": 90,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 41.332984924316406,
+        "90": 40.985130310058594
+      },
+      "sha256": "63866ccb62ac0f07e3494c4e63fd4e431896cb1170038a30eaa424f009563bf4"
+    },
+    "static-nudge_31": {
+      "epoch": 90,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 41.53575134277344,
+        "90": 40.038475036621094
+      },
+      "sha256": "937d37603ab49786262e8585bfd97d0ce653ba56f8cce55d358266a526bc4bb9"
+    },
+    "static-nudge_67": {
+      "epoch": 90,
+      "validation_mm": {
+        "20": 43.44062042236328,
+        "50": 41.448970794677734,
+        "90": 40.600196838378906
+      },
+      "sha256": "59258f29f56af19a1619a11ec944f51616f59d23790b0f609be388040ef480ef"
+    }
+  },
+  "shared_actions": [
+    13,
+    1,
+    11,
+    7
+  ],
+  "validation": {
+    "shared": 36.84431838989258,
+    "static-both_31": 39.675804138183594,
+    "static-both_67": 41.30290222167969,
+    "static-tray_31": 40.14750289916992,
+    "static-tray_67": 40.985130310058594,
+    "static-nudge_31": 40.038475036621094,
+    "static-nudge_67": 40.600196838378906
+  },
+  "baseline": null,
+  "protocol_sha256": "018fc5bc55c4e7883c0cb19b2a6eecfc03b7de6256eecabe0b4882355f6ee0d5",
+  "weights_directory": "handling_screen/data/zero-shot-v1/weights"
+}
