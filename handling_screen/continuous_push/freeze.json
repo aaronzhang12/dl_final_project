@@ -1,0 +1,22 @@
+{
+  "penalty": 16.0,
+  "shared": "shared-net",
+  "ridge_validation": {
+    "0.1": 37.18408167841118,
+    "1.0": 37.02425612124228,
+    "4.0": 36.58122810042049,
+    "16.0": 35.67016951718604
+  },
+  "shared_validation": {
+    "surface": 42.14282055410948,
+    "empirical": 43.950719090150365,
+    "shared-net": 41.80739002416197
+  },
+  "hashes": {
+    "settings.json": "d0997123f89a1b3d74fec6d0e99e6b9122db2b7ffce186e10023785a9bf2462f",
+    "practice.json": "100f0b7db749683313516657bbc36b661e389eec099649ddadd8635f678537eb",
+    "surface.npz": "2d7a80ec15b9403d8d8b08bdac5b048410af93edb9b0f5fe35d84824ea35f4d3",
+    "models.zip": "1a90dfbf34da28ec9f4c3dce3cd8427a0948eb46d9eebd6b7a9d39d512bc5e2e",
+    "PROTOCOL.md": "5d806847d8b51e88fd14d2427cf01688ad6f31146a86d6ae05f4e7657f0f1555"
+  }
+}

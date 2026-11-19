@@ -1,0 +1,2556 @@
+{
+  "placement": {
+    "empirical": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 41.049818230911406,
+            "translation_mm": 32.44506816007392,
+            "rotation_deg_non_cyl": 48.81187352851408,
+            "success": 0.20755208333333333
+          },
+          "original": {
+            "error_mm": 36.432543196586415,
+            "translation_mm": 30.334655999096537,
+            "rotation_deg_non_cyl": 38.00825086080686,
+            "success": 0.1984375
+          },
+          "full_goal": {
+            "error_mm": 48.3431169195669,
+            "translation_mm": 39.82021975740618,
+            "rotation_deg_non_cyl": 43.148562553577676,
+            "success": 0.1125
+          },
+          "by_family": {
+            "box": 34.82483474184841,
+            "cylinder": 35.7938969415832,
+            "triangle": 48.208211793177725,
+            "chamfered": 45.372329447036265
+          },
+          "by_friction": [
+            37.36738878735677,
+            44.73224767446604
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 47.67810563144738,
+            "translation_mm": 40.52356999798323,
+            "rotation_deg_non_cyl": 45.98187051258479,
+            "success": 0.11796875
+          },
+          "original": {
+            "error_mm": 36.5417482297947,
+            "translation_mm": 30.59907739614895,
+            "rotation_deg_non_cyl": 37.716382072330575,
+            "success": 0.1765625
+          },
+          "full_goal": {
+            "error_mm": 44.82714813672139,
+            "translation_mm": 36.21886745419292,
+            "rotation_deg_non_cyl": 42.57835757091501,
+            "success": 0.090625
+          },
+          "by_family": {
+            "box": 45.62971092576045,
+            "cylinder": 43.97723180697259,
+            "triangle": 53.23771583415167,
+            "chamfered": 47.86776395890479
+          },
+          "by_friction": [
+            45.789136603682046,
+            49.56707465921271
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 38.72412935558564,
+            "translation_mm": 30.738312770674543,
+            "rotation_deg_non_cyl": 43.15800339178594,
+            "success": 0.21614583333333334
+          },
+          "original": {
+            "error_mm": 36.76693200951068,
+            "translation_mm": 29.2547851731184,
+            "rotation_deg_non_cyl": 42.74804274416737,
+            "success": 0.2015625
+          },
+          "full_goal": {
+            "error_mm": 51.14859670318374,
+            "translation_mm": 42.47618726534485,
+            "rotation_deg_non_cyl": 46.58400499788838,
+            "success": 0.065625
+          },
+          "by_family": {
+            "box": 33.62643148105713,
+            "cylinder": 33.435216408105354,
+            "triangle": 46.92577600896493,
+            "chamfered": 40.909093524215145
+          },
+          "by_friction": [
+            34.342584077511994,
+            43.105674633659284
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 44.258160608371284,
+            "translation_mm": 37.25721185907257,
+            "rotation_deg_non_cyl": 43.434263323457266,
+            "success": 0.1421875
+          },
+          "original": {
+            "error_mm": 40.6975775266627,
+            "translation_mm": 34.80611750821207,
+            "rotation_deg_non_cyl": 38.3806188307671,
+            "success": 0.1328125
+          },
+          "full_goal": {
+            "error_mm": 51.35076225861741,
+            "translation_mm": 43.91323200717919,
+            "rotation_deg_non_cyl": 45.238798254069955,
+            "success": 0.1
+          },
+          "by_family": {
+            "box": 39.76343669517873,
+            "cylinder": 41.730304835356016,
+            "triangle": 50.994053600302415,
+            "chamfered": 44.544847302647966
+          },
+          "by_friction": [
+            41.056033996740794,
+            47.460287220001774
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 33.05029456192566,
+            "translation_mm": 26.421882679435228,
+            "rotation_deg_non_cyl": 34.81331864489448,
+            "success": 0.2869791666666667
+          },
+          "original": {
+            "error_mm": 26.037563231142787,
+            "translation_mm": 21.4127260643145,
+            "rotation_deg_non_cyl": 25.23447668175974,
+            "success": 0.41796875
+          },
+          "full_goal": {
+            "error_mm": 38.9183332312734,
+            "translation_mm": 32.17544096022095,
+            "rotation_deg_non_cyl": 33.19076148004738,
+            "success": 0.128125
+          },
+          "by_family": {
+            "box": 30.24734044629313,
+            "cylinder": 28.188900762423437,
+            "triangle": 40.24467441445979,
+            "chamfered": 33.5202626245263
+          },
+          "by_friction": [
+            29.60033109377795,
+            36.500258030073375
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 39.0353203567359,
+            "translation_mm": 32.814689230099596,
+            "rotation_deg_non_cyl": 37.138244592761545,
+            "success": 0.19921875
+          },
+          "original": {
+            "error_mm": 33.05231958642821,
+            "translation_mm": 28.716408468168197,
+            "rotation_deg_non_cyl": 29.115844355429832,
+            "success": 0.303125
+          },
+          "full_goal": {
+            "error_mm": 37.02450630608003,
+            "translation_mm": 32.12833642257794,
+            "rotation_deg_non_cyl": 28.864069513155858,
+            "success": 0.24375
+          },
+          "by_family": {
+            "box": 36.16254279572983,
+            "cylinder": 36.251414090387094,
+            "triangle": 45.981208885832224,
+            "chamfered": 37.74611565499443
+          },
+          "by_friction": [
+            37.458835105060494,
+            40.611805608411295
+          ]
+        }
+      }
+    },
+    "full-error": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 41.19601288181904,
+            "translation_mm": 32.95171809842744,
+            "rotation_deg_non_cyl": 47.51440878048643,
+            "success": 0.19713541666666667
+          },
+          "original": {
+            "error_mm": 37.20039863182704,
+            "translation_mm": 30.944950261731968,
+            "rotation_deg_non_cyl": 38.446581754885415,
+            "success": 0.18515625
+          },
+          "full_goal": {
+            "error_mm": 50.90024507940625,
+            "translation_mm": 42.41705117822778,
+            "rotation_deg_non_cyl": 49.800254175781866,
+            "success": 0.0125
+          },
+          "by_family": {
+            "box": 35.62361337925158,
+            "cylinder": 35.6326514512148,
+            "triangle": 49.023407969303854,
+            "chamfered": 44.50437872750593
+          },
+          "by_friction": [
+            37.63383229178735,
+            44.75819347185073
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 45.34782622919655,
+            "translation_mm": 37.86763415342542,
+            "rotation_deg_non_cyl": 45.75584687907983,
+            "success": 0.12994791666666666
+          },
+          "original": {
+            "error_mm": 36.53678498831168,
+            "translation_mm": 30.44019772588714,
+            "rotation_deg_non_cyl": 38.06851983719643,
+            "success": 0.184375
+          },
+          "full_goal": {
+            "error_mm": 43.89075723099714,
+            "translation_mm": 35.282476548468665,
+            "rotation_deg_non_cyl": 42.57835757091501,
+            "success": 0.090625
+          },
+          "by_family": {
+            "box": 42.69692245633454,
+            "cylinder": 40.09874146608938,
+            "triangle": 52.06681055156332,
+            "chamfered": 46.528830442798935
+          },
+          "by_friction": [
+            42.34393188322619,
+            48.35172057516691
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 39.56258903885991,
+            "translation_mm": 31.858522142047825,
+            "rotation_deg_non_cyl": 44.545131261079476,
+            "success": 0.20885416666666667
+          },
+          "original": {
+            "error_mm": 33.45437653233007,
+            "translation_mm": 27.361440540361183,
+            "rotation_deg_non_cyl": 36.61079516717603,
+            "success": 0.25390625
+          },
+          "full_goal": {
+            "error_mm": 43.77732504888255,
+            "translation_mm": 34.97362311480909,
+            "rotation_deg_non_cyl": 50.26758107032268,
+            "success": 0.1
+          },
+          "by_family": {
+            "box": 34.06478256768203,
+            "cylinder": 33.11617500577967,
+            "triangle": 48.43641118781252,
+            "chamfered": 42.63298739416545
+          },
+          "by_friction": [
+            35.27043296329031,
+            43.854745114429534
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 43.77835396942764,
+            "translation_mm": 36.977313881582965,
+            "rotation_deg_non_cyl": 42.27895099616555,
+            "success": 0.14739583333333334
+          },
+          "original": {
+            "error_mm": 34.15234541924879,
+            "translation_mm": 28.407633522217896,
+            "rotation_deg_non_cyl": 34.502305936191085,
+            "success": 0.24140625
+          },
+          "full_goal": {
+            "error_mm": 44.63906609897693,
+            "translation_mm": 35.87136726509021,
+            "rotation_deg_non_cyl": 45.02333868725177,
+            "success": 0.103125
+          },
+          "by_family": {
+            "box": 40.14213242307702,
+            "cylinder": 38.514907273277835,
+            "triangle": 50.63250175020918,
+            "chamfered": 45.823874431146535
+          },
+          "by_friction": [
+            39.86714203348418,
+            47.689565905371104
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.36604361284802,
+            "translation_mm": 27.66684237452239,
+            "rotation_deg_non_cyl": 36.55340560563534,
+            "success": 0.2557291666666667
+          },
+          "original": {
+            "error_mm": 27.259699858420635,
+            "translation_mm": 23.136688357166413,
+            "rotation_deg_non_cyl": 25.173729062222478,
+            "success": 0.38203125
+          },
+          "full_goal": {
+            "error_mm": 35.17495147205623,
+            "translation_mm": 27.93266697549173,
+            "rotation_deg_non_cyl": 37.56249151932922,
+            "success": 0.1375
+          },
+          "by_family": {
+            "box": 31.857780375352156,
+            "cylinder": 28.599784448454905,
+            "triangle": 42.35436704336284,
+            "chamfered": 34.652242584222144
+          },
+          "by_friction": [
+            31.237165442795952,
+            37.494921782900064
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 38.562455213747064,
+            "translation_mm": 32.53366696054295,
+            "rotation_deg_non_cyl": 36.36333496296863,
+            "success": 0.20078125
+          },
+          "original": {
+            "error_mm": 31.238097812235367,
+            "translation_mm": 26.82442054792375,
+            "rotation_deg_non_cyl": 27.98094254290448,
+            "success": 0.31875
+          },
+          "full_goal": {
+            "error_mm": 38.2898533078273,
+            "translation_mm": 30.751206252953846,
+            "rotation_deg_non_cyl": 38.88987553816337,
+            "success": 0.140625
+          },
+          "by_family": {
+            "box": 36.77899778526518,
+            "cylinder": 33.607663395991146,
+            "triangle": 45.85406424838728,
+            "chamfered": 38.00909542534464
+          },
+          "by_friction": [
+            36.11465897330868,
+            41.01025145418545
+          ]
+        }
+      }
+    },
+    "full-motion": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 33.98449111759432,
+            "translation_mm": 27.459690805093995,
+            "rotation_deg_non_cyl": 37.07583884883294,
+            "success": 0.25494791666666666
+          },
+          "original": {
+            "error_mm": 27.819673965468628,
+            "translation_mm": 22.656393757059078,
+            "rotation_deg_non_cyl": 28.710616124214045,
+            "success": 0.359375
+          },
+          "full_goal": {
+            "error_mm": 34.765320945477626,
+            "translation_mm": 27.19475802612654,
+            "rotation_deg_non_cyl": 39.862633481391335,
+            "success": 0.1875
+          },
+          "by_family": {
+            "box": 30.309452583607264,
+            "cylinder": 29.545256828245446,
+            "triangle": 41.93718235160875,
+            "chamfered": 34.14607270691581
+          },
+          "by_friction": [
+            30.484386016345457,
+            37.48459621884317
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.79455116479827,
+            "translation_mm": 29.45580420008603,
+            "rotation_deg_non_cyl": 37.35208019134542,
+            "success": 0.23854166666666668
+          },
+          "original": {
+            "error_mm": 27.294959587801884,
+            "translation_mm": 22.365484132265337,
+            "rotation_deg_non_cyl": 27.74054487708395,
+            "success": 0.3859375
+          },
+          "full_goal": {
+            "error_mm": 35.96629663598727,
+            "translation_mm": 26.63217995137318,
+            "rotation_deg_non_cyl": 44.03828130597866,
+            "success": 0.215625
+          },
+          "by_family": {
+            "box": 32.629577104357075,
+            "cylinder": 30.737841471226975,
+            "triangle": 43.1513944212416,
+            "chamfered": 36.65939166236744
+          },
+          "by_friction": [
+            33.10672770444296,
+            38.48237462515359
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 33.82603473920209,
+            "translation_mm": 27.53090491302132,
+            "rotation_deg_non_cyl": 35.45430103439807,
+            "success": 0.25833333333333336
+          },
+          "original": {
+            "error_mm": 27.49340421602676,
+            "translation_mm": 23.1024638370315,
+            "rotation_deg_non_cyl": 25.458862612470263,
+            "success": 0.3796875
+          },
+          "full_goal": {
+            "error_mm": 35.371869749179254,
+            "translation_mm": 28.869014315191794,
+            "rotation_deg_non_cyl": 36.91577944455476,
+            "success": 0.178125
+          },
+          "by_family": {
+            "box": 31.57521562832124,
+            "cylinder": 28.978112223708248,
+            "triangle": 40.19649450785058,
+            "chamfered": 34.55431659692832
+          },
+          "by_friction": [
+            30.766212032371598,
+            36.88585744603259
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 36.6044920568901,
+            "translation_mm": 30.540335340254956,
+            "rotation_deg_non_cyl": 36.094812158253,
+            "success": 0.23255208333333333
+          },
+          "original": {
+            "error_mm": 27.592631801165215,
+            "translation_mm": 22.897347486660884,
+            "rotation_deg_non_cyl": 27.952501445570867,
+            "success": 0.3921875
+          },
+          "full_goal": {
+            "error_mm": 33.804243802212866,
+            "translation_mm": 26.33532943199765,
+            "rotation_deg_non_cyl": 38.237095338545146,
+            "success": 0.215625
+          },
+          "by_family": {
+            "box": 33.55488639690336,
+            "cylinder": 31.232786032645915,
+            "triangle": 43.98002084545638,
+            "chamfered": 37.65027495255473
+          },
+          "by_friction": [
+            34.526714585893565,
+            38.68226952788664
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.423678376000524,
+            "translation_mm": 27.955900497293193,
+            "rotation_deg_non_cyl": 35.95858136992058,
+            "success": 0.25755208333333335
+          },
+          "original": {
+            "error_mm": 26.75439748766169,
+            "translation_mm": 22.561136750502868,
+            "rotation_deg_non_cyl": 24.047222910244734,
+            "success": 0.3859375
+          },
+          "full_goal": {
+            "error_mm": 33.48659787699904,
+            "translation_mm": 26.799975706897754,
+            "rotation_deg_non_cyl": 36.242503288974284,
+            "success": 0.1625
+          },
+          "by_family": {
+            "box": 31.911554628382017,
+            "cylinder": 29.6947882478882,
+            "triangle": 41.784428326476956,
+            "chamfered": 34.303942301254914
+          },
+          "by_friction": [
+            30.77503056627613,
+            38.07232618572492
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 36.7460113035238,
+            "translation_mm": 30.466814215397253,
+            "rotation_deg_non_cyl": 37.35999813270939,
+            "success": 0.22916666666666666
+          },
+          "original": {
+            "error_mm": 27.80670181626141,
+            "translation_mm": 22.885704161965087,
+            "rotation_deg_non_cyl": 29.23966006629046,
+            "success": 0.41015625
+          },
+          "full_goal": {
+            "error_mm": 32.322012510250175,
+            "translation_mm": 24.876419267127353,
+            "rotation_deg_non_cyl": 38.05449508518038,
+            "success": 0.2375
+          },
+          "by_family": {
+            "box": 33.69077111225385,
+            "cylinder": 29.70501897703407,
+            "triangle": 45.54273952819905,
+            "chamfered": 38.04551559660823
+          },
+          "by_friction": [
+            34.56911792934928,
+            38.92290467769832
+          ]
+        }
+      }
+    },
+    "full-video": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 31.307097080287132,
+            "translation_mm": 25.427864898397267,
+            "rotation_deg_non_cyl": 33.4270371014335,
+            "success": 0.31328125
+          },
+          "original": {
+            "error_mm": 23.973611052209645,
+            "translation_mm": 20.08096647890853,
+            "rotation_deg_non_cyl": 22.303441998333387,
+            "success": 0.47890625
+          },
+          "full_goal": {
+            "error_mm": 31.173750596237664,
+            "translation_mm": 24.361492727089075,
+            "rotation_deg_non_cyl": 34.54867251624829,
+            "success": 0.2375
+          },
+          "by_family": {
+            "box": 28.922650358362443,
+            "cylinder": 24.887783007000014,
+            "triangle": 38.792462379480575,
+            "chamfered": 32.6254925763055
+          },
+          "by_friction": [
+            29.352022866994428,
+            33.26217129357984
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 30.858639707874445,
+            "translation_mm": 25.12508259184707,
+            "rotation_deg_non_cyl": 32.65020417626149,
+            "success": 0.32109375
+          },
+          "original": {
+            "error_mm": 23.285779964603204,
+            "translation_mm": 18.99029920444131,
+            "rotation_deg_non_cyl": 23.431303411466747,
+            "success": 0.5234375
+          },
+          "full_goal": {
+            "error_mm": 28.18164383374105,
+            "translation_mm": 21.07953529395033,
+            "rotation_deg_non_cyl": 32.607758869173445,
+            "success": 0.35
+          },
+          "by_family": {
+            "box": 28.72499134033176,
+            "cylinder": 24.253507140330758,
+            "triangle": 38.59924805285566,
+            "chamfered": 31.856812297979623
+          },
+          "by_friction": [
+            29.582093598338265,
+            32.13518581741063
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 31.631349303484456,
+            "translation_mm": 25.673606760159075,
+            "rotation_deg_non_cyl": 33.7174190216904,
+            "success": 0.3104166666666667
+          },
+          "original": {
+            "error_mm": 23.816178193063237,
+            "translation_mm": 20.04902126642127,
+            "rotation_deg_non_cyl": 22.118227032030138,
+            "success": 0.484375
+          },
+          "full_goal": {
+            "error_mm": 31.314438997609738,
+            "translation_mm": 25.065842679335866,
+            "rotation_deg_non_cyl": 33.58697415210566,
+            "success": 0.2375
+          },
+          "by_family": {
+            "box": 29.49918919906998,
+            "cylinder": 25.127087558230663,
+            "triangle": 38.66652773835487,
+            "chamfered": 33.23259271828229
+          },
+          "by_friction": [
+            29.596155894613805,
+            33.6665427123551
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 31.57918289173301,
+            "translation_mm": 25.655960206166657,
+            "rotation_deg_non_cyl": 33.794474594891156,
+            "success": 0.31276041666666665
+          },
+          "original": {
+            "error_mm": 23.1903578943545,
+            "translation_mm": 18.62701232340249,
+            "rotation_deg_non_cyl": 25.02827060574034,
+            "success": 0.50078125
+          },
+          "full_goal": {
+            "error_mm": 27.46435397577064,
+            "translation_mm": 20.864566010118825,
+            "rotation_deg_non_cyl": 32.51449398418007,
+            "success": 0.365625
+          },
+          "by_family": {
+            "box": 29.472846979543714,
+            "cylinder": 24.16742398725751,
+            "triangle": 40.69059146791614,
+            "chamfered": 31.98586913221467
+          },
+          "by_friction": [
+            30.652440591280143,
+            32.50592519218588
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 31.618103960193697,
+            "translation_mm": 25.707152291454356,
+            "rotation_deg_non_cyl": 33.18674615413821,
+            "success": 0.3140625
+          },
+          "original": {
+            "error_mm": 23.945097679041332,
+            "translation_mm": 20.16504277759257,
+            "rotation_deg_non_cyl": 21.75480366538528,
+            "success": 0.49921875
+          },
+          "full_goal": {
+            "error_mm": 31.311360937092264,
+            "translation_mm": 24.98313858493055,
+            "rotation_deg_non_cyl": 33.480980867409436,
+            "success": 0.221875
+          },
+          "by_family": {
+            "box": 29.61515457118671,
+            "cylinder": 25.70023711124452,
+            "triangle": 38.64679603794686,
+            "chamfered": 32.5102281203967
+          },
+          "by_friction": [
+            29.48255142931605,
+            33.75365649107134
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 31.403363888709325,
+            "translation_mm": 25.457309754017675,
+            "rotation_deg_non_cyl": 33.496963061751536,
+            "success": 0.32473958333333336
+          },
+          "original": {
+            "error_mm": 22.59902956186772,
+            "translation_mm": 18.357466420920844,
+            "rotation_deg_non_cyl": 23.605230438934218,
+            "success": 0.525
+          },
+          "full_goal": {
+            "error_mm": 27.787158006396982,
+            "translation_mm": 21.4535198473261,
+            "rotation_deg_non_cyl": 31.909007731030805,
+            "success": 0.359375
+          },
+          "by_family": {
+            "box": 28.90461486157541,
+            "cylinder": 23.443328546632944,
+            "triangle": 41.37884719352345,
+            "chamfered": 31.886664953105495
+          },
+          "by_friction": [
+            30.995090394991713,
+            31.81163738242694
+          ]
+        }
+      }
+    },
+    "image": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 42.22343670108982,
+            "translation_mm": 34.27782506031234,
+            "rotation_deg_non_cyl": 46.33888695834536,
+            "success": 0.175
+          },
+          "original": {
+            "error_mm": 38.06078671628958,
+            "translation_mm": 31.43091695158199,
+            "rotation_deg_non_cyl": 39.80335964427918,
+            "success": 0.1890625
+          },
+          "full_goal": {
+            "error_mm": 51.343955490286405,
+            "translation_mm": 42.86076158910794,
+            "rotation_deg_non_cyl": 49.800254175781866,
+            "success": 0.05
+          },
+          "by_family": {
+            "box": 37.66721784861691,
+            "cylinder": 37.09940982349382,
+            "triangle": 50.63812388325617,
+            "chamfered": 43.48899524899238
+          },
+          "by_friction": [
+            38.29017699192333,
+            46.15669641025631
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 43.530912776729956,
+            "translation_mm": 36.38598132880404,
+            "rotation_deg_non_cyl": 45.020258288155716,
+            "success": 0.13255208333333332
+          },
+          "original": {
+            "error_mm": 37.4273017432469,
+            "translation_mm": 30.47029794454396,
+            "rotation_deg_non_cyl": 41.291170949218134,
+            "success": 0.17109375
+          },
+          "full_goal": {
+            "error_mm": 45.82956947614508,
+            "translation_mm": 35.82714521094594,
+            "rotation_deg_non_cyl": 49.549735178601686,
+            "success": 0.084375
+          },
+          "by_family": {
+            "box": 42.985574107732575,
+            "cylinder": 38.573424489476444,
+            "triangle": 48.588501549535756,
+            "chamfered": 43.976150960175055
+          },
+          "by_friction": [
+            39.798106061489605,
+            47.263719491970306
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 39.70402291560787,
+            "translation_mm": 32.26612892024225,
+            "rotation_deg_non_cyl": 43.073447131129555,
+            "success": 0.19166666666666668
+          },
+          "original": {
+            "error_mm": 33.22622358898055,
+            "translation_mm": 27.00696156864155,
+            "rotation_deg_non_cyl": 36.64024620812835,
+            "success": 0.25625
+          },
+          "full_goal": {
+            "error_mm": 43.66944080476803,
+            "translation_mm": 34.76081245940236,
+            "rotation_deg_non_cyl": 48.23733380730493,
+            "success": 0.103125
+          },
+          "by_family": {
+            "box": 36.585484752110034,
+            "cylinder": 33.1935163546267,
+            "triangle": 47.64039749197328,
+            "chamfered": 41.396693063721465
+          },
+          "by_friction": [
+            36.32066780668754,
+            43.087378024528206
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 43.16071714001809,
+            "translation_mm": 36.23603393768141,
+            "rotation_deg_non_cyl": 42.44560448474264,
+            "success": 0.1484375
+          },
+          "original": {
+            "error_mm": 36.430476050002746,
+            "translation_mm": 30.130911952995138,
+            "rotation_deg_non_cyl": 38.28693228478625,
+            "success": 0.2171875
+          },
+          "full_goal": {
+            "error_mm": 48.03817057574932,
+            "translation_mm": 38.311639414785105,
+            "rotation_deg_non_cyl": 50.99438192063436,
+            "success": 0.084375
+          },
+          "by_family": {
+            "box": 39.958832275311096,
+            "cylinder": 38.05348930446018,
+            "triangle": 50.35245156525342,
+            "chamfered": 44.27809541504771
+          },
+          "by_friction": [
+            39.58800410609444,
+            46.733430173941755
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 35.315367196898315,
+            "translation_mm": 28.828589602584405,
+            "rotation_deg_non_cyl": 36.5311969901841,
+            "success": 0.24427083333333333
+          },
+          "original": {
+            "error_mm": 28.123186678952305,
+            "translation_mm": 23.71655110173908,
+            "rotation_deg_non_cyl": 26.81418468330194,
+            "success": 0.36796875
+          },
+          "full_goal": {
+            "error_mm": 36.41385960460444,
+            "translation_mm": 29.23706978707861,
+            "rotation_deg_non_cyl": 37.69638246127867,
+            "success": 0.14375
+          },
+          "by_family": {
+            "box": 32.613900511205394,
+            "cylinder": 29.65121227282966,
+            "triangle": 43.76717300530301,
+            "chamfered": 35.22918299825519
+          },
+          "by_friction": [
+            31.97313163145183,
+            38.657602762344794
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 37.59591852784243,
+            "translation_mm": 31.358221598481286,
+            "rotation_deg_non_cyl": 37.45316148850819,
+            "success": 0.21380208333333334
+          },
+          "original": {
+            "error_mm": 31.551727145866238,
+            "translation_mm": 26.731885533875403,
+            "rotation_deg_non_cyl": 30.50104951092861,
+            "success": 0.3078125
+          },
+          "full_goal": {
+            "error_mm": 38.09181941640056,
+            "translation_mm": 31.34090481892751,
+            "rotation_deg_non_cyl": 36.43237287162895,
+            "success": 0.165625
+          },
+          "by_family": {
+            "box": 35.62043477368353,
+            "cylinder": 31.93830061499595,
+            "triangle": 46.28356776258623,
+            "chamfered": 36.54137096010402
+          },
+          "by_friction": [
+            35.053822656680225,
+            40.13801439900463
+          ]
+        }
+      }
+    },
+    "nudge-motion": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.82970685679422,
+            "translation_mm": 28.40319253856384,
+            "rotation_deg_non_cyl": 36.6384953305502,
+            "success": 0.24427083333333333
+          },
+          "original": {
+            "error_mm": 28.067492515758467,
+            "translation_mm": 23.616903542150364,
+            "rotation_deg_non_cyl": 25.13863514957618,
+            "success": 0.35859375
+          },
+          "full_goal": {
+            "error_mm": 37.60969265795305,
+            "translation_mm": 28.93904441277092,
+            "rotation_deg_non_cyl": 42.091943236281246,
+            "success": 0.11875
+          },
+          "by_family": {
+            "box": 31.964577781669288,
+            "cylinder": 32.38420981441822,
+            "triangle": 41.4763652184219,
+            "chamfered": 33.493674612667455
+          },
+          "by_friction": [
+            31.29622829384161,
+            38.36318541974682
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.94463937752338,
+            "translation_mm": 29.325540409571374,
+            "rotation_deg_non_cyl": 37.69524112217322,
+            "success": 0.21588541666666666
+          },
+          "original": {
+            "error_mm": 27.2913175958035,
+            "translation_mm": 23.149541904739962,
+            "rotation_deg_non_cyl": 24.283337226874778,
+            "success": 0.365625
+          },
+          "full_goal": {
+            "error_mm": 37.564223594939634,
+            "translation_mm": 28.52042403352608,
+            "rotation_deg_non_cyl": 43.03857452380154,
+            "success": 0.1125
+          },
+          "by_family": {
+            "box": 33.33525784589351,
+            "cylinder": 35.464487499104784,
+            "triangle": 41.472863623358975,
+            "chamfered": 33.50594854173626
+          },
+          "by_friction": [
+            32.37710587013906,
+            39.512172884907706
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.51811157344981,
+            "translation_mm": 27.789038123370254,
+            "rotation_deg_non_cyl": 37.54130811903732,
+            "success": 0.24140625
+          },
+          "original": {
+            "error_mm": 26.623717508244585,
+            "translation_mm": 21.98343250867093,
+            "rotation_deg_non_cyl": 25.624348452779593,
+            "success": 0.36171875
+          },
+          "full_goal": {
+            "error_mm": 35.64987895049222,
+            "translation_mm": 27.30534443641277,
+            "rotation_deg_non_cyl": 40.24415742451627,
+            "success": 0.165625
+          },
+          "by_family": {
+            "box": 32.54253368351645,
+            "cylinder": 30.52324982221631,
+            "triangle": 40.77099442931117,
+            "chamfered": 34.235668358755284
+          },
+          "by_friction": [
+            31.41584106351227,
+            37.620382083387334
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.5798633088284,
+            "translation_mm": 28.913658454259956,
+            "rotation_deg_non_cyl": 37.49495340675276,
+            "success": 0.2234375
+          },
+          "original": {
+            "error_mm": 27.46131531547938,
+            "translation_mm": 22.720671092372594,
+            "rotation_deg_non_cyl": 26.987070999700443,
+            "success": 0.36171875
+          },
+          "full_goal": {
+            "error_mm": 35.79274318120491,
+            "translation_mm": 27.792059493319783,
+            "rotation_deg_non_cyl": 40.71210627309852,
+            "success": 0.175
+          },
+          "by_family": {
+            "box": 34.01294587432775,
+            "cylinder": 32.15630274416698,
+            "triangle": 42.16067459972325,
+            "chamfered": 33.98953001709564
+          },
+          "by_friction": [
+            33.09554834067705,
+            38.06417827697975
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.73569142162958,
+            "translation_mm": 27.742616200700983,
+            "rotation_deg_non_cyl": 38.991481928062875,
+            "success": 0.25
+          },
+          "original": {
+            "error_mm": 27.134463977329382,
+            "translation_mm": 22.415013116621687,
+            "rotation_deg_non_cyl": 27.19396785813679,
+            "success": 0.39765625
+          },
+          "full_goal": {
+            "error_mm": 35.5916349988032,
+            "translation_mm": 27.337484079809645,
+            "rotation_deg_non_cyl": 40.470369869378295,
+            "success": 0.1625
+          },
+          "by_family": {
+            "box": 32.458540550958006,
+            "cylinder": 28.934750547765685,
+            "triangle": 42.38720420447899,
+            "chamfered": 35.162270383315644
+          },
+          "by_friction": [
+            30.92893690016435,
+            38.542445943094805
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.84843498244211,
+            "translation_mm": 29.141514106042806,
+            "rotation_deg_non_cyl": 38.381145613036274,
+            "success": 0.22473958333333333
+          },
+          "original": {
+            "error_mm": 26.98469658492357,
+            "translation_mm": 22.22002929215944,
+            "rotation_deg_non_cyl": 28.309829060109813,
+            "success": 0.37890625
+          },
+          "full_goal": {
+            "error_mm": 33.16723572806491,
+            "translation_mm": 25.858591250548507,
+            "rotation_deg_non_cyl": 36.65343286665713,
+            "success": 0.20625
+          },
+          "by_family": {
+            "box": 34.06971353634489,
+            "cylinder": 30.304757118281657,
+            "triangle": 43.49558443799587,
+            "chamfered": 35.52368483714601
+          },
+          "by_friction": [
+            32.88308392473122,
+            38.813786040153
+          ]
+        }
+      }
+    },
+    "nudge-video": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 35.07293419796426,
+            "translation_mm": 29.0583081415757,
+            "rotation_deg_non_cyl": 34.430723808174584,
+            "success": 0.22005208333333334
+          },
+          "original": {
+            "error_mm": 27.426639135908392,
+            "translation_mm": 23.375549422359715,
+            "rotation_deg_non_cyl": 24.436412794876627,
+            "success": 0.3828125
+          },
+          "full_goal": {
+            "error_mm": 36.46204390921169,
+            "translation_mm": 30.528221496455956,
+            "rotation_deg_non_cyl": 34.96027255936029,
+            "success": 0.159375
+          },
+          "by_family": {
+            "box": 34.23467227897243,
+            "cylinder": 33.19049124659032,
+            "triangle": 39.47938880257404,
+            "chamfered": 33.387184463720224
+          },
+          "by_friction": [
+            32.151338220389604,
+            37.9945301755389
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.22422414297918,
+            "translation_mm": 29.173204229613923,
+            "rotation_deg_non_cyl": 34.508568145956175,
+            "success": 0.20598958333333334
+          },
+          "original": {
+            "error_mm": 26.523049708145898,
+            "translation_mm": 22.37086379145793,
+            "rotation_deg_non_cyl": 24.409759863970965,
+            "success": 0.3890625
+          },
+          "full_goal": {
+            "error_mm": 34.182140887607844,
+            "translation_mm": 26.624496950283877,
+            "rotation_deg_non_cyl": 36.52693964156943,
+            "success": 0.1625
+          },
+          "by_family": {
+            "box": 34.89653302583529,
+            "cylinder": 33.415512728854594,
+            "triangle": 39.95667001965094,
+            "chamfered": 32.62818079757592
+          },
+          "by_friction": [
+            32.47585204473967,
+            37.97259624121871
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.913866546095655,
+            "translation_mm": 28.913849764826296,
+            "rotation_deg_non_cyl": 34.19616642317934,
+            "success": 0.20885416666666667
+          },
+          "original": {
+            "error_mm": 27.46095288481509,
+            "translation_mm": 22.733723602174226,
+            "rotation_deg_non_cyl": 26.12638620625217,
+            "success": 0.371875
+          },
+          "full_goal": {
+            "error_mm": 35.012199192055974,
+            "translation_mm": 29.10189921387077,
+            "rotation_deg_non_cyl": 33.06047962772315,
+            "success": 0.165625
+          },
+          "by_family": {
+            "box": 33.62333857956358,
+            "cylinder": 32.729311003784886,
+            "triangle": 39.60827748573475,
+            "chamfered": 33.69453911529942
+          },
+          "by_friction": [
+            32.474538445874195,
+            37.353194646317114
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.93251828189753,
+            "translation_mm": 29.896805652204172,
+            "rotation_deg_non_cyl": 34.344720930418376,
+            "success": 0.21223958333333334
+          },
+          "original": {
+            "error_mm": 28.46533764310525,
+            "translation_mm": 23.752322036720887,
+            "rotation_deg_non_cyl": 27.176661931328233,
+            "success": 0.35546875
+          },
+          "full_goal": {
+            "error_mm": 35.139635571377866,
+            "translation_mm": 28.889736515148257,
+            "rotation_deg_non_cyl": 32.84945681085269,
+            "success": 0.1875
+          },
+          "by_family": {
+            "box": 35.15639498029669,
+            "cylinder": 34.180583763668764,
+            "triangle": 41.735962367536736,
+            "chamfered": 32.65713201608793
+          },
+          "by_friction": [
+            33.34924904845992,
+            38.51578751533514
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.55905498337223,
+            "translation_mm": 28.263817629817428,
+            "rotation_deg_non_cyl": 35.301200837114656,
+            "success": 0.23776041666666667
+          },
+          "original": {
+            "error_mm": 27.668183758888734,
+            "translation_mm": 23.315462462132373,
+            "rotation_deg_non_cyl": 25.72965134261009,
+            "success": 0.39296875
+          },
+          "full_goal": {
+            "error_mm": 33.31047937562694,
+            "translation_mm": 27.64412767023189,
+            "rotation_deg_non_cyl": 31.933923364718474,
+            "success": 0.16875
+          },
+          "by_family": {
+            "box": 33.138814429025494,
+            "cylinder": 28.954430700263217,
+            "triangle": 42.83056244800709,
+            "chamfered": 33.31241235619313
+          },
+          "by_friction": [
+            31.84944173715256,
+            37.2686682295919
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 35.62541580863148,
+            "translation_mm": 29.41752784683881,
+            "rotation_deg_non_cyl": 35.36298909248966,
+            "success": 0.23802083333333332
+          },
+          "original": {
+            "error_mm": 28.663556702560584,
+            "translation_mm": 24.073020547975585,
+            "rotation_deg_non_cyl": 27.728552363578387,
+            "success": 0.3734375
+          },
+          "full_goal": {
+            "error_mm": 33.924671196481434,
+            "translation_mm": 28.161520806123793,
+            "rotation_deg_non_cyl": 31.932620211585945,
+            "success": 0.18125
+          },
+          "by_family": {
+            "box": 34.05781607917136,
+            "cylinder": 30.86014765389415,
+            "triangle": 45.34758244761137,
+            "chamfered": 32.236117053849036
+          },
+          "by_friction": [
+            33.46204117137593,
+            37.788790445887024
+          ]
+        }
+      }
+    },
+    "shared-net": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 41.39233196727764,
+            "translation_mm": 32.95088842512104,
+            "rotation_deg_non_cyl": 48.01499291561477,
+            "success": 0.19635416666666666
+          },
+          "original": {
+            "error_mm": 37.89151614931698,
+            "translation_mm": 31.33802677674019,
+            "rotation_deg_non_cyl": 39.26595006882881,
+            "success": 0.17265625
+          },
+          "full_goal": {
+            "error_mm": 51.00339488678338,
+            "translation_mm": 42.520200985604916,
+            "rotation_deg_non_cyl": 49.800254175781866,
+            "success": 0.0125
+          },
+          "by_family": {
+            "box": 35.75840714184221,
+            "cylinder": 36.46457832934595,
+            "triangle": 48.89998725988321,
+            "chamfered": 44.44635513803923
+          },
+          "by_friction": [
+            37.62678140919332,
+            45.15788252536198
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 45.8982592816731,
+            "translation_mm": 38.461570286297075,
+            "rotation_deg_non_cyl": 45.56783957772983,
+            "success": 0.12604166666666666
+          },
+          "original": {
+            "error_mm": 36.98653436659491,
+            "translation_mm": 30.91099240798993,
+            "rotation_deg_non_cyl": 38.012553473031936,
+            "success": 0.18359375
+          },
+          "full_goal": {
+            "error_mm": 44.82714813672139,
+            "translation_mm": 36.21886745419292,
+            "rotation_deg_non_cyl": 42.57835757091501,
+            "success": 0.090625
+          },
+          "by_family": {
+            "box": 43.51312120888967,
+            "cylinder": 41.53846076287315,
+            "triangle": 51.95035167236351,
+            "chamfered": 46.59110348256605
+          },
+          "by_friction": [
+            43.101963768549396,
+            48.6945547947968
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 39.86307611529521,
+            "translation_mm": 32.203754506127176,
+            "rotation_deg_non_cyl": 44.48749892770226,
+            "success": 0.20260416666666667
+          },
+          "original": {
+            "error_mm": 34.69576592049767,
+            "translation_mm": 28.42913414207256,
+            "rotation_deg_non_cyl": 37.5411307505313,
+            "success": 0.23984375
+          },
+          "full_goal": {
+            "error_mm": 43.954178914397644,
+            "translation_mm": 35.425033770809065,
+            "rotation_deg_non_cyl": 48.431110282184825,
+            "success": 0.10625
+          },
+          "by_family": {
+            "box": 34.64814974559731,
+            "cylinder": 33.994034008438014,
+            "triangle": 48.11685821368162,
+            "chamfered": 42.69326249346388
+          },
+          "by_friction": [
+            35.602714690760315,
+            44.12343753983009
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 43.791103445807934,
+            "translation_mm": 37.06029683358259,
+            "rotation_deg_non_cyl": 42.10321959302073,
+            "success": 0.14505208333333333
+          },
+          "original": {
+            "error_mm": 35.0435909766706,
+            "translation_mm": 29.447682980523314,
+            "rotation_deg_non_cyl": 33.80767848340525,
+            "success": 0.23203125
+          },
+          "full_goal": {
+            "error_mm": 45.503862549398335,
+            "translation_mm": 36.68910462055139,
+            "rotation_deg_non_cyl": 44.20715312327543,
+            "success": 0.103125
+          },
+          "by_family": {
+            "box": 40.628591660035845,
+            "cylinder": 39.19960831527839,
+            "triangle": 49.8974389503506,
+            "chamfered": 45.43877485756692
+          },
+          "by_friction": [
+            39.98051182746787,
+            47.601695064148
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 34.36007324567194,
+            "translation_mm": 27.617894154008425,
+            "rotation_deg_non_cyl": 36.532795194204915,
+            "success": 0.25677083333333334
+          },
+          "original": {
+            "error_mm": 27.48938617049713,
+            "translation_mm": 23.29142342646902,
+            "rotation_deg_non_cyl": 25.507990118500764,
+            "success": 0.37421875
+          },
+          "full_goal": {
+            "error_mm": 36.63175649133858,
+            "translation_mm": 29.516537017143218,
+            "rotation_deg_non_cyl": 37.10535489596623,
+            "success": 0.1375
+          },
+          "by_family": {
+            "box": 31.994473771273626,
+            "cylinder": 28.68154243056748,
+            "triangle": 42.153939249745996,
+            "chamfered": 34.610337531100676
+          },
+          "by_friction": [
+            31.12607830493589,
+            37.594068186407995
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 38.500720981085536,
+            "translation_mm": 32.47458329741495,
+            "rotation_deg_non_cyl": 36.2971204815898,
+            "success": 0.20052083333333334
+          },
+          "original": {
+            "error_mm": 31.143348942077786,
+            "translation_mm": 26.75309692368138,
+            "rotation_deg_non_cyl": 28.01537830920839,
+            "success": 0.32109375
+          },
+          "full_goal": {
+            "error_mm": 38.31654455436815,
+            "translation_mm": 30.903429071613083,
+            "rotation_deg_non_cyl": 38.847663003381165,
+            "success": 0.140625
+          },
+          "by_family": {
+            "box": 36.840883731240545,
+            "cylinder": 33.74376674158709,
+            "triangle": 45.67091129927347,
+            "chamfered": 37.74732215224102
+          },
+          "by_friction": [
+            36.161099075818164,
+            40.8403428863529
+          ]
+        }
+      }
+    },
+    "surface": {
+      "0": {
+        "64": {
+          "continuous": {
+            "error_mm": 41.39233196727764,
+            "translation_mm": 32.95088842512104,
+            "rotation_deg_non_cyl": 48.01499291561477,
+            "success": 0.19635416666666666
+          },
+          "original": {
+            "error_mm": 38.41978103067566,
+            "translation_mm": 31.753991858889684,
+            "rotation_deg_non_cyl": 40.345337060340846,
+            "success": 0.2046875
+          },
+          "full_goal": {
+            "error_mm": 51.00339488678338,
+            "translation_mm": 42.520200985604916,
+            "rotation_deg_non_cyl": 49.800254175781866,
+            "success": 0.0125
+          },
+          "by_family": {
+            "box": 35.75840714184221,
+            "cylinder": 36.46457832934595,
+            "triangle": 48.89998725988321,
+            "chamfered": 44.44635513803923
+          },
+          "by_friction": [
+            37.62678140919332,
+            45.15788252536198
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 45.8982592816731,
+            "translation_mm": 38.461570286297075,
+            "rotation_deg_non_cyl": 45.56783957772983,
+            "success": 0.12604166666666666
+          },
+          "original": {
+            "error_mm": 36.98653436659491,
+            "translation_mm": 30.91099240798993,
+            "rotation_deg_non_cyl": 38.012553473031936,
+            "success": 0.18359375
+          },
+          "full_goal": {
+            "error_mm": 44.82714813672139,
+            "translation_mm": 36.21886745419292,
+            "rotation_deg_non_cyl": 42.57835757091501,
+            "success": 0.090625
+          },
+          "by_family": {
+            "box": 43.51312120888967,
+            "cylinder": 41.53846076287315,
+            "triangle": 51.95035167236351,
+            "chamfered": 46.59110348256605
+          },
+          "by_friction": [
+            43.101963768549396,
+            48.6945547947968
+          ]
+        }
+      },
+      "2": {
+        "64": {
+          "continuous": {
+            "error_mm": 39.408855121740466,
+            "translation_mm": 31.749229090104244,
+            "rotation_deg_non_cyl": 43.91677672878959,
+            "success": 0.20364583333333333
+          },
+          "original": {
+            "error_mm": 35.0318923235076,
+            "translation_mm": 28.91886584664619,
+            "rotation_deg_non_cyl": 36.83872276810421,
+            "success": 0.25
+          },
+          "full_goal": {
+            "error_mm": 43.5345653910375,
+            "translation_mm": 35.22782804281577,
+            "rotation_deg_non_cyl": 47.60664643967634,
+            "success": 0.10625
+          },
+          "by_family": {
+            "box": 33.93728919352385,
+            "cylinder": 33.84462575550919,
+            "triangle": 47.71983008099058,
+            "chamfered": 42.13367545693827
+          },
+          "by_friction": [
+            35.41354104402936,
+            43.40416919945158
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 43.86265798978013,
+            "translation_mm": 37.02912994037542,
+            "rotation_deg_non_cyl": 42.39489533291937,
+            "success": 0.14453125
+          },
+          "original": {
+            "error_mm": 36.062902031938584,
+            "translation_mm": 30.348632752988884,
+            "rotation_deg_non_cyl": 34.19333898966244,
+            "success": 0.22109375
+          },
+          "full_goal": {
+            "error_mm": 46.43482806489713,
+            "translation_mm": 37.778685453290045,
+            "rotation_deg_non_cyl": 44.490018743119826,
+            "success": 0.1
+          },
+          "by_family": {
+            "box": 41.44410500428096,
+            "cylinder": 39.364578015058854,
+            "triangle": 49.62532906732161,
+            "chamfered": 45.01661987245912
+          },
+          "by_friction": [
+            40.33617760928084,
+            47.389138370279426
+          ]
+        }
+      },
+      "5": {
+        "64": {
+          "continuous": {
+            "error_mm": 33.9635712717984,
+            "translation_mm": 27.369377014475198,
+            "rotation_deg_non_cyl": 35.66844025034951,
+            "success": 0.26015625
+          },
+          "original": {
+            "error_mm": 26.695925294456003,
+            "translation_mm": 22.657072952893383,
+            "rotation_deg_non_cyl": 24.21658707538389,
+            "success": 0.3875
+          },
+          "full_goal": {
+            "error_mm": 36.18716040309883,
+            "translation_mm": 29.425568499827527,
+            "rotation_deg_non_cyl": 35.82093466626696,
+            "success": 0.1375
+          },
+          "by_family": {
+            "box": 31.423036035372412,
+            "cylinder": 28.877943657124646,
+            "triangle": 41.412912701825995,
+            "chamfered": 34.14039269287055
+          },
+          "by_friction": [
+            30.975769444195603,
+            36.95137309940119
+          ]
+        },
+        "512": {
+          "continuous": {
+            "error_mm": 39.154981836764655,
+            "translation_mm": 33.174206647865354,
+            "rotation_deg_non_cyl": 36.60471893668757,
+            "success": 0.19817708333333334
+          },
+          "original": {
+            "error_mm": 31.86883784732525,
+            "translation_mm": 27.49825290376416,
+            "rotation_deg_non_cyl": 28.137073463076458,
+            "success": 0.30859375
+          },
+          "full_goal": {
+            "error_mm": 37.98397610115127,
+            "translation_mm": 30.61689222240268,
+            "rotation_deg_non_cyl": 38.50238304026786,
+            "success": 0.146875
+          },
+          "by_family": {
+            "box": 37.32730821045231,
+            "cylinder": 34.840919060859534,
+            "triangle": 46.76642830617164,
+            "chamfered": 37.685271769575124
+          },
+          "by_friction": [
+            36.57214963498977,
+            41.73781403853953
+          ]
+        }
+      }
+    }
+  },
+  "bank": {
+    "empirical": {
+      "0": {
+        "paired_mm": [
+          -6.628287400535974,
+          -7.9689910563958914,
+          -5.048389435471412
+        ],
+        "novel_fraction": 1.0,
+        "novel_only_gain_mm": -6.628287400535976,
+        "novel_help_fraction": 0.39557291666666666,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -5.534031252785643,
+          -6.584170233733481,
+          -4.428796962745164
+        ],
+        "novel_fraction": 0.9734375,
+        "novel_only_gain_mm": -5.6850401312725705,
+        "novel_help_fraction": 0.38095238095238093,
+        "practice_changed_fraction": 0.6270833333333333,
+        "practice_gain_relative_to_zero_mm": [
+          3.4199450230760933,
+          2.5781772263127745,
+          4.287251643934046
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -5.985025794810232,
+          -7.1828052703598555,
+          -4.699952243750987
+        ],
+        "novel_fraction": 0.9625,
+        "novel_only_gain_mm": -6.218208617984658,
+        "novel_help_fraction": 0.3685064935064935,
+        "practice_changed_fraction": 0.7322916666666667,
+        "practice_gain_relative_to_zero_mm": [
+          8.64278527471148,
+          7.76543798152665,
+          9.565430659847959
+        ]
+      }
+    },
+    "full-error": {
+      "0": {
+        "paired_mm": [
+          -4.151813347377504,
+          -5.021321251302962,
+          -2.9979161541823562
+        ],
+        "novel_fraction": 0.9203125,
+        "novel_only_gain_mm": -4.511308221259088,
+        "novel_help_fraction": 0.40775325410299945,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -4.215764930567725,
+          -5.341918953513172,
+          -2.740017064740697
+        ],
+        "novel_fraction": 0.9552083333333333,
+        "novel_only_gain_mm": -4.413450745196309,
+        "novel_help_fraction": 0.4239367502726281,
+        "practice_changed_fraction": 0.5979166666666667,
+        "practice_gain_relative_to_zero_mm": [
+          1.569472259768903,
+          0.9268152631109048,
+          2.2867764339906875
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -4.196411600899053,
+          -5.118571421995508,
+          -3.1673102113897595
+        ],
+        "novel_fraction": 0.9239583333333333,
+        "novel_only_gain_mm": -4.541775802551398,
+        "novel_help_fraction": 0.38895152198421645,
+        "practice_changed_fraction": 0.7114583333333333,
+        "practice_gain_relative_to_zero_mm": [
+          6.785371015449482,
+          5.7707221907664845,
+          7.8160265266767315
+        ]
+      }
+    },
+    "full-motion": {
+      "0": {
+        "paired_mm": [
+          -1.8100600472039559,
+          -2.450479702825009,
+          -1.1866904071341036
+        ],
+        "novel_fraction": 0.9104166666666667,
+        "novel_only_gain_mm": -1.988166642237755,
+        "novel_help_fraction": 0.47797482837528604,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -2.778457317688006,
+          -3.54847361950569,
+          -2.034865928555375
+        ],
+        "novel_fraction": 0.9244791666666666,
+        "novel_only_gain_mm": -3.005429887301956,
+        "novel_help_fraction": 0.4504225352112676,
+        "practice_changed_fraction": 0.4265625,
+        "practice_gain_relative_to_zero_mm": [
+          -0.8099408920918268,
+          -1.5133583246277322,
+          -0.15659975563742348
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -2.32233292752328,
+          -3.4510205902728943,
+          -0.965950869250408
+        ],
+        "novel_fraction": 0.9197916666666667,
+        "novel_only_gain_mm": -2.524846670919987,
+        "novel_help_fraction": 0.4637599093997735,
+        "practice_changed_fraction": 0.5627604166666667,
+        "practice_gain_relative_to_zero_mm": [
+          -0.9514601387255285,
+          -1.7838516232294592,
+          -0.18046170507714676
+        ]
+      }
+    },
+    "full-video": {
+      "0": {
+        "paired_mm": [
+          0.4484573724126843,
+          -0.015394182439334728,
+          0.9531652095775632
+        ],
+        "novel_fraction": 0.9013020833333333,
+        "novel_only_gain_mm": 0.4975661109692887,
+        "novel_help_fraction": 0.5599537705865357,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          0.052166411751443306,
+          -0.6453716368396593,
+          0.8223927358628973
+        ],
+        "novel_fraction": 0.8916666666666667,
+        "novel_only_gain_mm": 0.058504387010964456,
+        "novel_help_fraction": 0.5432242990654206,
+        "practice_changed_fraction": 0.39401041666666664,
+        "practice_gain_relative_to_zero_mm": [
+          -0.7205431838585596,
+          -1.3377565457795118,
+          -0.09553754412232629
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          0.21474007148437152,
+          -0.7377280920595929,
+          1.39400827809998
+        ],
+        "novel_fraction": 0.8885416666666667,
+        "novel_only_gain_mm": 0.24167698549237582,
+        "novel_help_fraction": 0.5471864009378663,
+        "practice_changed_fraction": 0.48880208333333336,
+        "practice_gain_relative_to_zero_mm": [
+          -0.5447241808348754,
+          -1.3859535393327116,
+          0.37999154662121776
+        ]
+      }
+    },
+    "image": {
+      "0": {
+        "paired_mm": [
+          -1.3074760756401385,
+          -1.991109717986874,
+          -0.5480926741086823
+        ],
+        "novel_fraction": 0.9536458333333333,
+        "novel_only_gain_mm": -1.3710289815560162,
+        "novel_help_fraction": 0.468596395412343,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -3.4566942244102288,
+          -4.300939613652191,
+          -2.400394394559889
+        ],
+        "novel_fraction": 0.9671875,
+        "novel_only_gain_mm": -3.5739649493094445,
+        "novel_help_fraction": 0.4176090468497577,
+        "practice_changed_fraction": 0.6854166666666667,
+        "practice_gain_relative_to_zero_mm": [
+          0.3701956367118552,
+          -0.7655635086523885,
+          2.0542269324569493
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -2.2805513309441183,
+          -2.9160780837087605,
+          -1.5534787373099779
+        ],
+        "novel_fraction": 0.93203125,
+        "novel_only_gain_mm": -2.4468614447682073,
+        "novel_help_fraction": 0.43475831237775914,
+        "practice_changed_fraction": 0.7755208333333333,
+        "practice_gain_relative_to_zero_mm": [
+          5.934994248887525,
+          4.559157429359075,
+          7.5959904039019435
+        ]
+      }
+    },
+    "nudge-motion": {
+      "0": {
+        "paired_mm": [
+          -1.1149325207291678,
+          -1.6845660208488158,
+          -0.5564261542509124
+        ],
+        "novel_fraction": 0.9434895833333333,
+        "novel_only_gain_mm": -1.181711531769253,
+        "novel_help_fraction": 0.5026221363510902,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -1.0617517353786003,
+          -1.675102096122362,
+          -0.42720192480805086
+        ],
+        "novel_fraction": 0.9346354166666667,
+        "novel_only_gain_mm": -1.1360063148102049,
+        "novel_help_fraction": 0.4928949568124826,
+        "practice_changed_fraction": 0.5471354166666667,
+        "practice_gain_relative_to_zero_mm": [
+          0.3647760686949796,
+          -0.31005806218472115,
+          1.336488731052274
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -1.1127435608125302,
+          -1.8237558931927076,
+          -0.2973931430454524
+        ],
+        "novel_fraction": 0.91953125,
+        "novel_only_gain_mm": -1.2101204399660486,
+        "novel_help_fraction": 0.4873973378646276,
+        "practice_changed_fraction": 0.6541666666666667,
+        "practice_gain_relative_to_zero_mm": [
+          0.09620439508127414,
+          -0.6340885662991717,
+          1.1006090386667526
+        ]
+      }
+    },
+    "nudge-video": {
+      "0": {
+        "paired_mm": [
+          -0.1512899450149318,
+          -0.9199984337842216,
+          0.7631792379377028
+        ],
+        "novel_fraction": 0.9359375,
+        "novel_only_gain_mm": -0.1616453502663712,
+        "novel_help_fraction": 0.5122426265998887,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -1.0186517358018705,
+          -1.6613394739630647,
+          -0.3560575031349173
+        ],
+        "novel_fraction": 0.9325520833333333,
+        "novel_only_gain_mm": -1.0923269102147954,
+        "novel_help_fraction": 0.4861770455180117,
+        "practice_changed_fraction": 0.55,
+        "practice_gain_relative_to_zero_mm": [
+          -0.7082941389183424,
+          -1.301855658039504,
+          -0.15310686969146595
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -1.0663608252592458,
+          -1.6830673065957058,
+          -0.4390378817007163
+        ],
+        "novel_fraction": 0.9247395833333333,
+        "novel_only_gain_mm": -1.1531471610801196,
+        "novel_help_fraction": 0.482680934947902,
+        "practice_changed_fraction": 0.65703125,
+        "practice_gain_relative_to_zero_mm": [
+          -0.4011916656522924,
+          -1.1603809573556645,
+          0.3201738414249525
+        ]
+      }
+    },
+    "shared-net": {
+      "0": {
+        "paired_mm": [
+          -4.505927314395452,
+          -5.343711261140034,
+          -3.443179089524143
+        ],
+        "novel_fraction": 0.9166666666666666,
+        "novel_only_gain_mm": -4.915557070249584,
+        "novel_help_fraction": 0.40085227272727275,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -3.9280273305127325,
+          -4.900110923409294,
+          -2.7543662307134396
+        ],
+        "novel_fraction": 0.9536458333333333,
+        "novel_only_gain_mm": -4.118958205671461,
+        "novel_help_fraction": 0.4257236482796286,
+        "practice_changed_fraction": 0.5927083333333333,
+        "practice_gain_relative_to_zero_mm": [
+          2.1071558358651616,
+          1.4172285883083786,
+          2.9501396346234277
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -4.14064773541359,
+          -5.100875607539617,
+          -3.069240445675632
+        ],
+        "novel_fraction": 0.9244791666666666,
+        "novel_only_gain_mm": -4.4788978321093476,
+        "novel_help_fraction": 0.391830985915493,
+        "practice_changed_fraction": 0.7067708333333333,
+        "practice_gain_relative_to_zero_mm": [
+          7.3975383005875655,
+          6.300673142813452,
+          8.564784634404319
+        ]
+      }
+    },
+    "surface": {
+      "0": {
+        "paired_mm": [
+          -4.505927314395452,
+          -5.343711261140034,
+          -3.443179089524143
+        ],
+        "novel_fraction": 0.9166666666666666,
+        "novel_only_gain_mm": -4.915557070249584,
+        "novel_help_fraction": 0.40085227272727275,
+        "practice_changed_fraction": 0.0,
+        "practice_gain_relative_to_zero_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "paired_mm": [
+          -4.453802868039661,
+          -5.4346508172555,
+          -3.2957050458003545
+        ],
+        "novel_fraction": 0.9619791666666667,
+        "novel_only_gain_mm": -4.62983297598059,
+        "novel_help_fraction": 0.41256090958310776,
+        "practice_changed_fraction": 0.5505208333333333,
+        "practice_gain_relative_to_zero_mm": [
+          2.035601291892964,
+          1.278154310111517,
+          2.97144135297802
+        ]
+      },
+      "5": {
+        "paired_mm": [
+          -5.191410564966254,
+          -6.191928764704226,
+          -4.116404811453987
+        ],
+        "novel_fraction": 0.9286458333333333,
+        "novel_only_gain_mm": -5.590301898337188,
+        "novel_help_fraction": 0.376051598429613,
+        "practice_changed_fraction": 0.6697916666666667,
+        "practice_gain_relative_to_zero_mm": [
+          6.743277444908446,
+          5.591910881605179,
+          7.906679135293166
+        ]
+      }
+    }
+  },
+  "paired": {
+    "0": {
+      "shared_to_nudge": [
+        10.674035138693913,
+        9.59393027130965,
+        11.8113697940856
+      ],
+      "best_shared_at_budget_to_nudge": [
+        10.674035138693913,
+        9.59393027130965,
+        11.8113697940856
+      ],
+      "image_to_nudge": [
+        8.30668863375077,
+        6.814317120588379,
+        9.894413716762951
+      ],
+      "full_to_nudge": [
+        -4.365584435104738,
+        -5.491188121859176,
+        -3.1676002757224624
+      ],
+      "nudge_motion_to_video": [
+        0.7204152345441961,
+        -0.31544261496096976,
+        1.9627481231131854
+      ],
+      "full_motion_to_video": [
+        4.935911456923826,
+        4.011293071631614,
+        5.873658615194753
+      ],
+      "scalar_full_to_video": [
+        14.489186521322097,
+        13.055608676023676,
+        15.75516291893566
+      ]
+    },
+    "2": {
+      "shared_to_nudge": [
+        7.858585163910408,
+        6.702855713287031,
+        8.992229603188676
+      ],
+      "best_shared_at_budget_to_nudge": [
+        7.9301397078826055,
+        6.745002517718352,
+        9.059662636418109
+      ],
+      "image_to_nudge": [
+        7.228198858120573,
+        5.696916626183298,
+        8.614241024251502
+      ],
+      "full_to_nudge": [
+        -4.3533353901645215,
+        -5.493730368765661,
+        -3.238783534354396
+      ],
+      "nudge_motion_to_video": [
+        -0.35265497306912597,
+        -1.066647329219755,
+        0.3846210196444615
+      ],
+      "full_motion_to_video": [
+        5.0253091651570925,
+        4.182557743518019,
+        5.897051578897115
+      ],
+      "scalar_full_to_video": [
+        12.199171077694634,
+        10.489908659181229,
+        13.686758607216069
+      ]
+    },
+    "5": {
+      "shared_to_nudge": [
+        2.8753051724540537,
+        1.766611188970843,
+        3.9474642373022406
+      ],
+      "best_shared_at_budget_to_nudge": [
+        2.8753051724540537,
+        1.766611188970843,
+        3.9474642373022406
+      ],
+      "image_to_nudge": [
+        1.9705027192109508,
+        0.9915790821368047,
+        2.8010065439322562
+      ],
+      "full_to_nudge": [
+        -4.222051919922155,
+        -5.330053962420765,
+        -3.11556538395222
+      ],
+      "nudge_motion_to_video": [
+        0.2230191738106297,
+        -0.5291325272927444,
+        0.9788563855922456
+      ],
+      "full_motion_to_video": [
+        5.342647414814477,
+        4.611749961553634,
+        6.113046056459416
+      ],
+      "scalar_full_to_video": [
+        7.159091325037738,
+        5.985724227021637,
+        8.289653667157074
+      ]
+    }
+  },
+  "diagnostic": {
+    "nudge-video": [
+      -1.4231859311932713,
+      -2.3731975963139327,
+      -0.40577859001847605
+    ],
+    "shared-net": [
+      -4.830521106642007,
+      -6.12980214407553,
+      -3.490482234723332
+    ],
+    "oracle64_fresh": [
+      24.29301949410243,
+      21.94028484872257,
+      26.64575413948229
+    ],
+    "oracle512_fresh": [
+      20.768238128039805,
+      17.8437946267563,
+      23.69268162932331
+    ],
+    "fresh_opportunity": [
+      3.5247813660626246,
+      2.6534555645004487,
+      4.3961071676248
+    ],
+    "apparent_opportunity": [
+      6.4932850363275785,
+      6.223887735536261,
+      6.738629588832657
+    ],
+    "apparent_best512": 13.104674458274408,
+    "oracle512_optimism": [
+      7.663563669765397,
+      6.427272136127055,
+      8.89985520340374
+    ]
+  },
+  "success": {
+    "nudge-video_all_goals": {
+      "first": 0.003125,
+      "by_two": 0.20598958333333334,
+      "mean_contacts_capped_two": 1.996875
+    },
+    "nudge-video_intended": {
+      "first": 0.0,
+      "by_two": 0.1625,
+      "mean_contacts_capped_two": 2.0
+    },
+    "full-video_all_goals": {
+      "first": 0.019791666666666666,
+      "by_two": 0.33151041666666664,
+      "mean_contacts_capped_two": 1.9802083333333333
+    },
+    "full-video_intended": {
+      "first": 0.03125,
+      "by_two": 0.36875,
+      "mean_contacts_capped_two": 1.96875
+    },
+    "goal_directed_all_goals": {
+      "first": 0.11875,
+      "by_two": 0.15234375,
+      "mean_contacts_capped_two": 1.88125
+    },
+    "full_minus_nudge_by_two_all_goals": [
+      12.552083333333332,
+      10.755208333333332,
+      14.427083333333332
+    ],
+    "goal_directed_intended": {
+      "first": 0.06875,
+      "by_two": 0.109375,
+      "mean_contacts_capped_two": 1.93125
+    },
+    "full_minus_nudge_by_two_intended": [
+      20.625,
+      14.375,
+      26.875
+    ]
+  },
+  "costs": {
+    "nudge-video": {
+      "mean_displacement_mm": 40.35726716962193,
+      "displacement_quantiles": [
+        26.770731356247957,
+        40.95399999947391,
+        48.23870556178057
+      ],
+      "tilt_over_30": 0.04375
+    },
+    "full-video": {
+      "mean_displacement_mm": 134.24960433020715,
+      "displacement_quantiles": [
+        76.00937296514192,
+        127.46467106143041,
+        188.40177688208985
+      ],
+      "tilt_over_30": 0.06875
+    }
+  },
+  "budget_costs": {
+    "empirical": {
+      "0": {
+        "contacts_including_scored_push": 1,
+        "motion_and_hold_s": 0.9708333333333332,
+        "simulated_settling_s": 0.125,
+        "cumulative_displacement_mm": 89.90075404641578
+      },
+      "2": {
+        "contacts_including_scored_push": 3,
+        "motion_and_hold_s": 2.466182002314815,
+        "simulated_settling_s": 0.375,
+        "cumulative_displacement_mm": 479.6787337125385
+      },
+      "5": {
+        "contacts_including_scored_push": 6,
+        "motion_and_hold_s": 4.757800925925926,
+        "simulated_settling_s": 0.75,
+        "cumulative_displacement_mm": 907.2861875855397
+      }
+    },
+    "full-error": {
+      "0": {
+        "contacts_including_scored_push": 2,
+        "motion_and_hold_s": 1.7706857638888889,
+        "simulated_settling_s": 0.25,
+        "cumulative_displacement_mm": 224.2814354027912
+      },
+      "2": {
+        "contacts_including_scored_push": 4,
+        "motion_and_hold_s": 3.2578052662037034,
+        "simulated_settling_s": 0.5,
+        "cumulative_displacement_mm": 610.4939954994867
+      },
+      "5": {
+        "contacts_including_scored_push": 7,
+        "motion_and_hold_s": 5.553508391203703,
+        "simulated_settling_s": 0.875,
+        "cumulative_displacement_mm": 1039.9048881886263
+      }
+    },
+    "full-motion": {
+      "0": {
+        "contacts_including_scored_push": 2,
+        "motion_and_hold_s": 1.6996021412037037,
+        "simulated_settling_s": 0.25,
+        "cumulative_displacement_mm": 231.30380830279267
+      },
+      "2": {
+        "contacts_including_scored_push": 4,
+        "motion_and_hold_s": 3.2355996817129626,
+        "simulated_settling_s": 0.5,
+        "cumulative_displacement_mm": 616.0200670861425
+      },
+      "5": {
+        "contacts_including_scored_push": 7,
+        "motion_and_hold_s": 5.517583188657407,
+        "simulated_settling_s": 0.875,
+        "cumulative_displacement_mm": 1043.8609645759268
+      }
+    },
+    "full-video": {
+      "0": {
+        "contacts_including_scored_push": 2,
+        "motion_and_hold_s": 1.7056741898148147,
+        "simulated_settling_s": 0.25,
+        "cumulative_displacement_mm": 238.6783489926278
+      },
+      "2": {
+        "contacts_including_scored_push": 4,
+        "motion_and_hold_s": 3.2407841435185185,
+        "simulated_settling_s": 0.5,
+        "cumulative_displacement_mm": 623.5608504702373
+      },
+      "5": {
+        "contacts_including_scored_push": 7,
+        "motion_and_hold_s": 5.532905815972222,
+        "simulated_settling_s": 0.875,
+        "cumulative_displacement_mm": 1050.713554480963
+      }
+    },
+    "image": {
+      "0": {
+        "contacts_including_scored_push": 1,
+        "motion_and_hold_s": 0.9417339409722222,
+        "simulated_settling_s": 0.125,
+        "cumulative_displacement_mm": 93.61270235274212
+      },
+      "2": {
+        "contacts_including_scored_push": 3,
+        "motion_and_hold_s": 2.437816840277778,
+        "simulated_settling_s": 0.375,
+        "cumulative_displacement_mm": 480.1167491702613
+      },
+      "5": {
+        "contacts_including_scored_push": 6,
+        "motion_and_hold_s": 4.726082899305555,
+        "simulated_settling_s": 0.75,
+        "cumulative_displacement_mm": 908.4480286537521
+      }
+    },
+    "nudge-motion": {
+      "0": {
+        "contacts_including_scored_push": 2,
+        "motion_and_hold_s": 1.5449811921296295,
+        "simulated_settling_s": 0.25,
+        "cumulative_displacement_mm": 140.4123660859269
+      },
+      "2": {
+        "contacts_including_scored_push": 4,
+        "motion_and_hold_s": 3.0539416956018517,
+        "simulated_settling_s": 0.5,
+        "cumulative_displacement_mm": 524.6348909024174
+      },
+      "5": {
+        "contacts_including_scored_push": 7,
+        "motion_and_hold_s": 5.3290784143518515,
+        "simulated_settling_s": 0.875,
+        "cumulative_displacement_mm": 950.6394080084183
+      }
+    },
+    "nudge-video": {
+      "0": {
+        "contacts_including_scored_push": 2,
+        "motion_and_hold_s": 1.519790943287037,
+        "simulated_settling_s": 0.25,
+        "cumulative_displacement_mm": 138.87936257453114
+      },
+      "2": {
+        "contacts_including_scored_push": 4,
+        "motion_and_hold_s": 3.0278117766203705,
+        "simulated_settling_s": 0.5,
+        "cumulative_displacement_mm": 525.1037330151835
+      },
+      "5": {
+        "contacts_including_scored_push": 7,
+        "motion_and_hold_s": 5.315968605324073,
+        "simulated_settling_s": 0.875,
+        "cumulative_displacement_mm": 951.9535950556484
+      }
+    },
+    "shared-net": {
+      "0": {
+        "contacts_including_scored_push": 1,
+        "motion_and_hold_s": 0.9861111111111109,
+        "simulated_settling_s": 0.125,
+        "cumulative_displacement_mm": 90.97028823233995
+      },
+      "2": {
+        "contacts_including_scored_push": 3,
+        "motion_and_hold_s": 2.4718388310185184,
+        "simulated_settling_s": 0.375,
+        "cumulative_displacement_mm": 477.39780520285325
+      },
+      "5": {
+        "contacts_including_scored_push": 6,
+        "motion_and_hold_s": 4.765053530092592,
+        "simulated_settling_s": 0.75,
+        "cumulative_displacement_mm": 905.9826297311353
+      }
+    },
+    "surface": {
+      "0": {
+        "contacts_including_scored_push": 1,
+        "motion_and_hold_s": 0.9861111111111109,
+        "simulated_settling_s": 0.125,
+        "cumulative_displacement_mm": 90.97028823233995
+      },
+      "2": {
+        "contacts_including_scored_push": 3,
+        "motion_and_hold_s": 2.4810749421296294,
+        "simulated_settling_s": 0.375,
+        "cumulative_displacement_mm": 476.8472169573353
+      },
+      "5": {
+        "contacts_including_scored_push": 6,
+        "motion_and_hold_s": 4.77587818287037,
+        "simulated_settling_s": 0.75,
+        "cumulative_displacement_mm": 905.5913435965344
+      }
+    }
+  },
+  "strongest_shared_at_budget": {
+    "0": "surface",
+    "2": "surface",
+    "5": "shared-net"
+  },
+  "query_executions": 39467,
+  "directed_first_executions": 2080,
+  "choices": 293760,
+  "gap_reduction_0_to_5": [
+    7.798729966239859,
+    6.281735605702067,
+    9.474382986800409
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "legacy_replays": 67,
+  "legacy_max_difference": 0.0,
+  "held_out_replays": 40,
+  "max_discrepancy": 0.0,
+  "metric_max_difference": 2.842170943040401e-14,
+  "trace_checks": 96,
+  "initial_contact_fraction": [
+    1.0,
+    1.0
+  ],
+  "rgb_translation_mm_and_heading_deg_mae": [
+    [
+      1.652842620486032,
+      3.751214145230535
+    ],
+    [
+      5.6113159932170875,
+      7.547436362861591
+    ]
+  ],
+  "score_ms_per_decision": {
+    "64": 0.1469991699999973,
+    "512": 2.354742079999994
+  },
+  "full_push_wall_s_by_render": {
+    "(0, (96, 96))": 0.00967583125,
+    "(12, (96, 96))": 0.018753068750000067,
+    "(20, (960, 1080))": 1.6631791045000002
+  }
+}

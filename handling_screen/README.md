@@ -1,5 +1,7 @@
 # Which physical interactions are worth learning from?
 
+The [continuous goal-conditioned study](continuous_push/README.md) compares 64 with 512 candidate strokes, follows adaptation through five practices, and measures what a filmed nudge buys relative to a full push. It includes paired 1080p execution videos and the source, validation and confirmation records.
+
 The few-shot confirmation measures how quickly practice closes the first-push gap. On 160 fresh exteriors, one nudge plus two practice pushes matched the five-push image controller within the prespecified 2 mm margin. Against the stronger shared-action controller after five pushes, the first qualifying probe budget was also five. [Practice curves, probe costs and paired comparisons](few_shot/README.md)
 
 The final project evaluates first-push placement on 80 fresh container exteriors. Watching a small fingertip nudge reduced executed placement error by 9.77 mm. A separate tray translation alone increased it by 4.14 mm. [Held-out experiment, paired comparisons and replays](zero_shot/README.md)

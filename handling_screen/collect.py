@@ -30,20 +30,8 @@ def camera_rgb():
     return np.asarray(rgb, dtype=np.uint8).reshape(64, 64, 4)[:, :, :3].copy()
 
 
-def run(
-    obj,
-    seed,
-    task,
-    action,
-    rate=240,
-    capture=False,
-    lookahead=0.0,
-    stop_x=None,
-    capture_origin=False,
-    *,
-    tray_friction=1.0,
-    fingertip_friction=None,
-):
+def reset_scene(obj, seed, rate, tray_friction=1.0):
+    """Build and settle the original scene for a reproducible tabletop interaction."""
     dt = 1 / rate
     kind, x, y, h, shift, friction = obj[:6]
     rng = np.random.default_rng(seed)
@@ -59,6 +47,7 @@ def run(
         [0.7, 0.7, 0.7, 1],
     )
     pos = [rng.uniform(-0.002, 0.002), rng.uniform(-0.002, 0.002), h + 0.0001]
+    footprint = None
     if kind < 3:
         shape, dims = [
             (p.GEOM_BOX, dict(halfExtents=[x, y, h])),
@@ -129,6 +118,28 @@ def run(
         com, ori = p.getBasePositionAndOrientation(target)
         return np.array(p.multiplyTransforms(com, ori, [0, -shift, 0], [0, 0, 0, 1])[0])
 
+    return rng, target, tray, pos, yaw, footprint, center
+
+
+def run(
+    obj,
+    seed,
+    task,
+    action,
+    rate=240,
+    capture=False,
+    lookahead=0.0,
+    stop_x=None,
+    capture_origin=False,
+    *,
+    tray_friction=1.0,
+    fingertip_friction=None,
+):
+    dt = 1 / rate
+    kind, x, y, h = obj[:4]
+    rng, target, tray, pos, yaw, footprint, center = reset_scene(
+        obj, seed, rate, tray_friction
+    )
     if task == "initial_view":
         return camera_rgb()
 
