@@ -1,0 +1,122 @@
+{
+  "19": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.2126745609525877,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.23102180803773165,
+      0.03856412650013661
+    ],
+    "rate_check_p90_mm_deg": [
+      0.6498781978948976,
+      0.08909543377471842
+    ]
+  },
+  "20": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.06662966046526962,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      1.255314699964392,
+      0.37308852520088054
+    ],
+    "rate_check_p90_mm_deg": [
+      2.8864087295189615,
+      1.1662605173192275
+    ]
+  },
+  "21": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 1.7888543819998775,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.21355019349798646,
+      0.2055553507530848
+    ],
+    "rate_check_p90_mm_deg": [
+      0.4804785987113085,
+      0.3980827785522616
+    ]
+  },
+  "22": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.9159131793485785,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.41224254696953483,
+      0.29935097999070454
+    ],
+    "rate_check_p90_mm_deg": [
+      0.6548598578534024,
+      0.6050962552083329
+    ]
+  },
+  "23": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 1.4217613629692298,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.48892517185444667,
+      0.7920530233787323
+    ],
+    "rate_check_p90_mm_deg": [
+      1.0524340625276132,
+      1.7351025519663084
+    ]
+  },
+  "24": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.0232007630825027,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.5101707077696304,
+      0.13722935221642793
+    ],
+    "rate_check_p90_mm_deg": [
+      0.6417463372595383,
+      0.232693807994847
+    ]
+  },
+  "25": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.45414952509416007,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.35834267120823327,
+      0.48673671576020544
+    ],
+    "rate_check_p90_mm_deg": [
+      0.6386253642366774,
+      1.0549946403679404
+    ]
+  },
+  "26": {
+    "n_lanes": 1184,
+    "replanned": 0,
+    "max_lane_shift_mm": 0.0,
+    "min_initial_clearance_mm": 0.3748914697756303,
+    "replay_max": 0.0,
+    "rate_check_mean_mm_deg": [
+      0.20569617081860034,
+      0.10702671635140704
+    ],
+    "rate_check_p90_mm_deg": [
+      0.4957156561960092,
+      0.2628783650190707
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Which physical interactions are worth learning from?
 
+The [general pushing study](general_push/README.md) tests whether short observations help select a goal-directed push on unfamiliar objects, with matched friction/loading controls and separate measured robot data.
+
 The [everyday-container pushing pilot](container_push/README.md) tests which persistent properties of loaded and empty household objects help a robot choose a push. It includes matched friction controls, held-out scans and actual probe and push replays.
 
 The newer pilots include the [swivel cart and loose-load tote](docking/README.md) and [flexible stock feeding](sheet_feed/README.md), with animated probes, execution replays and matched-material controls.

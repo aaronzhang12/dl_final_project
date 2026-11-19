@@ -1,0 +1,94 @@
+{
+  "groups": [
+    {
+      "category": "Neither reached the goal",
+      "fraction": 0.4139254385964912,
+      "example": [
+        0,
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "category": "Only the still-image choice succeeded",
+      "fraction": 0.0851608187134503,
+      "example": [
+        7,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "category": "Only the probe-informed choice succeeded",
+      "fraction": 0.17178362573099415,
+      "example": [
+        15,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "Both reached the goal",
+      "fraction": 0.3291301169590643,
+      "example": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "tracked_subgroups": {
+    "uniform": {
+      "static": [
+        22.684794357141755,
+        0.5979532163742691
+      ],
+      "endpoints": [
+        22.40982212947743,
+        0.5625
+      ],
+      "pooled": [
+        22.55258956048403,
+        0.5562865497076024
+      ],
+      "ordered": [
+        22.280124275193472,
+        0.5705409356725146
+      ],
+      "shuffled": [
+        21.709808389887325,
+        0.5942982456140351
+      ]
+    },
+    "fixed_density_gradient": {
+      "static": [
+        32.26456136870854,
+        0.3534356725146198
+      ],
+      "endpoints": [
+        24.926873568957937,
+        0.4976851851851855
+      ],
+      "pooled": [
+        25.20803442514194,
+        0.48538011695906447
+      ],
+      "ordered": [
+        24.812151364111635,
+        0.5048732943469787
+      ],
+      "shuffled": [
+        24.77743462825849,
+        0.5090155945419104
+      ]
+    }
+  },
+  "metrics": [
+    "pose_cost_mm",
+    "success_fraction"
+  ]
+}
