@@ -32,6 +32,9 @@ def run(
     lookahead=0.0,
     stop_x=None,
     capture_origin=False,
+    *,
+    tray_friction=1.0,
+    fingertip_friction=None,
 ):
     dt = 1 / rate
     kind, x, y, h, shift, friction = obj[:6]
@@ -105,7 +108,7 @@ def run(
             restitution=restitution,
         )
         p.changeDynamics(tray, -1, restitution=0.35)
-    p.changeDynamics(tray, -1, lateralFriction=1)
+    p.changeDynamics(tray, -1, lateralFriction=tray_friction)
     yaw = rng.uniform(-0.09, 0.09)
     com, _ = p.getBasePositionAndOrientation(target)
     p.resetBasePositionAndOrientation(
@@ -152,6 +155,8 @@ def run(
             ]
         )
         mover = body(p.GEOM_SPHERE, dict(radius=0.010), 0, origin, [0.85, 0.35, 0.1, 1])
+        if fingertip_friction is not None:
+            p.changeDynamics(mover, -1, lateralFriction=fingertip_friction)
     else:
         mover, origin = tray, np.array([0, 0, -0.01])
     frames = []
