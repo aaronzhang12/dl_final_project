@@ -61,6 +61,17 @@ def main():
         cmd = ["sbatch", "--parsable", "--job-name", name, "-p", partition,
                "--cpus-per-task", str(cpus), "--mem", f"{mem}G", "--time", str(minutes),
                "--output", str(ledger / (name + "-%j.log")), "--chdir", str(folder)]
+        required = {"collect": ["setup"], "smoke": ["setup"], "paper": ["collect", "smoke"],
+                    "eval-paper": ["paper"], "matched": ["eval-paper"],
+                    "probe": ["eval-paper"], "eval-probe": ["matched", "probe"]}
+        dependencies = []
+        for stage in required.get(args.stage, []):
+            prior = sorted(ledger.glob(stage + ".*.json"))
+            if not prior:
+                raise RuntimeError("Missing prerequisite: " + stage)
+            dependencies.append(json.loads(prior[-1].read_text())["job"])
+        if dependencies:
+            cmd += ["--dependency", "afterok:" + ":".join(dependencies), "--kill-on-invalid-dep=yes"]
         if partition == "gpu":
             cmd += ["--gres=gpu:1"]
         cmd += [str(wrapper), args.stage]
