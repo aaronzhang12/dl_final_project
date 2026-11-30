@@ -1,6 +1,7 @@
 """Closed-loop MPPI with the paper's horizon, candidate budget and footprint cost."""
 from collections import deque
 import hashlib
+import json
 import sys
 import time
 import numpy as np
@@ -134,6 +135,12 @@ def main(stage):
                     scene = pilot.Scene(*cloth)
                     initial_hash = hashlib.sha256(scene.initial.tobytes()).hexdigest()
                     if arm in ("triangle","shared"):
+                        calibrated = BASE/"results/fixed"/(name+".json")
+                        if calibrated.is_file():
+                            prior = json.loads(calibrated.read_text())
+                            if prior["initial_sha256"] == initial_hash:
+                                atomic_json(record,dict(prior,physical_source="fixed CPU allocation"))
+                                continue
                         score,*_ = pilot.fold(scene, .08 if arm=="triangle" else .04,
                                               .0 if arm=="triangle" else .06,arm=="shared")
                         path, frames = [],[scene.rgb()]
