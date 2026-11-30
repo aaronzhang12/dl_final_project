@@ -31,10 +31,20 @@ def save(path, obj):
     tmp.write_text(json.dumps(obj, indent=2) + "\n")
     os.replace(tmp, path)
 
+def already_completed(job):
+    accounting = output("sacct","-X","-n","-P","-j",job,
+                        "--format=JobIDRaw,State,ExitCode")
+    records = [line.split("|") for line in accounting.splitlines() if line.strip()]
+    if not records:
+        return False
+    return all(r[1].strip()=="COMPLETED" and r[2].strip()=="0:0" for r in records)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=STAGES)
     parser.add_argument("--reason", help="Required for a repair or checkpoint continuation")
+    parser.add_argument("--ack-rejection",action="store_true",help="Reconcile a known, explicit sbatch rejection")
+    parser.add_argument("--slices",type=int,default=1,help="Serial GPU allocations for a fixed epoch total")
     args = parser.parse_args()
     folder = Path(__file__).resolve().parent
     root = folder.parent
@@ -50,13 +60,26 @@ def main():
         if records:
             last = json.loads(records[-1].read_text())
             if "job" not in last:
-                raise RuntimeError("Unacknowledged intent. Reconcile the recorded name in Slurm.")
+                if not (args.ack_rejection and args.reason):
+                    raise RuntimeError("Unacknowledged intent. Reconcile the recorded name in Slurm.")
+                name=last["name"]
+                if (output("squeue","-h","-u",os.environ["USER"],"-n",name,"-o","%i")
+                    or output("sacct","-nX","-u",os.environ["USER"],"--name",name,
+                              "-S",time.strftime("%Y-%m-%d",time.localtime(last["unix_time"])),
+                              "--format=JobIDRaw")):
+                    raise RuntimeError("Matching job exists. Resume it.")
+                last["verified_rejection"]=args.reason
+                save(records[-1],last)
             if not args.reason:
                 print(last["job"])
                 return
-            if output("squeue", "-h", "-j", last["job"], "-o", "%T"):
+            if "job" in last and output("squeue", "-h","-u",os.environ["USER"],"-n",last["name"],"-o","%T"):
                 raise RuntimeError("Prior allocation is active")
-        if len(records) >= cap:
+        if args.slices < 1 or (args.slices > 1 and args.stage not in ("paper","matched","probe")):
+            raise ValueError("Only full training stages support serialized epoch slices")
+        used = sum(json.loads(p.read_text()).get("slices",1) for p in records
+                   if not json.loads(p.read_text()).get("verified_rejection"))
+        if used + args.slices > cap:
             raise RuntimeError("Stage reservation limit reached")
         name = "af-" + args.stage + "-" + str(len(records) + 1)
         path = ledger / (args.stage + ".%02d.json" % (len(records) + 1))
@@ -74,14 +97,18 @@ def main():
             prior = sorted(ledger.glob(stage + ".*.json"))
             if not prior:
                 raise RuntimeError("Missing prerequisite: " + stage)
-            dependencies.append(json.loads(prior[-1].read_text())["job"])
+            prior_id=json.loads(prior[-1].read_text())["job"]
+            if not already_completed(prior_id):
+                dependencies.append(prior_id)
         if dependencies:
             cmd += ["--dependency", "afterok:" + ":".join(dependencies), "--kill-on-invalid-dep=yes"]
         if partition == "gpu":
             cmd += ["--gres=gpu:1"]
+        if args.slices>1:
+            cmd += ["--array", f"0-{args.slices-1}%1","--export",f"ALL,AF_SLICES={args.slices}"]
         cmd += [str(wrapper), args.stage]
         record = dict(name=name, commit=sha, authorization="Aaron requested full AdaFold on Oscar",
-                      unix_time=time.time(), command=cmd, reason=args.reason)
+                      unix_time=time.time(), command=cmd, reason=args.reason, slices=args.slices)
         save(path, record)
         job = output(*cmd).split(";")[0]
         if not job.isdigit():

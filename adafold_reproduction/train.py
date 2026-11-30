@@ -126,7 +126,9 @@ def main(stage):
     epochs = {"paper":PAPER_EPOCHS,"matched":MATCH_EPOCHS,"probe":MATCH_EPOCHS,"smoke":1}[stage]
     print(dict(stage=stage, start=start, epochs=epochs, windows=len(data.windows),
                device=torch.cuda.get_device_name(), parameters=sum(p.numel() for p in model.parameters())), flush=True)
-    for epoch in range(start, epochs):
+    count = int(os.environ.get("AF_SLICES","1"))
+    end = min(epochs, start + int(np.ceil(epochs/count)))
+    for epoch in range(start, end):
         clock = time.monotonic()
         np.random.seed(1234+epoch)
         torch.manual_seed(1234+epoch)
