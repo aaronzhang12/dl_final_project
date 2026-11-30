@@ -19,5 +19,6 @@ case "$1" in
   collect) "$py" -u collect.py ;;
   smoke|paper|matched|probe) nvidia-smi; "$py" -u train.py "$1" ;;
   eval-paper|eval-probe) nvidia-smi; "$py" -u evaluate.py "$1" ;;
+  verify) nvidia-smi; "$py" -u verify.py ;;
   *) exit 2 ;;
 esac

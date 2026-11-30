@@ -13,6 +13,7 @@ STAGES = {
     "setup": ("batch", 8, 32, 90, 4),
     "collect": ("batch", 32, 96, 720, 3),
     "smoke": ("gpu", 4, 32, 30, 3),
+    "verify": ("gpu", 4, 32, 30, 3),
     "paper": ("gpu", 4, 48, 720, 8),
     "eval-paper": ("gpu", 4, 48, 720, 4),
     "matched": ("gpu", 4, 48, 720, 4),
@@ -61,7 +62,8 @@ def main():
         cmd = ["sbatch", "--parsable", "--job-name", name, "-p", partition,
                "--cpus-per-task", str(cpus), "--mem", f"{mem}G", "--time", str(minutes),
                "--output", str(ledger / (name + "-%j.log")), "--chdir", str(folder)]
-        required = {"collect": ["setup"], "smoke": ["setup"], "paper": ["collect", "smoke"],
+        required = {"collect": ["setup"], "smoke": ["setup"], "verify": ["smoke"],
+                    "paper": ["collect", "verify"],
                     "eval-paper": ["paper"], "matched": ["eval-paper"],
                     "probe": ["eval-paper"], "eval-probe": ["matched", "probe"]}
         dependencies = []
