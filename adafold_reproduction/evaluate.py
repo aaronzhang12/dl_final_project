@@ -2,6 +2,7 @@
 from collections import deque
 import hashlib
 import json
+import os
 import sys
 import time
 import numpy as np
@@ -119,9 +120,13 @@ def main(stage):
     folder.mkdir(parents=True,exist_ok=True)
     pilot.pb.connect(pilot.pb.DIRECT)
     begun = time.monotonic()
+    shard = int(os.getenv("SLURM_ARRAY_TASK_ID", "0"))
+    shards = int(os.getenv("AF_SHARDS", "1"))
     for cohort, cloths, repeats in (("fresh",TEST,20),("historical",HISTORICAL,3)):
         for rep in range(repeats):
             for i, cloth in enumerate(cloths):
+                if (rep * len(cloths) + i) % shards != shard:
+                    continue
                 swap = cloths[(i+1+rep%(len(cloths)-1))%len(cloths)]
                 seed = 73000+rep*100+i
                 arms = ["triangle","shared","paper"] if is_paper else ["matched","correct","swapped"]

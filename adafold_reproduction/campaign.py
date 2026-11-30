@@ -21,6 +21,7 @@ STAGES = {
     "matched": ("gpu", 4, 48, 720, 4),
     "probe": ("gpu", 4, 48, 720, 4),
     "eval-probe": ("gpu", 4, 48, 720, 6),
+    "report": ("batch", 1, 4, 10, 2),
 }
 
 def output(*cmd):
@@ -44,7 +45,7 @@ def main():
     parser.add_argument("stage", choices=STAGES)
     parser.add_argument("--reason", help="Required for a repair or checkpoint continuation")
     parser.add_argument("--ack-rejection",action="store_true",help="Reconcile a known, explicit sbatch rejection")
-    parser.add_argument("--slices",type=int,default=1,help="Serial GPU allocations for a fixed epoch total")
+    parser.add_argument("--slices",type=int,default=1,help="Serial epoch blocks or disjoint evaluation shards")
     args = parser.parse_args()
     folder = Path(__file__).resolve().parent
     root = folder.parent
@@ -75,8 +76,9 @@ def main():
                 return
             if "job" in last and output("squeue", "-h","-u",os.environ["USER"],"-n",last["name"],"-o","%T"):
                 raise RuntimeError("Prior allocation is active")
-        if args.slices < 1 or (args.slices > 1 and args.stage not in ("paper","matched","probe")):
-            raise ValueError("Only full training stages support serialized epoch slices")
+        evaluation = args.stage in ("eval-paper", "eval-probe")
+        if args.slices < 1 or (args.slices > 1 and not evaluation and args.stage not in ("paper","matched","probe")):
+            raise ValueError("Only full training and evaluation support slices")
         used = sum(json.loads(p.read_text()).get("slices",1) for p in records
                    if not json.loads(p.read_text()).get("verified_rejection"))
         if used + args.slices > cap:
@@ -91,7 +93,8 @@ def main():
                     "smoke": ["setup"], "verify": ["smoke"],
                     "paper": ["collect", "verify"],
                     "eval-paper": ["paper"], "matched": ["eval-paper"],
-                    "probe": ["eval-paper"], "eval-probe": ["matched", "probe"]}
+                    "probe": ["eval-paper"], "eval-probe": ["matched", "probe"],
+                    "report": ["eval-probe"]}
         dependencies = []
         for stage in required.get(args.stage, []):
             prior = sorted(ledger.glob(stage + ".*.json"))
@@ -105,7 +108,10 @@ def main():
         if partition == "gpu":
             cmd += ["--gres=gpu:1"]
         if args.slices>1:
-            cmd += ["--array", f"0-{args.slices-1}%1","--export",f"ALL,AF_SLICES={args.slices}"]
+            if evaluation:
+                cmd += ["--array", f"0-{args.slices-1}%2", "--export", f"ALL,AF_SHARDS={args.slices}"]
+            else:
+                cmd += ["--array", f"0-{args.slices-1}%1","--export",f"ALL,AF_SLICES={args.slices}"]
         cmd += [str(wrapper), args.stage]
         record = dict(name=name, commit=sha, authorization="Aaron requested full AdaFold on Oscar",
                       unix_time=time.time(), command=cmd, reason=args.reason, slices=args.slices)

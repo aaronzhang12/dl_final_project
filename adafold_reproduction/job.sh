@@ -20,6 +20,7 @@ case "$1" in
   smoke|paper|matched|probe) nvidia-smi; "$py" -u train.py "$1" ;;
   eval-paper|eval-probe) nvidia-smi; "$py" -u evaluate.py "$1" ;;
   verify) nvidia-smi; "$py" -u verify.py ;;
+  report) "$py" -u report.py ;;
   rate|fixed) "$py" -u scope_checks.py "$1" ;;
   *) exit 2 ;;
 esac
