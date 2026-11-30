@@ -1,0 +1,14 @@
+{
+  "cohort": "historical",
+  "cloth": [
+    100,
+    20
+  ],
+  "rep": 0,
+  "seed": 73006,
+  "arm": "shared",
+  "probe_owner": null,
+  "iou": 0.6425531914893617,
+  "initial_sha256": "2eb7a5a9a0de45e8baa940fd8e50444be9ce9e5d51b64b675ee6169663fe1ecf",
+  "path": []
+}
