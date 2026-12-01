@@ -8,6 +8,7 @@ from learn import OUT, SOURCE, Trials, Policy, atomic_json
 
 def matched_scorer(data,rows):
     ids=torch.tensor([SOURCE.index(tuple(r['cloth'])) for r in rows])
+    actual_x=torch.tensor([r["start"] for r in rows],dtype=torch.float32)
     act=torch.tensor([r['first']*3+r['last'] for r in rows])
     reward=torch.tensor([r['iou'] for r in rows],dtype=torch.float32)
     torch.manual_seed(2470)
@@ -15,8 +16,8 @@ def matched_scorer(data,rows):
     opt=torch.optim.Adam(model.parameters(),lr=.002)
     begin=time.perf_counter()
     for _ in range(160):
-        scores=model.initial(model.encode(data.v[:len(SOURCE)]),data.x[:len(SOURCE)])
-        loss=F.mse_loss(scores[ids,act],reward)
+        scores=model.initial(model.encode(data.v[:len(SOURCE)])[ids],actual_x)
+        loss=F.mse_loss(scores[torch.arange(len(rows)),act],reward)
         opt.zero_grad();loss.backward();opt.step()
     elapsed=time.perf_counter()-begin
     return dict(rows=data.evaluate(model.eval()),fit_seconds=elapsed,
@@ -46,6 +47,9 @@ def main():
         table.append(f'| {n} | {fit["unique_queries"]} | {mean(p["online"]["curve"][str(n)]):.4f} | {mean(fit["rows"]):.4f} |')
     table+=['','The actor learned from freshly executed terminal rewards. The paired scorer was trained on the exact same observations and rewards. Only one on-policy training seed was run. The scorer commits at the opening and the actor can read the apex observation. The online comparison bundles a learning-rule difference with a feedback difference. The offline Q ablation isolates the apex observation.',
              '',f'Collecting the branch table took {p["bank"]["wall_seconds"]/60:.1f} wall-clock minutes for both source and validation with 32 CPU cores reserved. The 128 online folds and policy updates took {p["online"]["wall_seconds"]/60:.1f} minutes with 16 CPU cores reserved. Decision times in the JSON start from cached DINOv2 features and precomputed geometry descriptors. A full deployment comparison also needs sensing, probe/reset time and comparable hardware.']
+    replay=json.loads((OUT/"validation-replay.json").read_text())["rows"]
+    errors=[abs(r["live_iou"]-r["bank_iou"]) for r in replay]
+    table+=["",f"Replaying all 36 validation paths on the online training node gave mean absolute IoU difference {statistics.mean(errors):.4f} (maximum {max(errors):.4f}). All policy comparisons above use the original common validation bank. The first learning allocation stopped before its first optimizer update when a source replay differed. It consumed 16 attempted source folds; they are outside the 128-update-data budget and count toward total experiment cost."]
     (OUT/'REVIEW.md').write_text('\n'.join(table)+'\n')
     print('\n'.join(table),flush=True)
 
