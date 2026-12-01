@@ -2,7 +2,8 @@
 # Transport committed Git objects to an isolated bare mirror on the user's Oscar account.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
-branch=aaron/adafold-probe-reproduction
+branch=${1:-aaron/adafold-probe-reproduction}
+case "$branch" in aaron/adafold-probe-reproduction|aaron/adafold-feedback-budget) ;; *) exit 2 ;; esac
 base=76f7165f87a8cd468eafb428cdb503e4c9cca309
 sha=$(git rev-parse "$branch")
 tmp=$(mktemp -d)

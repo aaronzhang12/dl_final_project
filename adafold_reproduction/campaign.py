@@ -23,6 +23,8 @@ STAGES = {
     "eval-probe": ("gpu", 4, 48, 720, 6),
     "report": ("batch", 1, 4, 10, 2),
     "publish": ("batch", 1, 4, 10, 2),
+    "fb-bank": ("batch", 32, 40, 60, 2),
+    "fb-compare": ("batch", 16, 40, 90, 2),
 }
 
 def output(*cmd):
@@ -95,7 +97,7 @@ def main():
                     "paper": ["collect", "verify"],
                     "eval-paper": ["paper"], "matched": ["eval-paper"],
                     "probe": ["eval-paper"], "eval-probe": ["matched", "probe"],
-                    "report": ["eval-probe"], "publish": ["report"]}
+                    "report": ["eval-probe"], "publish": ["report"], "fb-bank": ["collect"], "fb-compare": ["fb-bank"]}
         dependencies = []
         for stage in required.get(args.stage, []):
             prior = sorted(ledger.glob(stage + ".*.json"))
@@ -114,7 +116,7 @@ def main():
             else:
                 cmd += ["--array", f"0-{args.slices-1}%1","--export",f"ALL,AF_SLICES={args.slices}"]
         cmd += [str(wrapper), args.stage]
-        record = dict(name=name, commit=sha, authorization="Aaron requested full AdaFold on Oscar",
+        record = dict(name=name, commit=sha, authorization=("Aaron requested additional controller and RL comparisons" if args.stage.startswith("fb-") else "Aaron requested full AdaFold on Oscar"),
                       unix_time=time.time(), command=cmd, reason=args.reason, slices=args.slices)
         save(path, record)
         job = output(*cmd).split(";")[0]
