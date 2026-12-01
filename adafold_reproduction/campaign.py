@@ -22,6 +22,7 @@ STAGES = {
     "probe": ("gpu", 4, 48, 720, 4),
     "eval-probe": ("gpu", 4, 48, 720, 6),
     "report": ("batch", 1, 4, 10, 2),
+    "publish": ("batch", 1, 4, 10, 2),
 }
 
 def output(*cmd):
@@ -94,7 +95,7 @@ def main():
                     "paper": ["collect", "verify"],
                     "eval-paper": ["paper"], "matched": ["eval-paper"],
                     "probe": ["eval-paper"], "eval-probe": ["matched", "probe"],
-                    "report": ["eval-probe"]}
+                    "report": ["eval-probe"], "publish": ["report"]}
         dependencies = []
         for stage in required.get(args.stage, []):
             prior = sorted(ledger.glob(stage + ".*.json"))

@@ -21,6 +21,7 @@ case "$1" in
   eval-paper|eval-probe) nvidia-smi; "$py" -u evaluate.py "$1" ;;
   verify) nvidia-smi; "$py" -u verify.py ;;
   report) "$py" -u report.py ;;
+  publish) bash publish.sh "$py" ;;
   rate|fixed) "$py" -u scope_checks.py "$1" ;;
   *) exit 2 ;;
 esac
