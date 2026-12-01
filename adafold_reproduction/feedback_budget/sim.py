@@ -1,6 +1,5 @@
 """Physically execute two-part, endpoint-preserving folds for the development pilot."""
 from concurrent.futures import ProcessPoolExecutor
-from functools import partial
 import hashlib
 import multiprocessing as mp
 import os
@@ -36,6 +35,8 @@ def physical(pair, first, last, render=False):
         scene.go(scene.position+.012*direction/np.linalg.norm(direction)+[0,0,.018])
         start=scene.position.copy()
         obs0=observe(scene)
+        if callable(first):
+            first=first(obs0)
         apex=(start+place)/2
         height,inward=APEX[first]
         apex[0]+=inward
@@ -43,6 +44,8 @@ def physical(pair, first, last, render=False):
         pilot.follow(scene,[start,apex])
         obs1=observe(scene)
         frames=[scene.rgb()] if render else []
+        if callable(last):
+            last=last(obs0,obs1,first)
         if BEND[last]==0:
             pilot.follow(scene,[apex,place])
         else:
