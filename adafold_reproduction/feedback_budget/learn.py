@@ -45,11 +45,15 @@ class Policy(nn.Module):
         return self.last(torch.cat((z,x*20,observed,onehot(a)),dim=1))
 
 class Trials:
-    def __init__(self):
+    def __init__(self,evaluation_materials=None,extra_files=()):
+        self.evaluation_materials=VALID if evaluation_materials is None else evaluation_materials
         rows=[json.loads(p.read_text()) for p in sorted((OUT/"bank").glob("*.json"))]
         self.index={(tuple(r["cloth"]),r["first"],r["last"]):r for r in rows}
         assert len(rows)==len(self.index)==180
-        self.pairs=[*SOURCE,*VALID]
+        extra=[json.loads(p.read_text()) for p in extra_files]
+        self.index.update({(tuple(r["cloth"]),r["first"],r["last"]):r for r in extra})
+        assert len(self.index)==len(rows)+len(extra)
+        self.pairs=[*SOURCE,*self.evaluation_materials]
         features=torch.load(DATA/"dino-vits14.pt",weights_only=True,map_location="cpu")
         self.v=F.layer_norm(features[[MATERIALS.index(p) for p in self.pairs]],(384,))
         self.x=floats([self.index[p,0,0]["start"] for p in self.pairs])
@@ -60,7 +64,7 @@ class Trials:
     @torch.no_grad()
     def evaluate(self,model):
         rows=[]
-        for k,p in enumerate(VALID,len(SOURCE)):
+        for k,p in enumerate(self.evaluation_materials,len(SOURCE)):
             t=time.perf_counter()
             z=model.encode(self.v[k:k+1]);x=self.x[k:k+1]
             v=model.initial(z,x)[0]

@@ -22,6 +22,7 @@ case "$1" in
   verify) nvidia-smi; "$py" -u verify.py ;;
   report) "$py" -u report.py ;;
   fb-bank) PYTHONPATH="$PWD:$PYTHONPATH" "$py" -u feedback_budget/sim.py ;;
+  fb-reference|fb-join) PYTHONPATH="$PWD:$PYTHONPATH" "$py" -u feedback_budget/reference.py "$1" ;;
   fb-summary) PYTHONPATH="$PWD:$PYTHONPATH" "$py" -u feedback_budget/summary.py ;;
   fb-compare) PYTHONPATH="$PWD:$PYTHONPATH" "$py" -u feedback_budget/learn.py ;;
   publish) bash publish.sh "$py" ;;
