@@ -1,0 +1,53 @@
+"""Compare controllers on identical on-policy training folds and summarize development results."""
+import json
+import statistics
+import time
+import torch
+import torch.nn.functional as F
+from learn import OUT, SOURCE, Trials, Policy, atomic_json
+
+def matched_scorer(data,rows):
+    ids=torch.tensor([SOURCE.index(tuple(r['cloth'])) for r in rows])
+    act=torch.tensor([r['first']*3+r['last'] for r in rows])
+    reward=torch.tensor([r['iou'] for r in rows],dtype=torch.float32)
+    torch.manual_seed(2470)
+    model=Policy('scorer')
+    opt=torch.optim.Adam(model.parameters(),lr=.002)
+    begin=time.perf_counter()
+    for _ in range(160):
+        scores=model.initial(model.encode(data.v[:len(SOURCE)]),data.x[:len(SOURCE)])
+        loss=F.mse_loss(scores[ids,act],reward)
+        opt.zero_grad();loss.backward();opt.step()
+    elapsed=time.perf_counter()-begin
+    return dict(rows=data.evaluate(model.eval()),fit_seconds=elapsed,
+                unique_queries=len({(tuple(r['cloth']),r['first'],r['last']) for r in rows}))
+
+def mean(rows):
+    return statistics.mean(r['iou'] for r in rows)
+
+def main():
+    torch.set_num_threads(1)
+    data=Trials()
+    p=json.loads((OUT/'pilot.json').read_text())
+    source_rows=json.loads((OUT/'online-rollouts.json').read_text())
+    assert len(source_rows)==128 and set(tuple(r['cloth']) for r in source_rows)==set(SOURCE)
+    extra={k:matched_scorer(data,source_rows[:k]) for k in (32,64,128)}
+    atomic_json(OUT/'matched-scorer.json',extra)
+    table=['# Four-cloth development pilot','',
+           'The scores are settled fold IoU on four validation materials in a deterministic simulator. Each selectable motion was physically executed. The offline learners share all 144 source folds. Reported offline means also average three training seeds.','',
+           '| Controller | Mean IoU |','|---|---:|']
+    for name,rows in p['fixed'].items():
+        table.append(f'| {name} | {mean(rows):.4f} |')
+    for name,fits in p['offline'].items():
+        table.append(f'| {name} | {statistics.mean(mean(s["rows"]) for s in fits):.4f} |')
+    table+=['','| Source folds | Unique cloth/action combinations | Online actor | Scorer on the same folds |',
+               '|---:|---:|---:|---:|']
+    for n,fit in extra.items():
+        table.append(f'| {n} | {fit["unique_queries"]} | {mean(p["online"]["curve"][str(n)]):.4f} | {mean(fit["rows"]):.4f} |')
+    table+=['','The actor learned from freshly executed terminal rewards. The paired scorer was trained on the exact same observations and rewards. Only one on-policy training seed was run. The scorer commits at the opening and the actor can read the apex observation. The online comparison bundles a learning-rule difference with a feedback difference. The offline Q ablation isolates the apex observation.',
+             '',f'Collecting the branch table took {p["bank"]["wall_seconds"]/60:.1f} wall-clock minutes for both source and validation with 32 CPU cores reserved. The 128 online folds and policy updates took {p["online"]["wall_seconds"]/60:.1f} minutes with 16 CPU cores reserved. Decision times in the JSON start from cached DINOv2 features and precomputed geometry descriptors. A full deployment comparison also needs sensing, probe/reset time and comparable hardware.']
+    (OUT/'REVIEW.md').write_text('\n'.join(table)+'\n')
+    print('\n'.join(table),flush=True)
+
+if __name__=='__main__':
+    main()

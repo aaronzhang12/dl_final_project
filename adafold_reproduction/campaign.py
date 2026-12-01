@@ -25,6 +25,7 @@ STAGES = {
     "publish": ("batch", 1, 4, 10, 2),
     "fb-bank": ("batch", 32, 40, 60, 2),
     "fb-compare": ("batch", 16, 40, 90, 2),
+    "fb-summary": ("batch", 2, 8, 10, 2),
 }
 
 def output(*cmd):
@@ -97,7 +98,7 @@ def main():
                     "paper": ["collect", "verify"],
                     "eval-paper": ["paper"], "matched": ["eval-paper"],
                     "probe": ["eval-paper"], "eval-probe": ["matched", "probe"],
-                    "report": ["eval-probe"], "publish": ["report"], "fb-bank": ["collect"], "fb-compare": ["fb-bank"]}
+                    "report": ["eval-probe"], "publish": ["report"], "fb-bank": ["collect"], "fb-compare": ["fb-bank"], "fb-summary": ["fb-compare"]}
         dependencies = []
         for stage in required.get(args.stage, []):
             prior = sorted(ledger.glob(stage + ".*.json"))
