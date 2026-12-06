@@ -1,0 +1,5 @@
+{
+  "pilot": "rail-video-and-stiffness",
+  "recording": {"record_every": 50, "image_size": 128},
+  "test_bends": [0.06, 0.30, 0.70]
+}

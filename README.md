@@ -8,6 +8,8 @@ in [cloth_transfer/](cloth_transfer/README.md); the specification stays at the r
 
 ## Start here
 
+For Jaron's rail-draping experiments on this branch, see the [rail report and results](cloth_transfer/RAIL-REPORT.MD).
+
 **Current step:** [non-folding probe smoke tests](cloth_transfer/docs/PROBE_SMOKE.md)
 in SoftGym only. We are validating lift-release and lateral pull-release before
 folding control, model training, or larger pilot collection.
