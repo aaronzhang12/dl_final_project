@@ -19,3 +19,5 @@ After release and settling, measure whether the cloth stays on the rail and how 
 Produce one stable drape on A. Replay its commands on B with only bending stiffness changed. If B misses the demonstrated overhang, try an adjusted release point. Repeat promising comparisons on fresh starts to see whether the improvement exceeds run-to-run variation. This pilot tells us whether material-dependent action choices are worth learning before we select a model.
 
 The [first three simulated drapes](cloth_transfer/experiments/rail-copy-motion/README.md) record the reference, its exact replay, and one manually adjusted release.
+
+The [matched-start check](cloth_transfer/experiments/rail-start-positions/README.md) repeats that comparison nearer to and farther from the rail. The [two-goal experiment](cloth_transfer/experiments/rail-two-goals/README.md) compares a short overhang with a near-even drape. The [first learned policy](cloth_transfer/experiments/rail-video-and-stiffness/README.md) uses those two demonstrations to compare copying, video alone, and video with bending coefficients on held-out target materials.

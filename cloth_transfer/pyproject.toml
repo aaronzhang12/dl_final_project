@@ -9,6 +9,9 @@ description = "Probe-conditioned cloth folding research"
 requires-python = ">=3.9"
 dependencies = []
 
+[project.optional-dependencies]
+rail-learning = ["numpy", "pillow>=9.1", "scikit-learn>=1.1", "joblib"]
+
 [project.scripts]
 cloth-transfer = "cloth_transfer.cli:main"
 
