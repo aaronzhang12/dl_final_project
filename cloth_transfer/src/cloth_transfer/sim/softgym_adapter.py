@@ -26,6 +26,8 @@ class DemoClothEnv(ClothFoldEnv):
         config["flip_mesh"] = 1
         if "camera_position" in self.settings:
             config["camera_params"][config["camera_name"]]["pos"] = list(self.settings["camera_position"])
+        if "camera_angle" in self.settings:
+            config["camera_params"][config["camera_name"]]["angle"] = list(self.settings["camera_angle"])
         return config
 
     def generate_env_variation(self, num_variations=1, **kwargs):
@@ -49,6 +51,12 @@ class DemoClothEnv(ClothFoldEnv):
 
     def picker_positions(self):
         return pyflex.get_shape_states().reshape(-1, 14)[:2, :3]
+
+    def add_rail(self):
+        quarter_turn = np.sqrt(0.5)
+        pyflex.add_capsule([self.settings["rail_radius"], self.settings["rail_half_length"]],
+                           self.settings["rail_center"], [0, quarter_turn, 0, quarter_turn])
+        pyflex.set_shape_states(pyflex.get_shape_states())
 
     def prepare_corner_grasps(self):
         dimx, dimy = self.settings["cloth_size"]

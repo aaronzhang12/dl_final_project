@@ -3,6 +3,19 @@
 import math
 
 
+def validate_drape_config(config):
+    for key in ("rail_center", "camera_angle"):
+        values = config.get(key, [])
+        if len(values) != 3 or not all(math.isfinite(value) for value in values):
+            raise ValueError(key + " requires three finite coordinates.")
+    for key in ("rail_radius", "rail_half_length", "release_height"):
+        value = config.get(key, 0)
+        if not math.isfinite(value) or value <= 0:
+            raise ValueError(key + " must be positive and finite.")
+    if not math.isfinite(config.get("release_offset_x", math.nan)):
+        raise ValueError("release_offset_x must be finite.")
+
+
 def validate_config(config):
     if config.get("schema_version") != 1:
         raise ValueError("Expected demo schema_version 1.")

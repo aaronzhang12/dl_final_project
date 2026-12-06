@@ -15,8 +15,9 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "src"))
 
 from cloth_transfer.analysis.viewers import write_replay
+from cloth_transfer.control.hanging import hanging_pickup
 from cloth_transfer.control.trajectory import sample_trajectory
-from cloth_transfer.sim.demo_config import validate_config
+from cloth_transfer.sim.demo_config import validate_config, validate_drape_config
 
 
 def verify_source():
@@ -39,8 +40,8 @@ def verify_source():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=PROJECT / "configs" / "sim_demo.json")
-    parser.add_argument("--mode", choices=("settle", "lift", "fold"), default="lift")
+    parser.add_argument("--config", type=Path)
+    parser.add_argument("--mode", choices=("settle", "lift", "fold", "hang", "drape"), default="lift")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--window", action="store_true", help="Native viewer; requires a working Linux display")
     args = parser.parse_args()
@@ -48,7 +49,11 @@ def main():
         parser.error("Requires Linux x86_64/NVIDIA. Use cloth-transfer preview on this machine.")
     if args.window and not os.environ.get("DISPLAY"):
         parser.error("--window requires DISPLAY; omit it for headless PNG/browser replay.")
-    settings = validate_config(json.loads(args.config.read_text()))
+    default_config = "rail_drape.json" if args.mode == "drape" else "sim_demo.json"
+    config_path = args.config or PROJECT / "configs" / default_config
+    settings = validate_config(json.loads(config_path.read_text()))
+    if args.mode == "drape":
+        validate_drape_config(settings)
     lock = verify_source()
     import numpy as np
     from PIL import Image
@@ -94,6 +99,8 @@ def main():
         np.savez_compressed(str(output / "initial_state.npz"), **{
             key: value for key, value in second_state.items() if isinstance(value, np.ndarray)})
         starts, ends = environment.prepare_corner_grasps()
+        if args.mode == "drape":
+            environment.add_rail()
 
         def capture(phase):
             render_started = time.perf_counter()
@@ -118,10 +125,22 @@ def main():
         if args.mode != "settle":
             execute(starts, True, "grasp")
             expected = [0, settings["cloth_size"][0] * (settings["cloth_size"][1] - 1)]
-            record["grasped_particles"] = list(environment.action_tool.picked_particles)
+            record["grasped_particles"] = [int(p) if p is not None else None
+                                           for p in environment.action_tool.picked_particles]
             if record["grasped_particles"] != expected:
                 raise RuntimeError("Expected corner grasps were not acquired.")
+        if args.mode in ("hang", "drape"):
+            for phase, targets in hanging_pickup(environment.picker_positions().tolist(), ends.tolist()):
+                execute(targets, True, phase)
+            if list(environment.action_tool.picked_particles) != expected:
+                raise RuntimeError("Lost a corner during the hanging pickup.")
+        if args.mode in ("lift", "fold", "drape"):
             motion = dict(settings["trajectory"])
+            if args.mode == "drape":
+                starts = environment.picker_positions().copy()
+                ends = starts.copy()
+                ends[:, 0] = settings["rail_center"][0] + settings["release_offset_x"]
+                ends[:, 1] = settings["release_height"]
             if args.mode == "lift":
                 ends = starts.copy()
                 ends[:, 1] += settings["lift_height"]
@@ -137,14 +156,29 @@ def main():
                 targets = environment.picker_positions().copy()
                 targets[:, 1] += 0.005
                 execute(targets, False, "retract")
-        for settle_step in range(settings["settle_steps"]):
-            execute(environment.picker_positions(), False, "settle")
+        if args.mode != "hang":
+            for settle_step in range(settings["settle_steps"]):
+                execute(environment.picker_positions(), False, "settle")
         if step_count % settings["record_every"]:
             capture("final")
-        metrics = environment.quality_components(initial)
+        if args.mode == "hang":
+            metrics = {"lowest_particle_height": float(environment.particles()[:, 1].min())}
+        elif args.mode == "drape":
+            particles = environment.particles()
+            if not np.isfinite(particles).all():
+                raise RuntimeError("Non-finite cloth geometry after draping.")
+            metrics = {
+                "lowest_particle_height": float(particles[:, 1].min()),
+                "highest_particle_height": float(particles[:, 1].max()),
+                "far_side_particle_fraction": float(np.mean(particles[:, 0] > settings["rail_center"][0])),
+            }
+        else:
+            metrics = environment.quality_components(initial)
         if not all(np.isfinite(value) for value in metrics.values()):
             raise RuntimeError("Non-finite geometry metrics.")
         record["metrics"] = metrics
+        if args.mode == "hang" and metrics["lowest_particle_height"] <= 0.015:
+            raise RuntimeError("Cloth did not clear the floor after the hanging pickup.")
         np.savez_compressed(str(output / "geometry.npz"), initial=initial, final=environment.particles(),
                             moving_indices=environment.fold_group_a, stationary_indices=environment.fold_group_b)
         record.update(status="completed", valid=True)

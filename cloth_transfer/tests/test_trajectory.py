@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from cloth_transfer.control.trajectory import sample_trajectory, timing_fraction
-from cloth_transfer.sim.demo_config import validate_config
+from cloth_transfer.sim.demo_config import validate_config, validate_drape_config
 
 
 class TrajectoryTests(unittest.TestCase):
@@ -25,6 +25,15 @@ class TrajectoryTests(unittest.TestCase):
         for previous, current in zip(path, path[1:]):
             self.assertLess(max(abs(current[picker][axis] - previous[picker][axis])
                                 for picker in range(2) for axis in range(3)), 0.01)
+
+    def test_drape_config_checks_rail_geometry_before_simulation(self):
+        path = Path(__file__).resolve().parents[1] / "configs/rail_drape.json"
+        settings = json.loads(path.read_text())
+        validate_drape_config(settings)
+        for change in ({"rail_center": [0.2, 0.2]}, {"rail_radius": -0.01},
+                       {"release_offset_x": math.nan}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                validate_drape_config(dict(settings, **change))
 
     def test_timing_is_monotone_and_preserves_endpoints(self):
         for bias in (-4, -1, 0, 1, 4):
