@@ -19,6 +19,8 @@ def validate_drape_config(config):
 def validate_config(config):
     if config.get("schema_version") != 1:
         raise ValueError("Expected demo schema_version 1.")
+    if not math.isfinite(config.get("start_offset_x", 0.0)):
+        raise ValueError("The starting cloth offset must be finite.")
     if "camera_position" in config:
         position = config["camera_position"]
         if len(position) != 3 or not all(math.isfinite(value) for value in position) or position[1] <= 0:

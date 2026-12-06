@@ -44,6 +44,11 @@ class DemoClothEnv(ClothFoldEnv):
 
     def reset_canonical(self):
         self.reset(config_id=0)
+        offset_x = self.settings.get("start_offset_x", 0.0)
+        if offset_x:
+            positions = pyflex.get_positions().reshape(-1, 4)
+            positions[:, 0] += offset_x
+            pyflex.set_positions(positions.flatten())
         return self.particles().copy()
 
     def particles(self):
