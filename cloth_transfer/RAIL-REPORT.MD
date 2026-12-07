@@ -43,3 +43,13 @@ This was a small test with familiar demonstration clips, two new target stiffnes
 Copying a demonstration is one simple strategy. Another is to use the training runs to find one good release for the short goal and one for the near-even goal. We tested those two defaults against the saved model on three new cloth stiffnesses. Across 18 tasks, the defaults missed by 8.12 percentage points on average. The model missed by 3.96. It came closer nine times, tied eight times, and did worse once. Knowing the stiffness helped the robot choose a release for these familiar goals on new cloths. [Fixed-release comparison and replays](experiments/rail-fixed-vs-model/README.md)
 
 On the 0.70 cloth at the farthest starting position, the fixed release came closer for the short goal. For the near-even goal at that same start, the fixed release overshot and the model came within 0.2 percentage points. The experiment reports link to full replays in the local run folders.
+
+## Do two videos of the target cloth help?
+
+The first experiments established why release distance was worth learning. Changing it by hand improved some drapes. Giving a small model the known bending stiffness helped it decide when to make that change. We then asked what a robot could do when it had to work out how to release the cloth from observations alone.
+
+We repeated Aaron's folding comparison on the rail. Both models saw a still image of the target cloth hanging from the grippers, received a goal of 27% or 54% overhang, and scored the same six releases. One model also saw videos of that target cloth being lifted and pulled. Both learned from measured drapes. Neither received the stiffness values. We trained on firm cloth and cloth that was soft in both stretch and bend. We validated on one cloth that was soft only in stretch and another that was soft only in bend.
+
+The fixed release for each goal missed by 10.51 percentage points on average. The still-image model missed by 2.29 points with either training seed. Adding the two clips increased the miss to 3.94 and 3.54 points. The only choices that changed were for the short overhang on the bend-soft cloth. All chosen releases kept the cloth on the rail.
+
+On these two validation cloths, choosing a release from the hanging still beat using one fixed release per goal. The two extra probe interactions did not improve the choice when we averaged their frame features. We used the same validation cloths to select checkpoints, so an independent material test is still open. The earlier stiffness pilot used different cloths and release options and answers a separate question. [Experiment, material settings, and code](experiments/rail-target-probes/README.md) · [Every model choice](experiments/rail-target-probes/results.json)
