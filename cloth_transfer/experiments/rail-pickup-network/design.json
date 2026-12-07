@@ -1,0 +1,13 @@
+{
+  "data": "rail-pickup-video-data",
+  "frames": 10,
+  "crop": 96,
+  "seeds": [0, 1, 2, 3, 4],
+  "epochs": 150,
+  "batch": 64,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "pixel_noise": 0.02,
+  "pca_components": 8,
+  "miss_penalty": 1.0
+}

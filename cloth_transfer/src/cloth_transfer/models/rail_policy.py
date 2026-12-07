@@ -10,10 +10,11 @@ from sklearn.preprocessing import StandardScaler
 
 
 def video_features(folder):
-    frames = json.loads((folder / "manifest.json").read_text())["frames"]
+    manifest = json.loads((folder / "manifest.json").read_text())
+    frames = manifest["frames"]
     images = []
     selected = [frames[0]]
-    for phase in ("hold", "drape"):
+    for phase in ("hold", manifest["mode"]):
         selected.append(next(frame for frame in reversed(frames) if frame["phase"] == phase))
     selected.append(frames[-1])
     for frame in selected:

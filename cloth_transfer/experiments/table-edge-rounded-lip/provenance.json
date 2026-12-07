@@ -1,0 +1,9 @@
+{
+  "experiment_id": "20261207T013532505304Z-nikolas-table-edge-rounded-lip-cc22223c",
+  "owner": "nikolas",
+  "created_at": "2026-12-07T01:35:32.505304+00:00",
+  "creation_commit": "15ef6f9ac02c094cbce23aa3d0cf2d87ec2df471",
+  "config_source": "experiments/table-edge-slow-carry/config.yaml",
+  "output_directory": "runs/20261207T013532505304Z-nikolas-table-edge-rounded-lip-cc22223c",
+  "status": "completed_feasibility_pilot"
+}

@@ -16,6 +16,34 @@ def validate_drape_config(config):
         raise ValueError("release_offset_x must be finite.")
 
 
+def table_edge(config):
+    """Return the x position of the table's near edge and the height of its top."""
+    center, half = config["table_center"], config["table_half_extents"]
+    return center[0] - half[0], center[1] + half[1]
+
+
+def validate_table_config(config):
+    for key in ("table_center", "table_half_extents", "camera_angle"):
+        values = config.get(key, [])
+        if len(values) != 3 or not all(math.isfinite(value) for value in values):
+            raise ValueError(key + " requires three finite coordinates.")
+    if any(value <= 0 for value in config["table_half_extents"]):
+        raise ValueError("table_half_extents must be positive.")
+    if not math.isfinite(config.get("release_offset_x", math.nan)):
+        raise ValueError("release_offset_x must be finite.")
+    radius = config.get("table_edge_radius", 0.0)
+    if not math.isfinite(radius) or not 0 <= radius <= min(config["table_half_extents"][:2]):
+        raise ValueError("table_edge_radius must be between zero and the table's half extents.")
+    edge, top = table_edge(config)
+    if abs(config["table_center"][1] - config["table_half_extents"][1]) > 1e-9:
+        raise ValueError("The table must stand on the ground.")
+    if not math.isfinite(config.get("release_height", math.nan)) or config["release_height"] < top + 0.02:
+        raise ValueError("release_height must clear the table top by the picker radius.")
+    reach = (config["cloth_size"][0] - 1) * 0.00625 / 2 + abs(config.get("start_offset_x", 0.0))
+    if edge <= reach + 0.02:
+        raise ValueError("The table edge must sit beyond the flat cloth.")
+
+
 def validate_config(config):
     if config.get("schema_version") != 1:
         raise ValueError("Expected demo schema_version 1.")

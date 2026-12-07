@@ -98,7 +98,7 @@ def main():
     record = json.loads((experiment / "provenance.json").read_text())
     output = experiment.parents[1] / record["output_directory"]
     plan = json.loads((experiment / "design.json").read_text())
-    runs = RailRuns(output)
+    runs = RailRuns(output, plan.get("mode", "drape"))
     decisions_path = output / "test_choices.json"
     if args.stage == "train":
         if decisions_path.exists() or any(bend in plan["test_bends"] for bend, _, _ in runs.paths):

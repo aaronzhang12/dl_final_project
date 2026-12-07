@@ -63,6 +63,22 @@ class DemoClothEnv(ClothFoldEnv):
                            self.settings["rail_center"], [0, quarter_turn, 0, quarter_turn])
         pyflex.set_shape_states(pyflex.get_shape_states())
 
+    def add_table(self):
+        # Axis-aligned box; like the rail, added after the pickers so they stay the first shapes.
+        center, half = list(self.settings["table_center"]), list(self.settings["table_half_extents"])
+        radius = self.settings.get("table_edge_radius", 0.0)
+        if radius:
+            # Set the box back and put a rail-like capsule along its near top edge, flush
+            # with the top, so the cloth meets a rounded lip instead of a sharp corner.
+            lip = [center[0] - half[0] + radius, center[1] + half[1] - radius, center[2]]
+            center[0] += radius / 2
+            half[0] -= radius / 2
+        pyflex.add_box(half, center, [0, 0, 0, 1])
+        if radius:
+            quarter_turn = np.sqrt(0.5)
+            pyflex.add_capsule([radius, half[2]], lip, [0, quarter_turn, 0, quarter_turn])
+        pyflex.set_shape_states(pyflex.get_shape_states())
+
     def prepare_corner_grasps(self):
         dimx, dimy = self.settings["cloth_size"]
         starts = self.particles()[[0, dimx * (dimy - 1)]].copy()

@@ -1,0 +1,8 @@
+{
+  "mode": "edge",
+  "starts": [0.0],
+  "recording": {"record_every": 5, "image_size": 480},
+  "groups": [
+    {"bends": [1.0, 0.03], "releases": [0.14, 0.175, 0.21, 0.245, 0.28]}
+  ]
+}

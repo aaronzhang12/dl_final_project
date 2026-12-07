@@ -24,11 +24,12 @@ def main():
     pilot_output = project / pilot_record["output_directory"]
     output = project / record["output_directory"]
     output.mkdir(parents=True, exist_ok=True)
-    pilot_runs = RailRuns(pilot_output)
+    mode = plan.get("mode", "drape")
+    pilot_runs = RailRuns(pilot_output, mode)
     frozen = output / "test_choices.json"
 
     if args.stage == "freeze":
-        if frozen.exists() or any(output.glob("wsl-drape-*")):
+        if frozen.exists() or any(output.glob("*/manifest.json")):
             raise ValueError("Freeze choices once, before collecting test outcomes")
         previous_bends = set(plan["training_bends"] + plan["test_bends"] + [plan["validation_bend"]])
         if previous_bends.intersection(design["test_bends"]):
@@ -44,7 +45,7 @@ def main():
         save_json(frozen, decisions)
         print("Fixed releases by source goal:", fixed)
     else:
-        results = score(json.loads(frozen.read_text()), RailRuns(output), references=pilot_runs)
+        results = score(json.loads(frozen.read_text()), RailRuns(output, mode), references=pilot_runs)
         save_json(output / "test_scores.json", results)
         print(json.dumps(results["summary"], indent=2))
 

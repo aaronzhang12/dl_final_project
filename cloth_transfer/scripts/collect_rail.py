@@ -23,14 +23,14 @@ def conditions(plan, choices_path):
             for key in itertools.product(group["bends"], plan["starts"], group["releases"])]
 
 
-def run_condition(launcher, project, output, environment, name):
-    command = [str(launcher), "drape", "--config", "/output/" + name]
+def run_condition(launcher, project, output, environment, name, mode):
+    command = [str(launcher), mode, "--config", "/output/" + name]
     for attempt in range(3):
-        previous = set(output.glob("wsl-drape-*/manifest.json"))
+        previous = set(output.glob("*/manifest.json"))
         result = subprocess.run(command, cwd=project, env=environment)
         if result.returncode == 0:
             return
-        created = set(output.glob("wsl-drape-*/manifest.json")) - previous
+        created = set(output.glob("*/manifest.json")) - previous
         if len(created) == 1 and attempt < 2:
             failed = read_json(created.pop())
             if failed.get("step_count") == 0 and "Canonical reset check failed" in failed.get("failure_reason", ""):
@@ -51,10 +51,13 @@ def main():
     base = read_json(experiment / "config.yaml")
     plan = read_json(experiment / "design.json")
     base.update(plan["recording"])
+    # A follow-up comparison names its pilot and inherits that pilot's task.
+    task_plan = read_json(project / "experiments" / plan["pilot"] / "design.json") if "pilot" in plan else plan
+    mode = task_plan.get("mode", "drape")
     completed = set()
-    for path in output.glob("wsl-drape-*/manifest.json"):
+    for path in output.glob("*/manifest.json"):
         manifest = read_json(path)
-        if manifest.get("valid") and manifest.get("status") == "completed":
+        if manifest.get("mode") == mode and manifest.get("valid") and manifest.get("status") == "completed":
             settings = manifest["settings"]
             if all(settings[key] == value for key, value in base.items()
                    if key not in ("bend_stiffness", "start_offset_x", "release_offset_x")):
@@ -69,7 +72,7 @@ def main():
         name = "bend_{}_start_{}_release_{}.json".format(bend, start, release)
         (output / name).write_text(json.dumps(settings, indent=2) + "\n")
         print(name, flush=True)
-        run_condition(launcher, project, output, environment, name)
+        run_condition(launcher, project, output, environment, name, mode)
         completed.add((bend, start, release))
 
 

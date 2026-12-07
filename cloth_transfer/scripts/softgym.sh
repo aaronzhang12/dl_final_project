@@ -38,6 +38,12 @@ revision="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["comm
 test "$(git -C "$source_dir" rev-parse HEAD)" = "$revision"
 test -z "$(git -C "$source_dir" status --porcelain --untracked-files=no)"
 export PYFLEXROOT="$source_dir/PyFlex"
+# PyFlex copies this path plus a file name into 100-byte buffers at start-up and aborts
+# with "buffer overflow detected" when it does not fit.
+if [ "${#PYFLEXROOT}" -gt 81 ]; then
+    printf 'PYFLEXROOT is %s characters; PyFlex allows at most 81. Move the checkout to a shorter path.\n' "${#PYFLEXROOT}" >&2
+    exit 2
+fi
 export PYTHONPATH="$project_root/src:$source_dir:$PYFLEXROOT/bindings/build${PYTHONPATH:+:$PYTHONPATH}"
 export LD_LIBRARY_PATH="$PYFLEXROOT/external/SDL2-2.0.4/lib/x64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 if [ "$operation" = build ]; then

@@ -3,6 +3,8 @@ import json
 
 import numpy as np
 
+from cloth_transfer.sim.demo_config import table_edge
+
 
 @dataclass(frozen=True)
 class Drape:
@@ -26,12 +28,30 @@ def measure_drape(particles, settings):
     return Drape(float((x > 0).mean()), on_rail)
 
 
+def measure_table_drape(particles, settings):
+    """Share of the cloth resting on the table top; `on_rail` means it stayed on the table."""
+    edge_x, top = table_edge(settings)
+    x = particles[:, 0] - edge_x
+    y = particles[:, 1] - top
+    z = particles[:, 2] - settings["table_center"][2]
+    depth, half_width = 2 * settings["table_half_extents"][0], settings["table_half_extents"][2]
+    resting = (x >= 0) & (x <= depth) & (abs(z) <= half_width) & (y >= -0.005)
+    return Drape(float(resting.mean()), bool(resting.mean() >= 0.01))
+
+
+# Simulator mode -> outcome measure. A design.json picks one with "mode" (default "drape").
+MEASURES = {"drape": measure_drape, "edge": measure_table_drape}
+
+
 class RailRuns:
-    def __init__(self, output):
+    def __init__(self, output, mode="drape"):
         self.paths = {}
         self.outcomes = {}
-        for path in sorted(output.glob("wsl-drape-*/manifest.json")):
+        self.measure = MEASURES[mode]
+        for path in sorted(output.glob("*/manifest.json")):
             manifest = json.loads(path.read_text())
+            if manifest.get("mode") != mode:
+                continue
             if not (manifest["valid"] and manifest.get("released") and manifest["status"] == "completed"):
                 continue
             settings = manifest["settings"]
@@ -45,5 +65,5 @@ class RailRuns:
             folder = self.paths[key]
             settings = json.loads((folder / "manifest.json").read_text())["settings"]
             with np.load(folder / "geometry.npz") as mesh:
-                self.outcomes[key] = measure_drape(mesh["final"], settings)
+                self.outcomes[key] = self.measure(mesh["final"], settings)
         return self.outcomes[key]
