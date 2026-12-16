@@ -10,7 +10,7 @@ plan = json.loads((experiment / "design.json").read_text())
 output = project / json.loads((experiment / "provenance.json").read_text())["output_directory"]
 
 
-def execute(mode, name, settings, extra):
+def execute(mode, name, settings, extra, output=output):
     config = output / "configs" / (name + ".json")
     config.write_text(json.dumps(settings, indent=2))
     runtime = Path(os.environ["RAIL_NATIVE_PROJECT"])
@@ -32,7 +32,7 @@ def execute(mode, name, settings, extra):
     raise RuntimeError("Three rejected resets for " + name)
 
 
-def main():
+def main(plan=plan, output=output):
     (output / "configs").mkdir(parents=True, exist_ok=True)
     probe = json.loads((project / "configs/probe_visual.json").read_text())
     drape = json.loads((experiment / "config.yaml").read_text())
@@ -42,15 +42,12 @@ def main():
         paths[material] = {}
         for kind in ("lift", "pull"):
             paths[material][kind] = execute("probe", material + "-" + kind, dict(probe, **stiffness),
-                                            ["--probe", kind, "--observation-seconds", "1.8"])
-    (output / "probe-paths.json").write_text(json.dumps(paths, indent=2))
-    for material, spec in plan["materials"].items():
+                                           ["--probe", kind, "--observation-seconds", "1.8"], output)
         for repeat in plan["repeats"]:
             for release in plan["releases"]:
                 name = f"{material}-r{repeat}-x{release:.3f}"
-                settings = dict(drape, stretch_stiffness=spec["stretch"], bend_stiffness=spec["bend"],
-                                seed=repeat, release_offset_x=release, record_every=50)
-                paths[material][name] = execute("demo", name, settings, ["--mode", "drape"])
+                settings = dict(drape, **stiffness, seed=repeat, release_offset_x=release, record_every=50)
+                paths[material][name] = execute("demo", name, settings, ["--mode", "drape"], output)
     (output / "paths.json").write_text(json.dumps(paths, indent=2))
 
 

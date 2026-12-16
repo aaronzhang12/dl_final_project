@@ -1,0 +1,8 @@
+{
+  "experiment_id": "rail-held-out-interior-v1",
+  "owner": "jaron",
+  "creation_commit": "08045ba128b3945f06602f1a4960f0b334227694",
+  "config_source": "experiments/rail-target-probes/config.yaml",
+  "output_directory": "runs/rail-held-out-interior-v1",
+  "status": "completed"
+}
