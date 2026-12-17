@@ -1,0 +1,864 @@
+{
+  "frozen_shared_speed": "speed-075",
+  "each_motion": {
+    "published": {
+      "mean_percent": 59.661187245282605,
+      "reached_85": 0,
+      "attempts": 32
+    },
+    "speed-100": {
+      "mean_percent": 62.650113911821684,
+      "reached_85": 0,
+      "attempts": 32
+    },
+    "speed-075": {
+      "mean_percent": 63.84881642247305,
+      "reached_85": 0,
+      "attempts": 32
+    },
+    "speed-125": {
+      "mean_percent": 56.38524504060611,
+      "reached_85": 0,
+      "attempts": 32
+    }
+  },
+  "speed_chosen_using_other_seven_materials": {
+    "shared": {
+      "mean_percent": 63.84881642247305,
+      "reached_85": 0,
+      "attempts": 32
+    },
+    "by_fold": {
+      "mean_percent": 63.80585663510219,
+      "reached_85": 0,
+      "attempts": 32
+    },
+    "by_pickup": {
+      "mean_percent": 63.80585663510219,
+      "reached_85": 0,
+      "attempts": 32
+    }
+  },
+  "saved_starts_by_category": {
+    "other": 8,
+    "same end": 8
+  },
+  "starts": [
+    {
+      "cloth": 0,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.457554828279,
+      "outcomes": {
+        "published": [
+          44.49169751420599,
+          60.066965609017295
+        ],
+        "speed-100": [
+          54.20872586154121,
+          54.49315657048778
+        ],
+        "speed-075": [
+          57.41817733410155,
+          56.33312440989652
+        ],
+        "speed-125": [
+          48.5801523115968,
+          47.77753142170418
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 0,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.35189721270037,
+      "outcomes": {
+        "published": [
+          61.23653186596995,
+          59.707655549762215
+        ],
+        "speed-100": [
+          66.31114106506455,
+          66.04129561201572
+        ],
+        "speed-075": [
+          68.8160169825242,
+          65.62958532576135
+        ],
+        "speed-125": [
+          60.75813366708883,
+          61.34897227743411
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 1,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.454548436099294,
+      "outcomes": {
+        "published": [
+          56.315986062066706,
+          42.0122206226649
+        ],
+        "speed-100": [
+          54.62885299510363,
+          53.40944653609173
+        ],
+        "speed-075": [
+          59.08332421079712,
+          56.63563592096284
+        ],
+        "speed-125": [
+          50.39564208812027,
+          50.009732221165166
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 1,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.33823617224623,
+      "outcomes": {
+        "published": [
+          62.58386090019401,
+          73.97666001316024
+        ],
+        "speed-100": [
+          69.54493608006212,
+          75.3557878972553
+        ],
+        "speed-075": [
+          71.55792746433245,
+          72.87879419917589
+        ],
+        "speed-125": [
+          64.73405543667118,
+          62.52827081581747
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 2,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.4604471042501,
+      "outcomes": {
+        "published": [
+          44.89808990695109,
+          58.55542879240402
+        ],
+        "speed-100": [
+          53.23399509082296,
+          52.479826524553694
+        ],
+        "speed-075": [
+          54.25157267523102,
+          54.33890832593387
+        ],
+        "speed-125": [
+          52.5809106402558,
+          51.93666785524356
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 2,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.42922893471855,
+      "outcomes": {
+        "published": [
+          61.56480026428773,
+          73.94401851140155
+        ],
+        "speed-100": [
+          64.85337962906578,
+          75.76764226577822
+        ],
+        "speed-075": [
+          67.38896298881217,
+          72.74146980499508
+        ],
+        "speed-125": [
+          59.607447244172455,
+          63.32912424048821
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 3,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.472834551791,
+      "outcomes": {
+        "published": [
+          55.797515984774016,
+          48.13248674716703
+        ],
+        "speed-100": [
+          52.039834532041475,
+          53.81303719963966
+        ],
+        "speed-075": [
+          55.49208046781741,
+          55.50463643480744
+        ],
+        "speed-125": [
+          49.10318457915893,
+          55.6393061246799
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 3,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.42548220734899,
+      "outcomes": {
+        "published": [
+          61.68549559258505,
+          74.93977096898986
+        ],
+        "speed-100": [
+          67.20630677174137,
+          76.11616569424888
+        ],
+        "speed-075": [
+          66.82075304194768,
+          75.81972731750348
+        ],
+        "speed-125": [
+          61.42967040309566,
+          63.8969702466794
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 4,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.467567817495976,
+      "outcomes": {
+        "published": [
+          42.42447338002985,
+          60.04146873049627
+        ],
+        "speed-100": [
+          56.42638236924493,
+          51.92490832973428
+        ],
+        "speed-075": [
+          59.12162017261901,
+          56.633946285815576
+        ],
+        "speed-125": [
+          48.66822027624961,
+          50.39884287876131
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 4,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.42906080615677,
+      "outcomes": {
+        "published": [
+          75.63274775795541,
+          73.51417977532432
+        ],
+        "speed-100": [
+          76.87252845858008,
+          75.35672861896504
+        ],
+        "speed-075": [
+          74.81927391401435,
+          72.39031111260415
+        ],
+        "speed-125": [
+          63.78416174060588,
+          62.652474983533565
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 5,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.46811657349382,
+      "outcomes": {
+        "published": [
+          57.29143405407948,
+          55.46589196874058
+        ],
+        "speed-100": [
+          52.80474816562827,
+          55.74230731699946
+        ],
+        "speed-075": [
+          55.891379697090166,
+          57.54045447863787
+        ],
+        "speed-125": [
+          49.70576402114181,
+          51.629186201141096
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 5,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.4292553554204,
+      "outcomes": {
+        "published": [
+          75.33624209792166,
+          61.57929711171994
+        ],
+        "speed-100": [
+          77.39537940679729,
+          64.62732339246237
+        ],
+        "speed-075": [
+          75.36540630532673,
+          66.48376168080301
+        ],
+        "speed-125": [
+          63.39321013353501,
+          58.35356190878183
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 6,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.457471825522326,
+      "outcomes": {
+        "published": [
+          40.959991355685,
+          41.07506089697332
+        ],
+        "speed-100": [
+          55.31789959527751,
+          54.29028857390714
+        ],
+        "speed-075": [
+          57.59612164991693,
+          55.750413146366284
+        ],
+        "speed-125": [
+          51.925507090338684,
+          50.018288099991636
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 6,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.34698762271556,
+      "outcomes": {
+        "published": [
+          75.72665050114631,
+          74.18995064144812
+        ],
+        "speed-100": [
+          77.29647364988672,
+          77.45147459471428
+        ],
+        "speed-075": [
+          78.21475701664514,
+          77.1167523371977
+        ],
+        "speed-125": [
+          64.3398259386927,
+          62.081338756641394
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    },
+    {
+      "cloth": 7,
+      "pose": 0,
+      "points": [
+        [
+          0.3006153846153845,
+          0.678227848101266
+        ],
+        [
+          0.8027692307692309,
+          0.20835443037974677
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          115,
+          88
+        ],
+        [
+          180,
+          167
+        ]
+      ],
+      "long_axis": "vertical",
+      "fraction_from_common_end": 0.678227848101266,
+      "category": "other",
+      "initial_coverage": 62.45471056189435,
+      "outcomes": {
+        "published": [
+          61.51939918184791,
+          55.55706504998894
+        ],
+        "speed-100": [
+          52.764698068968954,
+          52.50666219382985
+        ],
+        "speed-075": [
+          55.60004402894083,
+          54.89676988084087
+        ],
+        "speed-125": [
+          52.798462075531255,
+          47.60729295462208
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-075",
+        "by_pickup": "speed-075"
+      }
+    },
+    {
+      "cloth": 7,
+      "pose": 1,
+      "points": [
+        [
+          0.756,
+          0.8500000000000001
+        ],
+        [
+          0.9144761904761906,
+          0.1744444444444442
+        ]
+      ],
+      "silhouette_bounds": [
+        [
+          75,
+          88
+        ],
+        [
+          180,
+          142
+        ]
+      ],
+      "long_axis": "horizontal",
+      "fraction_from_common_end": 0.244,
+      "category": "same end",
+      "initial_coverage": 68.34651085711194,
+      "outcomes": {
+        "published": [
+          57.25150022968678,
+          61.68345421039775
+        ],
+        "speed-100": [
+          65.82404392016512,
+          68.6982681976186
+        ],
+        "speed-075": [
+          65.46241930768517,
+          69.5679976000337
+        ],
+        "speed-125": [
+          60.0517457100269,
+          63.26418695642885
+        ]
+      },
+      "speed_from_other_seven_materials": {
+        "shared": "speed-075",
+        "by_fold": "speed-100",
+        "by_pickup": "speed-100"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[submodule "adafold_reproduction/pilot/upstream"]
+	path = adafold_reproduction/pilot/upstream
+	url = https://github.com/albiLo17/Adafold.git

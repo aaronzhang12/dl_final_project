@@ -8,11 +8,15 @@ in [cloth_transfer/](cloth_transfer/README.md); the specification stays at the r
 
 ## Start here
 
+Aaron's folding and towel experiments:
+
+- [Original SoftGym folding pilot](cloth_transfer/results/fold-pilot-v1-status.md) and [recorded fold](<Original fold - start to finish.png>). Four paths were tried on four material settings.
+- [AdaFold half-fold reproduction and probe comparison](adafold_reproduction/results/TABLE.md), [nine-path comparison including reinforcement learning](adafold_reproduction/feedback_budget/results/BENCHMARK.md), and [gripper paths](adafold_reproduction/feedback_budget/results/nine-gripper-paths.png).
+- [FlingBot and three swing speeds on matched starts](adafold_reproduction/towel/results/training-flings/README.md) and [pickup placement and swing follow-up](<Towel fling visuals/Pickup experiment/Pickup and swing results.md>). Each experiment recorded 128 flings. The [follow-up data](<Towel fling visuals/Pickup experiment/All 128 executions.csv>) and [side-by-side executions](<Towel fling visuals/Pickup experiment/Same towel and swing - two pickups.gif>) accompany the report.
+
 For Jaron's rail-draping experiments on this branch, see the [rail report and results](cloth_transfer/RAIL-REPORT.MD).
 
-**Current step:** [non-folding probe smoke tests](cloth_transfer/docs/PROBE_SMOKE.md)
-in SoftGym only. We are validating lift-release and lateral pull-release before
-folding control, model training, or larger pilot collection.
+The [original SoftGym smoke tests](cloth_transfer/docs/PROBE_SMOKE.md) document the lift and pull used during setup.
 
 For the team's initial Git push, personal Oscar clones and first GPU access check,
 follow [TEAM_ONBOARDING.md](cloth_transfer/docs/TEAM_ONBOARDING.md) in order.
@@ -33,7 +37,6 @@ legacy SoftGym environments are separate and still need verified dependency pins
 The simulator baseline includes a source-pinned adapter, candidate Linux/GPU setup,
 visual demo runner, and local geometry preview. Two non-folding GPU probes passed
 on Oscar; see the [measured smoke-test report](cloth_transfer/results/probe-smoke-8219255.md).
-Training and evaluation are not implemented yet.
 
 To see trajectory geometry on any machine, without installing dependencies:
 

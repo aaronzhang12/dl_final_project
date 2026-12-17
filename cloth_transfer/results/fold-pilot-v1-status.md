@@ -15,6 +15,8 @@ the ledger. Aaron subsequently approved the remaining allocation for the repaire
 
 ## Completed repaired grid
 
+The [16 archived execution records](fold-pilot-v1-executions.json) contain the measured scores.
+
 Job **8568376**, commit `08f4217`, completed all 16 cells and passed collection
 checks. The local synchronized gallery is
 `cloth_transfer/runs/campaigns/fold-pilot-v1/index.html`. It includes score tables,

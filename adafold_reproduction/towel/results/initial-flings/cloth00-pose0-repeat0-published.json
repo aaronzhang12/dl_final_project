@@ -1,0 +1,49 @@
+{
+  "cloth": 0,
+  "split": "training",
+  "pose": 0,
+  "repeat": 0,
+  "method": "published",
+  "offset_m": [
+    [
+      0.00014289937056532608,
+      -0.0005943188518058584
+    ],
+    [
+      0.0014446024680287602,
+      -0.0008233661999932259
+    ]
+  ],
+  "id": "cloth00-pose0-repeat0-published",
+  "coverage": 44.49169751420599,
+  "initial_coverage": 62.457554828279,
+  "start_hash": "f741e1cf592df7a296e5a3a4f3f3d0b804e65024a0c348539c9183bfb53af2cb",
+  "start_image_hash": "fee5c14dc15bb9e2f061289e74436a332046bce2e06456cff7b6791c1860af56",
+  "grasp_hash": "18392e8547f2d5b928745bcb4888274acf6851da2d9e2de70c27de2c920d5fa3",
+  "grasp": {
+    "p1": [
+      0.07855651146581978,
+      0.01625227928161621,
+      -0.03927825573290989
+    ],
+    "p2": [
+      -0.12959925630036412,
+      1.4066696166992188e-05,
+      -0.22319871918396045
+    ],
+    "p1_grasp_cloth": true,
+    "p2_grasp_cloth": true
+  },
+  "maximum_hands_holding": 2,
+  "swing": {
+    "height_m": 0.35,
+    "span_ratio": 1.649943828394335
+  },
+  "plan": "538836e4610e0e0423efde3da2d591e674f24b02d61b6b9394e925b6ef1d4ff0",
+  "flat_area_m2": 0.2634765678201801,
+  "final_area_m2": 0.11722519757536631,
+  "steps": 704,
+  "checkpoint_sha256": "18ef2f5ff502b5bc432ed58f7b012460e8cd53ebbc7e809b0328c1645de34ac9",
+  "experiment_commit": "f55cedf1619459cc85f4e03aa3e8308a2bb65ac2",
+  "job": "9974447"
+}

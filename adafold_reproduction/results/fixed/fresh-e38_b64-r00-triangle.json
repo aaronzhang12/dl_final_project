@@ -1,0 +1,14 @@
+{
+  "cohort": "fresh",
+  "cloth": [
+    38,
+    64
+  ],
+  "rep": 0,
+  "seed": 73007,
+  "arm": "triangle",
+  "probe_owner": null,
+  "iou": 0.41304347826086957,
+  "initial_sha256": "4398397bfb1897207db8d7f5dbed317a1faa56e997d8fde580dbc98a950985a0",
+  "path": []
+}
