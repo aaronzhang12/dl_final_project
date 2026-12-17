@@ -26,6 +26,8 @@ class DemoClothEnv(ClothFoldEnv):
         config["flip_mesh"] = 1
         if "camera_position" in self.settings:
             config["camera_params"][config["camera_name"]]["pos"] = list(self.settings["camera_position"])
+        if "camera_angle" in self.settings:
+            config["camera_params"][config["camera_name"]]["angle"] = list(self.settings["camera_angle"])
         return config
 
     def generate_env_variation(self, num_variations=1, **kwargs):
@@ -42,6 +44,11 @@ class DemoClothEnv(ClothFoldEnv):
 
     def reset_canonical(self):
         self.reset(config_id=0)
+        offset_x = self.settings.get("start_offset_x", 0.0)
+        if offset_x:
+            positions = pyflex.get_positions().reshape(-1, 4)
+            positions[:, 0] += offset_x
+            pyflex.set_positions(positions.flatten())
         return self.particles().copy()
 
     def particles(self):
@@ -49,6 +56,28 @@ class DemoClothEnv(ClothFoldEnv):
 
     def picker_positions(self):
         return pyflex.get_shape_states().reshape(-1, 14)[:2, :3]
+
+    def add_rail(self):
+        quarter_turn = np.sqrt(0.5)
+        pyflex.add_capsule([self.settings["rail_radius"], self.settings["rail_half_length"]],
+                           self.settings["rail_center"], [0, quarter_turn, 0, quarter_turn])
+        pyflex.set_shape_states(pyflex.get_shape_states())
+
+    def add_table(self):
+        # Axis-aligned box; like the rail, added after the pickers so they stay the first shapes.
+        center, half = list(self.settings["table_center"]), list(self.settings["table_half_extents"])
+        radius = self.settings.get("table_edge_radius", 0.0)
+        if radius:
+            # Set the box back and put a rail-like capsule along its near top edge, flush
+            # with the top, so the cloth meets a rounded lip instead of a sharp corner.
+            lip = [center[0] - half[0] + radius, center[1] + half[1] - radius, center[2]]
+            center[0] += radius / 2
+            half[0] -= radius / 2
+        pyflex.add_box(half, center, [0, 0, 0, 1])
+        if radius:
+            quarter_turn = np.sqrt(0.5)
+            pyflex.add_capsule([radius, half[2]], lip, [0, quarter_turn, 0, quarter_turn])
+        pyflex.set_shape_states(pyflex.get_shape_states())
 
     def prepare_corner_grasps(self):
         dimx, dimy = self.settings["cloth_size"]
