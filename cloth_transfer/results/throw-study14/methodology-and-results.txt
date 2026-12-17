@@ -1,0 +1,81 @@
+Predicting where a thrown cloth lands from speed, a still image, and probe videos
+Methodology and results for the throw-to-target contribution to a deep learning final project
+
+Research question and finding
+
+Does watching a cloth respond to a lift and a pull help predict where it will land at a proposed throw speed? We extended a cloth-manipulation project to a simulated throw-to-target task and trained two neural predictors. Across 60 throws on four unseen materials, adding the probe videos reduced prediction error by 4.1% relative to the still-image model. A baseline that used only throw speed had the lowest error overall. A later probe-swap check weakened the interpretation that the video model had learned material-specific physics.
+
+Task and data
+
+We generated throws with SoftGym/PyFlex on Brown University's Oscar cluster. Each trial started with a rectangular cloth on a 48-by-32 grid, with the mass setting fixed at 0.5. Two simulated pickers grasped corners, lifted the cloth, and paused in a common hanging position. For moving throws, they accelerated over a run-up of 0.12 simulator units and released the cloth at height 0.42. The zero-speed control used a gentle approach and waited for the hanging cloth to settle before release.
+
+The prediction target was the final cloth-center x coordinate minus the target x coordinate (0.12). Positive values mean overshoot and negative values mean undershoot. The simulator sampled the final position about two seconds after release. We kept completed trials whose cloth was still moving at that time, including 14 of the 60 test throws.
+
+Each material had 15 throws crossing five nominal speeds (0, 0.2, 0.4, 0.6, 0.8) with three horizontal starting offsets (-0.01, 0, +0.01). The target stayed fixed as the starting and release positions shifted together. Stretch and bend stiffness varied by material. Shear stiffness stayed at 0.9. Each material belonged to exactly one split, and all splits used the same five speeds.
+
+Split        Material IDs      Distinct materials    Throws    Probe clips
+Training     m00–m07                    8              120          48
+Validation   m24, m25                   2               30           4
+Test         m30–m33                    4               60           8
+Total                                  14              210          60
+
+A probe pair contained one standardized lift and one standardized pull, recorded in separate simulator episodes. Each clip supplied 32 RGB frames over 3.22 seconds. Each training material supplied three pairs. Each validation or test material supplied one. The probe clips characterized a material and were reused across its throws. For a given material and starting position, all five candidate speeds shared the same pre-throw image from step 200 of the drop trial. The predictors received only information available before the throw.
+
+A separate 30-throw calibration sweep preceded the main study. On two pilot materials, choosing a speed separately for each material and choosing one shared speed both selected 0.6 in every held-out-start comparison. That motivated using a fixed-speed reference and focusing the learning experiment on predicting landing offset. The 210 throws above are the main study alone.
+
+Models and training
+
+1. Speed only. For each of the five speeds, predict the mean signed landing offset among the 24 training throws at that speed. This gives five independent estimates and allows a nonlinear relationship between speed and landing position.
+
+2. Speed + image. A frozen pretrained DINOv2 ViT-S/14 encoded the 224-by-224 RGB pre-throw image. We concatenated its 384-value global token with four 384-value spatially pooled patch features to obtain 1,920 values. A trainable linear projection, layer normalization, and GELU produced 64 image features. The regression head received these features, eight zero placeholders, and the standardized throw speed.
+
+3. Speed + image + probes. The same frozen encoder processed each frame of the lift and pull. We averaged all 64 frame vectors across both clips, then used a trainable linear layer to reduce the result from 1,920 values to eight. These replaced the eight placeholders. Mean pooling makes the probe representation invariant to frame order.
+
+Both neural heads had fully connected layers of widths 73 → 128 → 64 → 1, with ReLU after each hidden layer. The output was one signed offset. We trained the projections and regression heads from scratch on the simulated throws, keeping DINOv2 frozen. Material IDs and stiffness values were used for grouping and verification only.
+
+We standardized speed and target offset using training statistics. We optimized mean squared error with AdamW, learning rate 0.001, weight decay 0.0001, batch size 32, and a maximum of 100 epochs with early-stopping patience of 15 epochs. Training sampled a probe pair for each example and used clip-consistent brightness, contrast, and saturation augmentation on training probe videos. Each neural model used seeds 0 and 1. For each seed, we selected the checkpoint with the lowest validation landing-offset RMSE, breaking ties by action-selection error. We reloaded those checkpoints for testing on the four unseen materials.
+
+Primary results
+
+RMSE is the square root of the mean squared difference between predicted and measured signed landing offsets, in simulator distance units. Lower is better. Each overall test score uses all 60 throws. The reported neural-model means average the two seed-specific RMSEs.
+
+Inputs                     Validation mean    Test seed 0    Test seed 1    Test mean
+Speed only                     0.01761          0.01574          —           0.01574
+Speed + image                  0.01353          0.01851       0.01860        0.01856
+Speed + image + probes         0.01413          0.01798       0.01760        0.01779
+
+Held-out RMSE by material, with 15 throws per row
+
+Material   Stretch   Bend     Speed only   Speed + image   Speed + image + probes
+m30         0.55     0.045      0.01703       0.02329              0.02248
+m31         0.65     0.045      0.01851       0.02430              0.02269
+m32         0.75     0.200      0.01284       0.00964              0.01190
+m33         0.85     0.045      0.01393       0.01230              0.01012
+
+The still-image model ranked first on validation. On test, adding probes to that model lowered RMSE on three cloths (m30, m31, m33) and raised it on m32. The pooled-video model's overall test RMSE was 13.0% higher than the speed baseline. The visual models' gains on m32 and m33 were outweighed by their larger errors on m30 and m31. The ID m33 denotes the test cloth with the highest stretch stiffness. It shared the same low bend stiffness as m30 and m31.
+
+Secondary evaluation of speed selection
+
+For each test material and starting position, we selected the speed whose predicted offset was closest to zero. We then looked up the measured horizontal distance between the cloth center and target center for that action, divided by cloth width. This measures placement in two horizontal dimensions and uses different units from prediction RMSE. Mean target misses were 0.0408 cloth widths for speed only, 0.0469 for speed + image, and 0.0475 for speed + image + probes. The speed baseline always chose 0.6. On m33, 0.6 was the best tested speed at all three starts, with a mean miss of 0.0238 cloth widths.
+
+Post-hoc checks and interpretation
+
+The training-set speed averages achieved a held-out R² of 0.896 across all 60 throws and 0.765 on the 48 moving throws alone. Known throw speed therefore captured much of the variation in this fixed setup. Although the neural predictors trained on 120 throws, they saw only eight independent material configurations from which to learn visual corrections.
+
+To check whether matching a probe to its cloth mattered, we kept both trained video models frozen and held each test throw's speed, still image, and label fixed. We reassigned whole lift/pull pairs across the four test materials using all nine permutations in which every material received another cloth's pair. The matched-pair mean RMSE was 0.01779. The mean across mismatched assignments and seeds was 0.01684. Every mismatched assignment yielded lower RMSE than the matched assignment at both seeds. This was an exploratory analysis of the same four test cloths, performed after the primary evaluation.
+
+The supported conclusion is that pooled probe inputs modestly improved this trained visual model's aggregate test score. That gain alone provides weak evidence that the model recognized the physical properties of individual cloths. Mean pooling discards motion timing, which could have been informative, and three of four test cloths had a lower bend stiffness (0.045) than any training cloth (minimum 0.075). These are plausible influences. The study did not isolate their causal contributions. The findings apply to the simulated materials, five tested speeds, and fixed throw geometry used here.
+
+Repository provenance
+
+All paths below are relative to cloth_transfer/ in the dl_final_project repository. The study design and results needed for interpretation are included above.
+
+Study configuration          experiments/throw_target/study14.json
+Throw simulation             scripts/throw_pilot.py
+Episode and probe indexing   scripts/throw_data.py
+Frozen feature extraction    scripts/cache_throw_features.py
+Neural model                 src/cloth_transfer/models/quality_predictor.py
+Training and evaluation      scripts/train_throw.py and scripts/run_throw_learning.py
+Fitted checkpoints           runs/throw-study14/fit/
+Held-out predictions         runs/throw-study14/held-out.iTkQScP9/test/
+Published figure and tables  results/throw-study14/held_out.png, material_results.csv, summary.json
