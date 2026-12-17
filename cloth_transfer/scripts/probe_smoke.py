@@ -105,7 +105,8 @@ def main():
             record["timings_seconds"]["physics_and_observation"] += time.perf_counter() - step_started
             record["commands"].append(dict(command, step=step, time=step * 0.01, action=action.tolist()))
             if command["phase"] == "grasp":
-                record["grasped_particles"] = list(environment.action_tool.picked_particles)
+                record["grasped_particles"] = [int(p) if p is not None else None
+                                               for p in environment.action_tool.picked_particles]
                 if record["grasped_particles"] != expected:
                     raise RuntimeError("Probe failed to acquire the intended particles.")
             if command["phase"] == "release":

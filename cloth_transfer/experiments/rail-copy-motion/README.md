@@ -1,6 +1,6 @@
 # First rail-draping comparison
 
-Jaron's local feasibility pilot for [cross-material rail draping](../../../RAIL_DRAPING_OBJECTIVE.md).
+Jaron's local feasibility pilot for [cross-material rail draping](../../RAIL-REPORT.MD).
 
 ## Hypothesis
 

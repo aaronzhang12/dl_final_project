@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "purpose": "rail_drape_feasibility",
+  "seed": 0,
+  "cloth_size": [48, 32],
+  "stretch_stiffness": 0.8,
+  "bend_stiffness": 1.0,
+  "shear_stiffness": 0.9,
+  "mass": 0.5,
+  "image_size": 480,
+  "camera_position": [0.55, 0.54, 0.62],
+  "camera_angle": [0.57, -0.50, 0.0],
+  "settle_steps": 200,
+  "record_every": 5,
+  "lift_height": 0.15,
+  "rail_center": [0.215, 0.225, 0.0],
+  "rail_radius": 0.015,
+  "rail_half_length": 0.18,
+  "release_offset_x": 0.07,
+  "release_height": 0.16,
+  "trajectory": {
+    "offset1": [0.065, 0.04, 0.0],
+    "offset2": [0.055, 0.03, 0.0],
+    "duration": 1.2,
+    "timing_bias": 0.0
+  }
+}
