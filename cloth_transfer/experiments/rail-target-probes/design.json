@@ -1,0 +1,13 @@
+{
+  "reference_commit": "120730206f44c9b6fbf71fcc79e31c763501c0d5",
+  "materials": {
+    "firm": {"stretch": 0.8, "bend": 1.0, "split": "train"},
+    "both_soft": {"stretch": 0.2, "bend": 0.03, "split": "train"},
+    "stretch_soft": {"stretch": 0.2, "bend": 1.0, "split": "validation"},
+    "bend_soft": {"stretch": 0.8, "bend": 0.03, "split": "validation"}
+  },
+  "releases": [0.070, 0.090, 0.105, 0.125, 0.140, 0.175],
+  "goals": [0.27, 0.54],
+  "repeats": [0, 1],
+  "model_seeds": [0, 1]
+}

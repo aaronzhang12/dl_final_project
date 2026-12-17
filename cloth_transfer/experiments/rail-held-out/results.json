@@ -1,0 +1,1532 @@
+{
+  "overall": {
+    "fixed": {
+      "decisions": 32,
+      "mean_error_pp": 13.835774739583336,
+      "missed_hangs": 2,
+      "best_release_count": 4
+    },
+    "seed-0/image_only": {
+      "decisions": 32,
+      "mean_error_pp": 4.889729817708335,
+      "missed_hangs": 0,
+      "best_release_count": 21
+    },
+    "seed-0/pooled_video": {
+      "decisions": 32,
+      "mean_error_pp": 7.869547526041669,
+      "missed_hangs": 0,
+      "best_release_count": 14
+    },
+    "seed-1/image_only": {
+      "decisions": 32,
+      "mean_error_pp": 4.561686197916668,
+      "missed_hangs": 0,
+      "best_release_count": 23
+    },
+    "seed-1/pooled_video": {
+      "decisions": 32,
+      "mean_error_pp": 6.042561848958335,
+      "missed_hangs": 0,
+      "best_release_count": 17
+    },
+    "hindsight": {
+      "decisions": 32,
+      "mean_error_pp": 3.9134114583333344,
+      "missed_hangs": 0,
+      "best_release_count": 32
+    }
+  },
+  "by_material": {
+    "s35-b045": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 20.024739583333336,
+        "missed_hangs": 0,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 7.768880208333336,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 9.331380208333336,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 8.28971354166667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 8.28971354166667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 7.248046875000003,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s35-b110": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 17.583333333333336,
+        "missed_hangs": 0,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 5.766927083333337,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 9.250000000000004,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 5.766927083333337,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 8.208333333333336,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 5.16666666666667,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s35-b270": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 13.693359375000002,
+        "missed_hangs": 0,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 4.21354166666667,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 7.0527343750000036,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 4.21354166666667,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 5.89713541666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 3.7343750000000027,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s35-b670": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 6.125000000000002,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 7.770833333333332,
+        "missed_hangs": 0,
+        "best_release_count": 1
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 7.770833333333332,
+        "missed_hangs": 0,
+        "best_release_count": 1
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 4.041666666666668,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 6.125000000000002,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 4.041666666666668,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s65-b045": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 20.366536458333336,
+        "missed_hangs": 2,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 3.595052083333336,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 5.197265625000003,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 3.1139322916666696,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 4.155598958333337,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 3.1139322916666696,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s65-b110": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 16.476562500000004,
+        "missed_hangs": 0,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 0.12499999999999456,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 11.3515625,
+        "missed_hangs": 0,
+        "best_release_count": 1
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 1.1901041666666625,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 3.7037760416666634,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 0.12499999999999456,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s65-b270": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 12.375000000000004,
+        "missed_hangs": 0,
+        "best_release_count": 0
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 5.8359375,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 8.9609375,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 5.8359375,
+        "missed_hangs": 0,
+        "best_release_count": 3
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 7.919270833333334,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 4.794270833333334,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    },
+    "s65-b670": {
+      "fixed": {
+        "decisions": 4,
+        "mean_error_pp": 4.04166666666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-0/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 4.04166666666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-0/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 4.04166666666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/image_only": {
+        "decisions": 4,
+        "mean_error_pp": 4.04166666666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "seed-1/pooled_video": {
+        "decisions": 4,
+        "mean_error_pp": 4.04166666666667,
+        "missed_hangs": 0,
+        "best_release_count": 2
+      },
+      "hindsight": {
+        "decisions": 4,
+        "mean_error_pp": 3.0833333333333353,
+        "missed_hangs": 0,
+        "best_release_count": 4
+      }
+    }
+  },
+  "choices": [
+    {
+      "material": "s35-b045",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 10.984375000000002,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.14,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.105,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.125,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b045",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 29.000000000000004,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 12.463541666666671,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 12.463541666666671,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 12.463541666666671,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 12.463541666666671,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 12.463541666666671,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b045",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 11.114583333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.105,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.125,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b045",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 29.000000000000004,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 12.528645833333336,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 12.528645833333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 12.528645833333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 12.528645833333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 12.528645833333336,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b110",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 3.3671875000000018,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 3.3671875000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 8.250000000000002,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b110",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 24.833333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b110",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 3.3671875000000018,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 3.3671875000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 8.250000000000002,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b110",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 24.833333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 8.166666666666671,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b270",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 8.770833333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 8.770833333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 6.492187500000002,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b270",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 18.583333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 5.236979166666672,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 5.236979166666672,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 5.236979166666672,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 5.236979166666672,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 5.236979166666672,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b270",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 8.835937500000002,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.105,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 8.835937500000002,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.105,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 6.492187500000002,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b270",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 18.583333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 5.3671875000000036,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 5.3671875000000036,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 5.3671875000000036,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 5.3671875000000036,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 5.3671875000000036,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b670",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.09,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.09,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b670",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 12.666666666666659,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b670",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.09,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.07,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.09,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s35-b670",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 12.666666666666659,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 6.083333333333335,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b045",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 18.731770833333332,
+          "on_rail": false
+        },
+        "seed-0/image_only": {
+          "release": 0.14,
+          "error_pp": 3.924479166666667,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.105,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b045",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 23.075520833333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 4.1953125000000036,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 4.1953125000000036,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 4.1953125000000036,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 4.1953125000000036,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 4.1953125000000036,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b045",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 16.583333333333332,
+          "on_rail": false
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.105,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.105,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b045",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 23.075520833333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 4.260416666666672,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 4.260416666666672,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 4.260416666666672,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 4.260416666666672,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 4.260416666666672,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b110",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 12.416666666666668,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 0.0833333333333297,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 12.416666666666668,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.125,
+          "error_pp": 0.0833333333333297,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 7.143229166666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 0.0833333333333297,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b110",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 20.66666666666667,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.14,
+          "error_pp": 20.66666666666667,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b110",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 12.156250000000002,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.125,
+          "error_pp": 0.0833333333333297,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 12.156250000000002,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.105,
+          "error_pp": 4.343750000000002,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 7.338541666666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.125,
+          "error_pp": 0.0833333333333297,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b110",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 20.66666666666667,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 0.1666666666666594,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b270",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.105,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.105,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.09,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.105,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b270",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 14.416666666666671,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 7.067708333333334,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 7.067708333333334,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 7.067708333333334,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 7.067708333333334,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 7.067708333333334,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b270",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.09,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.09,
+          "error_pp": 6.166666666666668,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.07,
+          "error_pp": 10.333333333333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.105,
+          "error_pp": 2.0000000000000018,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b270",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 14.416666666666671,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.175,
+          "error_pp": 8.109374999999996,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.109374999999996,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.175,
+          "error_pp": 8.109374999999996,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.175,
+          "error_pp": 8.109374999999996,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.175,
+          "error_pp": 8.109374999999996,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b670",
+      "repeat": 0,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.09,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b670",
+      "repeat": 0,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b670",
+      "repeat": 1,
+      "goal": 0.27,
+      "methods": {
+        "fixed": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.07,
+          "error_pp": 4.083333333333336,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.09,
+          "error_pp": 2.166666666666667,
+          "on_rail": true
+        }
+      }
+    },
+    {
+      "material": "s65-b670",
+      "repeat": 1,
+      "goal": 0.54,
+      "methods": {
+        "fixed": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-0/image_only": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-0/pooled_video": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-1/image_only": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "seed-1/pooled_video": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        },
+        "hindsight": {
+          "release": 0.14,
+          "error_pp": 4.0000000000000036,
+          "on_rail": true
+        }
+      }
+    }
+  ]
+}

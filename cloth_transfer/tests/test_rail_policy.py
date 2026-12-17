@@ -1,5 +1,36 @@
 import importlib.util
+from itertools import product
+import json
+from pathlib import Path
+from statistics import mean
 import unittest
+
+
+class HeldOutRailResultsTests(unittest.TestCase):
+    def test_each_predictor_is_scored_on_the_same_32_decisions(self):
+        experiment = Path(__file__).resolve().parents[1] / "experiments/rail-held-out"
+        design = json.loads((experiment / "design.json").read_text())
+        results = json.loads((experiment / "results.json").read_text())
+        cases = results["choices"]
+        expected = product(results["by_material"], design["repeats"], design["goals"])
+        self.assertEqual(len(cases), 32)
+        self.assertCountEqual([(case["material"], case["repeat"], case["goal"]) for case in cases], expected)
+        methods = {"fixed", "hindsight", *design["checkpoints"]}
+        self.assertEqual(set(results["overall"]), methods)
+        for case in cases:
+            self.assertEqual(set(case["methods"]), methods)
+            for choice in case["methods"].values():
+                self.assertIn(choice["release"], design["releases"])
+
+        for method, summary in results["overall"].items():
+            with self.subTest(method=method):
+                rows = [case["methods"][method] for case in cases]
+                best = [case["methods"]["hindsight"] for case in cases]
+                hits = sum(row["release"] == winner["release"] for row, winner in zip(rows, best))
+                self.assertEqual(summary["decisions"], len(cases))
+                self.assertEqual(summary["best_release_count"], hits)
+                self.assertEqual(summary["missed_hangs"], sum(not row["on_rail"] for row in rows))
+                self.assertAlmostEqual(summary["mean_error_pp"], mean(row["error_pp"] for row in rows))
 
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires NumPy")

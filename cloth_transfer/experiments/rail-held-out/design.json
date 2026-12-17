@@ -1,0 +1,16 @@
+{
+  "stretch_values": [0.35, 0.65],
+  "bend_values": [0.045, 0.11, 0.27, 0.67],
+  "goals": [0.27, 0.54],
+  "releases": [0.070, 0.090, 0.105, 0.125, 0.140, 0.175],
+  "repeats": [0, 1],
+  "fixed": [0.070, 0.140],
+  "checkpoints": {
+    "seed-0/image_only": "9dea13c4e1c1194c1dc7b80bbc166ed4095dde453e194ff20c66b10ce2af5260",
+    "seed-0/pooled_video": "43721f45297648cefd3929a0c6a5d1605ab8624d97cd3e244e51a97bec40da77",
+    "seed-1/image_only": "15b9bb09de3b08fcbd52f90bf7165d5d854682be3f157572f1958a677ed0261b",
+    "seed-1/pooled_video": "13e9ad7622f4b5ea2534e3b41d8cc142757e95b630b8ddad3def75c056566496"
+  },
+  "primary_metric": "Mean absolute overhang error in percentage points over all 32 choices, per method and seed. Report missed hangs separately.",
+  "comparison": "Same saved still-only and pooled-video predictors, same training-selected fixed release per goal. All eight new material pairs have equal weight. No retraining, checkpoint selection, or candidate tuning on these materials."
+}

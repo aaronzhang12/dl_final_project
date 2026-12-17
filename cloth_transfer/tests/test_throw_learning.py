@@ -76,7 +76,7 @@ class ThrowDataTests(unittest.TestCase):
             self.assertAlmostEqual(index["rows"][0]["offset"], -.08)
             self.assertEqual(len(index["clips"]), 4)
             for row in index["rows"]:
-                self.assertTrue(row["image"].endswith("/drop/" + PRE_THROW))
+                self.assertTrue(Path(row["image"]).as_posix().endswith("/drop/" + PRE_THROW))
 
     def test_bad_probe_join_and_allowlist_rejected(self):
         with TemporaryDirectory() as tmp:
