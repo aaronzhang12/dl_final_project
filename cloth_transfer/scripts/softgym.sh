@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-source_dir="$project_root/external/softgym"
+source_dir="${SOFTGYM_SOURCE_DIR:-$project_root/external/softgym}"
 lock_file="$project_root/containers/softgym.lock.json"
 operation="${1:-help}"
 if [ "$#" -gt 0 ]; then shift; fi
@@ -41,7 +41,7 @@ export PYFLEXROOT="$source_dir/PyFlex"
 # PyFlex copies this path plus a file name into 100-byte buffers at start-up and aborts
 # with "buffer overflow detected" when it does not fit.
 if [ "${#PYFLEXROOT}" -gt 81 ]; then
-    printf 'PYFLEXROOT is %s characters; PyFlex allows at most 81. Move the checkout to a shorter path.\n' "${#PYFLEXROOT}" >&2
+    printf 'PYFLEXROOT is too long (%s characters); PyFlex allows at most 81. Use a shorter checkout or the /softgym container bind.\n' "${#PYFLEXROOT}" >&2
     exit 2
 fi
 export PYTHONPATH="$project_root/src:$source_dir:$PYFLEXROOT/bindings/build${PYTHONPATH:+:$PYTHONPATH}"

@@ -1,0 +1,37 @@
+# Shared experiment operations
+
+- Read PROJECT_SPEC.md and cloth_transfer/docs/AUTOMATION.md before experiment work.
+- Edit locally; use reviewed Git commits and pushes. Never scp code into an Oscar
+  development checkout, overwrite a dirty checkout, force-push, or auto-pop stashes.
+- Use the campaign runner for automated submissions. Never bypass its budget,
+  locking, approval, duplicate, or provenance checks with a direct sbatch call.
+- The approved calibration campaign permits at most three single-GPU allocations,
+  ten minutes each, and 48 probe episodes including retries. No automatic expansion.
+- Only calibration stiffness configurations may adapt: stretch/shear [0.1, 1.0],
+  bend [0.01, 1.0]. Keep all other physics, protocol, camera, and sampling fixed.
+- Models receive ordered RGB only; commands and geometry remain diagnostic records.
+- Never use held-out test data to select experiments. Do not start folding/training,
+  change executable code, or modify the simulator inside an adaptive campaign.
+- Exception: Aaron explicitly authorized repairing failed job 8562895 and rerunning
+  with more RAM. Record this through approve-repair; keep physics/material plans
+  unchanged and retain the same total budget, counting the failed allocation.
+- Use a dedicated campaign branch for config/report commits; no automatic merge to main.
+- Protect credentials. Transfer public keys only. Never disable SSH host checking,
+  automate Duo responses, store tokens in Git, or print private keys/auth files.
+- Run computation in Slurm allocations, not Oscar login nodes. Poll at most once
+  per minute. Resume known jobs rather than resubmit after network interruption.
+- Reviewer must inspect rendered frames as well as numeric validity. Completed
+  simulation is not proof of useful material discrimination.
+- Subagent roles inherit parent permissions. They are workflow boundaries, not
+  separate security sandboxes. If delegation is unavailable, execute sequentially.
+- The next phase is authorized for local split/feature/GRU infrastructure and
+  folding-pilot preparation. Keep it separate from calibration-v2; do not use
+  that campaign's remaining reservation to launch folds or neural training.
+  Full dataset collection and any new allocation budget require explicit approval.
+- Aaron approved the proposed folding pilot: two single-GPU allocations, ten
+  minutes and 32 GiB RAM each, 32 folds total (4 materials x 4 paths x 2 repeats).
+  Use scripts/oscar_fold_campaign.py; no automatic retries or budget expansion.
+  Keep watching until collection; provide actual rendered comparisons for review.
+- After launcher failure 8568263, Aaron explicitly approved using the remaining
+  folding allocation for a repaired repeat-0 grid. Record approve-retry; retain
+  the failure and two-job cap. A second successful repeat needs new approval.

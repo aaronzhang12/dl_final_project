@@ -57,3 +57,19 @@ def preprocess(path, augmentation):
 
 def cache_key(metadata):
     return hashlib.sha256(json.dumps(metadata, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+@torch.inference_mode()
+def encode_clip(model, paths, augmentation, device, batch_size=8):
+    if len(paths) != 32:
+        raise ValueError("Require exactly 32 ordered model RGB frames.")
+    model.eval()
+    model.requires_grad_(False)
+    pieces = []
+    for start in range(0, len(paths), batch_size):
+        frames = torch.stack([preprocess(path, augmentation) for path in paths[start:start + batch_size]]).to(device)
+        pieces.append(pool_tokens(model.forward_features(frames)).cpu())
+    features = torch.cat(pieces)
+    if features.shape != (32, 1920) or not torch.isfinite(features).all():
+        raise ValueError("Invalid frozen visual features.")
+    return features.numpy()

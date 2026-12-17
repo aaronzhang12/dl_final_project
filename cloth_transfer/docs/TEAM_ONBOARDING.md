@@ -1,5 +1,13 @@
 # Team onboarding: local code, GitHub, Oscar execution
 
+For SSH keys, GitHub authentication, immutable job snapshots, bounded automation,
+and teammate-specific setup, follow [AUTOMATION.md](AUTOMATION.md). Its campaign
+workflow supersedes manual submission instructions when using the automated runner.
+
+For the next stage's draft splits, feature caching, GRU objective, and folding
+pilot, see [LEARNING_FIRST_PASS.md](LEARNING_FIRST_PASS.md). Draft plans and local
+fixture tests are not completed dataset collection or trained-model results.
+
 This is the team's default workflow. Edit and commit on your own computer, push to
 GitHub, then pull into your own Oscar checkout to run. There is no autosync. An SSH
 terminal inside local VS Code does not change which files its editor opens.

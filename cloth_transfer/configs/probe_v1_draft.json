@@ -1,0 +1,2260 @@
+{
+  "schema_version": 1,
+  "dataset_version": "probe-v1-draft",
+  "status": "draft",
+  "seed": 1430,
+  "parameter_space": "linear_stretch_log10_bend_fixed_shear",
+  "minimum_separation": 0.085,
+  "excluded_calibration": [
+    [
+      0.8,
+      1.0,
+      0.9
+    ],
+    [
+      0.8,
+      0.1,
+      0.9
+    ],
+    [
+      0.8,
+      0.01,
+      0.9
+    ],
+    [
+      0.1,
+      1.0,
+      0.9
+    ],
+    [
+      0.8,
+      1.0,
+      0.1
+    ],
+    [
+      0.1,
+      0.01,
+      0.1
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      1.0,
+      0.9
+    ],
+    [
+      0.8,
+      1.0,
+      0.9
+    ],
+    [
+      0.6,
+      0.3,
+      0.6
+    ],
+    [
+      0.4,
+      0.1,
+      0.4
+    ],
+    [
+      0.2,
+      0.03,
+      0.2
+    ],
+    [
+      0.6,
+      0.03,
+      0.6
+    ],
+    [
+      0.2,
+      0.3,
+      0.6
+    ],
+    [
+      0.6,
+      0.3,
+      0.2
+    ],
+    [
+      0.8,
+      1.0,
+      0.9
+    ],
+    [
+      0.8,
+      1.0,
+      0.9
+    ],
+    [
+      0.8,
+      0.03,
+      0.9
+    ],
+    [
+      0.2,
+      1.0,
+      0.9
+    ],
+    [
+      0.2,
+      0.03,
+      0.9
+    ]
+  ],
+  "observation_seconds": 1.8,
+  "frames_per_clip": 32,
+  "materials": [
+    {
+      "material_id": "material-000",
+      "split": "train",
+      "stiffness": [
+        0.100783,
+        0.576726,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-001",
+      "split": "train",
+      "stiffness": [
+        0.127116,
+        0.092237,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-002",
+      "split": "train",
+      "stiffness": [
+        0.461905,
+        0.611777,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-003",
+      "split": "train",
+      "stiffness": [
+        0.473398,
+        0.199442,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-004",
+      "split": "train",
+      "stiffness": [
+        0.927102,
+        0.03502,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-005",
+      "split": "train",
+      "stiffness": [
+        0.789711,
+        0.150817,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-006",
+      "split": "train",
+      "stiffness": [
+        0.986443,
+        0.21322,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-007",
+      "split": "train",
+      "stiffness": [
+        0.911433,
+        0.018629,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-008",
+      "split": "train",
+      "stiffness": [
+        0.391926,
+        0.492992,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-009",
+      "split": "train",
+      "stiffness": [
+        0.973445,
+        0.786957,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-010",
+      "split": "train",
+      "stiffness": [
+        0.1154,
+        0.046758,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-011",
+      "split": "train",
+      "stiffness": [
+        0.802175,
+        0.607026,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-012",
+      "split": "train",
+      "stiffness": [
+        0.760682,
+        0.053651,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-013",
+      "split": "train",
+      "stiffness": [
+        0.28631,
+        0.01097,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-014",
+      "split": "train",
+      "stiffness": [
+        0.55047,
+        0.309444,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-015",
+      "split": "train",
+      "stiffness": [
+        0.374466,
+        0.012664,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-016",
+      "split": "train",
+      "stiffness": [
+        0.72243,
+        0.035487,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-017",
+      "split": "train",
+      "stiffness": [
+        0.459746,
+        0.011067,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-018",
+      "split": "train",
+      "stiffness": [
+        0.692068,
+        0.302919,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-019",
+      "split": "train",
+      "stiffness": [
+        0.192877,
+        0.186003,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-020",
+      "split": "train",
+      "stiffness": [
+        0.318042,
+        0.779527,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-021",
+      "split": "train",
+      "stiffness": [
+        0.326889,
+        0.147996,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-022",
+      "split": "train",
+      "stiffness": [
+        0.24026,
+        0.126402,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-023",
+      "split": "train",
+      "stiffness": [
+        0.879853,
+        0.194892,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-024",
+      "split": "validation",
+      "stiffness": [
+        0.843486,
+        0.277764,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-025",
+      "split": "validation",
+      "stiffness": [
+        0.247226,
+        0.298897,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-026",
+      "split": "validation",
+      "stiffness": [
+        0.900277,
+        0.593364,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-027",
+      "split": "validation",
+      "stiffness": [
+        0.644661,
+        0.097319,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-028",
+      "split": "validation",
+      "stiffness": [
+        0.311177,
+        0.414274,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-029",
+      "split": "validation",
+      "stiffness": [
+        0.858144,
+        0.060433,
+        0.9
+      ],
+      "repeats_per_probe": 3
+    },
+    {
+      "material_id": "material-030",
+      "split": "test",
+      "stiffness": [
+        0.278342,
+        0.028544,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-031",
+      "split": "test",
+      "stiffness": [
+        0.988741,
+        0.018569,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-032",
+      "split": "test",
+      "stiffness": [
+        0.329874,
+        0.085929,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-033",
+      "split": "test",
+      "stiffness": [
+        0.355033,
+        0.036887,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-034",
+      "split": "test",
+      "stiffness": [
+        0.461216,
+        0.091447,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-035",
+      "split": "test",
+      "stiffness": [
+        0.610965,
+        0.760645,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-036",
+      "split": "test",
+      "stiffness": [
+        0.63959,
+        0.025257,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    },
+    {
+      "material_id": "material-037",
+      "split": "test",
+      "stiffness": [
+        0.469055,
+        0.040331,
+        0.9
+      ],
+      "repeats_per_probe": 1
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "material-000-lift-0",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-000-lift-0",
+      "appearance_seed": 4077371787
+    },
+    {
+      "episode_id": "material-000-pull-0",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-000-pull-0",
+      "appearance_seed": 4029541053
+    },
+    {
+      "episode_id": "material-000-lift-1",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-000-lift-1",
+      "appearance_seed": 2971025469
+    },
+    {
+      "episode_id": "material-000-pull-1",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-000-pull-1",
+      "appearance_seed": 3963506040
+    },
+    {
+      "episode_id": "material-000-lift-2",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-000-lift-2",
+      "appearance_seed": 4214886693
+    },
+    {
+      "episode_id": "material-000-pull-2",
+      "material_id": "material-000",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-000-pull-2",
+      "appearance_seed": 1655225667
+    },
+    {
+      "episode_id": "material-001-lift-0",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-001-lift-0",
+      "appearance_seed": 2868629055
+    },
+    {
+      "episode_id": "material-001-pull-0",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-001-pull-0",
+      "appearance_seed": 4012949308
+    },
+    {
+      "episode_id": "material-001-lift-1",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-001-lift-1",
+      "appearance_seed": 1785081766
+    },
+    {
+      "episode_id": "material-001-pull-1",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-001-pull-1",
+      "appearance_seed": 2182813370
+    },
+    {
+      "episode_id": "material-001-lift-2",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-001-lift-2",
+      "appearance_seed": 618941125
+    },
+    {
+      "episode_id": "material-001-pull-2",
+      "material_id": "material-001",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-001-pull-2",
+      "appearance_seed": 920754023
+    },
+    {
+      "episode_id": "material-002-lift-0",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-002-lift-0",
+      "appearance_seed": 60821228
+    },
+    {
+      "episode_id": "material-002-pull-0",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-002-pull-0",
+      "appearance_seed": 244207976
+    },
+    {
+      "episode_id": "material-002-lift-1",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-002-lift-1",
+      "appearance_seed": 1441414093
+    },
+    {
+      "episode_id": "material-002-pull-1",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-002-pull-1",
+      "appearance_seed": 2790916101
+    },
+    {
+      "episode_id": "material-002-lift-2",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-002-lift-2",
+      "appearance_seed": 1190026130
+    },
+    {
+      "episode_id": "material-002-pull-2",
+      "material_id": "material-002",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-002-pull-2",
+      "appearance_seed": 1198973604
+    },
+    {
+      "episode_id": "material-003-lift-0",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-003-lift-0",
+      "appearance_seed": 3166882645
+    },
+    {
+      "episode_id": "material-003-pull-0",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-003-pull-0",
+      "appearance_seed": 3982710508
+    },
+    {
+      "episode_id": "material-003-lift-1",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-003-lift-1",
+      "appearance_seed": 2422251444
+    },
+    {
+      "episode_id": "material-003-pull-1",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-003-pull-1",
+      "appearance_seed": 1167413884
+    },
+    {
+      "episode_id": "material-003-lift-2",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-003-lift-2",
+      "appearance_seed": 330040236
+    },
+    {
+      "episode_id": "material-003-pull-2",
+      "material_id": "material-003",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-003-pull-2",
+      "appearance_seed": 397910697
+    },
+    {
+      "episode_id": "material-004-lift-0",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-004-lift-0",
+      "appearance_seed": 1640957656
+    },
+    {
+      "episode_id": "material-004-pull-0",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-004-pull-0",
+      "appearance_seed": 1634698380
+    },
+    {
+      "episode_id": "material-004-lift-1",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-004-lift-1",
+      "appearance_seed": 2261834957
+    },
+    {
+      "episode_id": "material-004-pull-1",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-004-pull-1",
+      "appearance_seed": 3839625763
+    },
+    {
+      "episode_id": "material-004-lift-2",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-004-lift-2",
+      "appearance_seed": 439253968
+    },
+    {
+      "episode_id": "material-004-pull-2",
+      "material_id": "material-004",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-004-pull-2",
+      "appearance_seed": 1115583155
+    },
+    {
+      "episode_id": "material-005-lift-0",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-005-lift-0",
+      "appearance_seed": 2625722502
+    },
+    {
+      "episode_id": "material-005-pull-0",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-005-pull-0",
+      "appearance_seed": 137177141
+    },
+    {
+      "episode_id": "material-005-lift-1",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-005-lift-1",
+      "appearance_seed": 2388410373
+    },
+    {
+      "episode_id": "material-005-pull-1",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-005-pull-1",
+      "appearance_seed": 3316678907
+    },
+    {
+      "episode_id": "material-005-lift-2",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-005-lift-2",
+      "appearance_seed": 1162618269
+    },
+    {
+      "episode_id": "material-005-pull-2",
+      "material_id": "material-005",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-005-pull-2",
+      "appearance_seed": 3800046168
+    },
+    {
+      "episode_id": "material-006-lift-0",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-006-lift-0",
+      "appearance_seed": 438739967
+    },
+    {
+      "episode_id": "material-006-pull-0",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-006-pull-0",
+      "appearance_seed": 1303554214
+    },
+    {
+      "episode_id": "material-006-lift-1",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-006-lift-1",
+      "appearance_seed": 4095673278
+    },
+    {
+      "episode_id": "material-006-pull-1",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-006-pull-1",
+      "appearance_seed": 1573876075
+    },
+    {
+      "episode_id": "material-006-lift-2",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-006-lift-2",
+      "appearance_seed": 1497821434
+    },
+    {
+      "episode_id": "material-006-pull-2",
+      "material_id": "material-006",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-006-pull-2",
+      "appearance_seed": 2794613260
+    },
+    {
+      "episode_id": "material-007-lift-0",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-007-lift-0",
+      "appearance_seed": 176095168
+    },
+    {
+      "episode_id": "material-007-pull-0",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-007-pull-0",
+      "appearance_seed": 1924625477
+    },
+    {
+      "episode_id": "material-007-lift-1",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-007-lift-1",
+      "appearance_seed": 497062613
+    },
+    {
+      "episode_id": "material-007-pull-1",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-007-pull-1",
+      "appearance_seed": 2093630399
+    },
+    {
+      "episode_id": "material-007-lift-2",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-007-lift-2",
+      "appearance_seed": 3056006205
+    },
+    {
+      "episode_id": "material-007-pull-2",
+      "material_id": "material-007",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-007-pull-2",
+      "appearance_seed": 2084496195
+    },
+    {
+      "episode_id": "material-008-lift-0",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-008-lift-0",
+      "appearance_seed": 1429603544
+    },
+    {
+      "episode_id": "material-008-pull-0",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-008-pull-0",
+      "appearance_seed": 326481665
+    },
+    {
+      "episode_id": "material-008-lift-1",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-008-lift-1",
+      "appearance_seed": 2729793227
+    },
+    {
+      "episode_id": "material-008-pull-1",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-008-pull-1",
+      "appearance_seed": 2813810044
+    },
+    {
+      "episode_id": "material-008-lift-2",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-008-lift-2",
+      "appearance_seed": 577498378
+    },
+    {
+      "episode_id": "material-008-pull-2",
+      "material_id": "material-008",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-008-pull-2",
+      "appearance_seed": 3793789934
+    },
+    {
+      "episode_id": "material-009-lift-0",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-009-lift-0",
+      "appearance_seed": 2275037395
+    },
+    {
+      "episode_id": "material-009-pull-0",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-009-pull-0",
+      "appearance_seed": 61550285
+    },
+    {
+      "episode_id": "material-009-lift-1",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-009-lift-1",
+      "appearance_seed": 2862503120
+    },
+    {
+      "episode_id": "material-009-pull-1",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-009-pull-1",
+      "appearance_seed": 362487062
+    },
+    {
+      "episode_id": "material-009-lift-2",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-009-lift-2",
+      "appearance_seed": 2020002524
+    },
+    {
+      "episode_id": "material-009-pull-2",
+      "material_id": "material-009",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-009-pull-2",
+      "appearance_seed": 227136584
+    },
+    {
+      "episode_id": "material-010-lift-0",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-010-lift-0",
+      "appearance_seed": 4210172321
+    },
+    {
+      "episode_id": "material-010-pull-0",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-010-pull-0",
+      "appearance_seed": 2477966397
+    },
+    {
+      "episode_id": "material-010-lift-1",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-010-lift-1",
+      "appearance_seed": 3641792547
+    },
+    {
+      "episode_id": "material-010-pull-1",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-010-pull-1",
+      "appearance_seed": 3441700547
+    },
+    {
+      "episode_id": "material-010-lift-2",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-010-lift-2",
+      "appearance_seed": 266287246
+    },
+    {
+      "episode_id": "material-010-pull-2",
+      "material_id": "material-010",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-010-pull-2",
+      "appearance_seed": 3822658745
+    },
+    {
+      "episode_id": "material-011-lift-0",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-011-lift-0",
+      "appearance_seed": 3902152114
+    },
+    {
+      "episode_id": "material-011-pull-0",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-011-pull-0",
+      "appearance_seed": 2616111721
+    },
+    {
+      "episode_id": "material-011-lift-1",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-011-lift-1",
+      "appearance_seed": 2088802171
+    },
+    {
+      "episode_id": "material-011-pull-1",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-011-pull-1",
+      "appearance_seed": 2343962683
+    },
+    {
+      "episode_id": "material-011-lift-2",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-011-lift-2",
+      "appearance_seed": 1937296272
+    },
+    {
+      "episode_id": "material-011-pull-2",
+      "material_id": "material-011",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-011-pull-2",
+      "appearance_seed": 2454000707
+    },
+    {
+      "episode_id": "material-012-lift-0",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-012-lift-0",
+      "appearance_seed": 1765216761
+    },
+    {
+      "episode_id": "material-012-pull-0",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-012-pull-0",
+      "appearance_seed": 3006521395
+    },
+    {
+      "episode_id": "material-012-lift-1",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-012-lift-1",
+      "appearance_seed": 994801544
+    },
+    {
+      "episode_id": "material-012-pull-1",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-012-pull-1",
+      "appearance_seed": 3319132295
+    },
+    {
+      "episode_id": "material-012-lift-2",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-012-lift-2",
+      "appearance_seed": 3331861191
+    },
+    {
+      "episode_id": "material-012-pull-2",
+      "material_id": "material-012",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-012-pull-2",
+      "appearance_seed": 2651848541
+    },
+    {
+      "episode_id": "material-013-lift-0",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-013-lift-0",
+      "appearance_seed": 2397770621
+    },
+    {
+      "episode_id": "material-013-pull-0",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-013-pull-0",
+      "appearance_seed": 3176394736
+    },
+    {
+      "episode_id": "material-013-lift-1",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-013-lift-1",
+      "appearance_seed": 1363715757
+    },
+    {
+      "episode_id": "material-013-pull-1",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-013-pull-1",
+      "appearance_seed": 3859567315
+    },
+    {
+      "episode_id": "material-013-lift-2",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-013-lift-2",
+      "appearance_seed": 2101258017
+    },
+    {
+      "episode_id": "material-013-pull-2",
+      "material_id": "material-013",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-013-pull-2",
+      "appearance_seed": 3510273657
+    },
+    {
+      "episode_id": "material-014-lift-0",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-014-lift-0",
+      "appearance_seed": 2458042122
+    },
+    {
+      "episode_id": "material-014-pull-0",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-014-pull-0",
+      "appearance_seed": 1989987702
+    },
+    {
+      "episode_id": "material-014-lift-1",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-014-lift-1",
+      "appearance_seed": 1266764653
+    },
+    {
+      "episode_id": "material-014-pull-1",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-014-pull-1",
+      "appearance_seed": 907827548
+    },
+    {
+      "episode_id": "material-014-lift-2",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-014-lift-2",
+      "appearance_seed": 413602402
+    },
+    {
+      "episode_id": "material-014-pull-2",
+      "material_id": "material-014",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-014-pull-2",
+      "appearance_seed": 1180483253
+    },
+    {
+      "episode_id": "material-015-lift-0",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-015-lift-0",
+      "appearance_seed": 207771949
+    },
+    {
+      "episode_id": "material-015-pull-0",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-015-pull-0",
+      "appearance_seed": 2814763583
+    },
+    {
+      "episode_id": "material-015-lift-1",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-015-lift-1",
+      "appearance_seed": 3360924524
+    },
+    {
+      "episode_id": "material-015-pull-1",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-015-pull-1",
+      "appearance_seed": 3100475610
+    },
+    {
+      "episode_id": "material-015-lift-2",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-015-lift-2",
+      "appearance_seed": 1092432739
+    },
+    {
+      "episode_id": "material-015-pull-2",
+      "material_id": "material-015",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-015-pull-2",
+      "appearance_seed": 1269094132
+    },
+    {
+      "episode_id": "material-016-lift-0",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-016-lift-0",
+      "appearance_seed": 3539013568
+    },
+    {
+      "episode_id": "material-016-pull-0",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-016-pull-0",
+      "appearance_seed": 4094303055
+    },
+    {
+      "episode_id": "material-016-lift-1",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-016-lift-1",
+      "appearance_seed": 1371491910
+    },
+    {
+      "episode_id": "material-016-pull-1",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-016-pull-1",
+      "appearance_seed": 1525217517
+    },
+    {
+      "episode_id": "material-016-lift-2",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-016-lift-2",
+      "appearance_seed": 636278240
+    },
+    {
+      "episode_id": "material-016-pull-2",
+      "material_id": "material-016",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-016-pull-2",
+      "appearance_seed": 4109643782
+    },
+    {
+      "episode_id": "material-017-lift-0",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-017-lift-0",
+      "appearance_seed": 3962841415
+    },
+    {
+      "episode_id": "material-017-pull-0",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-017-pull-0",
+      "appearance_seed": 2557208112
+    },
+    {
+      "episode_id": "material-017-lift-1",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-017-lift-1",
+      "appearance_seed": 4122507966
+    },
+    {
+      "episode_id": "material-017-pull-1",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-017-pull-1",
+      "appearance_seed": 2643407769
+    },
+    {
+      "episode_id": "material-017-lift-2",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-017-lift-2",
+      "appearance_seed": 2157167294
+    },
+    {
+      "episode_id": "material-017-pull-2",
+      "material_id": "material-017",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-017-pull-2",
+      "appearance_seed": 1465906784
+    },
+    {
+      "episode_id": "material-018-lift-0",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-018-lift-0",
+      "appearance_seed": 755020316
+    },
+    {
+      "episode_id": "material-018-pull-0",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-018-pull-0",
+      "appearance_seed": 2494344354
+    },
+    {
+      "episode_id": "material-018-lift-1",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-018-lift-1",
+      "appearance_seed": 3974804338
+    },
+    {
+      "episode_id": "material-018-pull-1",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-018-pull-1",
+      "appearance_seed": 1764330445
+    },
+    {
+      "episode_id": "material-018-lift-2",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-018-lift-2",
+      "appearance_seed": 803231639
+    },
+    {
+      "episode_id": "material-018-pull-2",
+      "material_id": "material-018",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-018-pull-2",
+      "appearance_seed": 125175033
+    },
+    {
+      "episode_id": "material-019-lift-0",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-019-lift-0",
+      "appearance_seed": 1737299259
+    },
+    {
+      "episode_id": "material-019-pull-0",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-019-pull-0",
+      "appearance_seed": 3689481573
+    },
+    {
+      "episode_id": "material-019-lift-1",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-019-lift-1",
+      "appearance_seed": 471033873
+    },
+    {
+      "episode_id": "material-019-pull-1",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-019-pull-1",
+      "appearance_seed": 1827552202
+    },
+    {
+      "episode_id": "material-019-lift-2",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-019-lift-2",
+      "appearance_seed": 683930635
+    },
+    {
+      "episode_id": "material-019-pull-2",
+      "material_id": "material-019",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-019-pull-2",
+      "appearance_seed": 2110837621
+    },
+    {
+      "episode_id": "material-020-lift-0",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-020-lift-0",
+      "appearance_seed": 2321946993
+    },
+    {
+      "episode_id": "material-020-pull-0",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-020-pull-0",
+      "appearance_seed": 3389313752
+    },
+    {
+      "episode_id": "material-020-lift-1",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-020-lift-1",
+      "appearance_seed": 743114892
+    },
+    {
+      "episode_id": "material-020-pull-1",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-020-pull-1",
+      "appearance_seed": 359679451
+    },
+    {
+      "episode_id": "material-020-lift-2",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-020-lift-2",
+      "appearance_seed": 3389982530
+    },
+    {
+      "episode_id": "material-020-pull-2",
+      "material_id": "material-020",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-020-pull-2",
+      "appearance_seed": 1670188086
+    },
+    {
+      "episode_id": "material-021-lift-0",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-021-lift-0",
+      "appearance_seed": 2408509225
+    },
+    {
+      "episode_id": "material-021-pull-0",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-021-pull-0",
+      "appearance_seed": 3950477017
+    },
+    {
+      "episode_id": "material-021-lift-1",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-021-lift-1",
+      "appearance_seed": 2240926132
+    },
+    {
+      "episode_id": "material-021-pull-1",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-021-pull-1",
+      "appearance_seed": 2555107313
+    },
+    {
+      "episode_id": "material-021-lift-2",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-021-lift-2",
+      "appearance_seed": 2259437987
+    },
+    {
+      "episode_id": "material-021-pull-2",
+      "material_id": "material-021",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-021-pull-2",
+      "appearance_seed": 1916259067
+    },
+    {
+      "episode_id": "material-022-lift-0",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-022-lift-0",
+      "appearance_seed": 2380720194
+    },
+    {
+      "episode_id": "material-022-pull-0",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-022-pull-0",
+      "appearance_seed": 3033462755
+    },
+    {
+      "episode_id": "material-022-lift-1",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-022-lift-1",
+      "appearance_seed": 3420605877
+    },
+    {
+      "episode_id": "material-022-pull-1",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-022-pull-1",
+      "appearance_seed": 345400712
+    },
+    {
+      "episode_id": "material-022-lift-2",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-022-lift-2",
+      "appearance_seed": 677204609
+    },
+    {
+      "episode_id": "material-022-pull-2",
+      "material_id": "material-022",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-022-pull-2",
+      "appearance_seed": 1098024390
+    },
+    {
+      "episode_id": "material-023-lift-0",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-023-lift-0",
+      "appearance_seed": 2135527662
+    },
+    {
+      "episode_id": "material-023-pull-0",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-023-pull-0",
+      "appearance_seed": 1302229498
+    },
+    {
+      "episode_id": "material-023-lift-1",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-023-lift-1",
+      "appearance_seed": 1095693335
+    },
+    {
+      "episode_id": "material-023-pull-1",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-023-pull-1",
+      "appearance_seed": 3369025400
+    },
+    {
+      "episode_id": "material-023-lift-2",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-023-lift-2",
+      "appearance_seed": 2631623391
+    },
+    {
+      "episode_id": "material-023-pull-2",
+      "material_id": "material-023",
+      "split": "train",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-023-pull-2",
+      "appearance_seed": 2734281986
+    },
+    {
+      "episode_id": "material-024-lift-0",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-024-lift-0",
+      "appearance_seed": 1377691820
+    },
+    {
+      "episode_id": "material-024-pull-0",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-024-pull-0",
+      "appearance_seed": 3402842407
+    },
+    {
+      "episode_id": "material-024-lift-1",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-024-lift-1",
+      "appearance_seed": 603827764
+    },
+    {
+      "episode_id": "material-024-pull-1",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-024-pull-1",
+      "appearance_seed": 2976579362
+    },
+    {
+      "episode_id": "material-024-lift-2",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-024-lift-2",
+      "appearance_seed": 68364588
+    },
+    {
+      "episode_id": "material-024-pull-2",
+      "material_id": "material-024",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-024-pull-2",
+      "appearance_seed": 2512088674
+    },
+    {
+      "episode_id": "material-025-lift-0",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-025-lift-0",
+      "appearance_seed": 1496570987
+    },
+    {
+      "episode_id": "material-025-pull-0",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-025-pull-0",
+      "appearance_seed": 4188494092
+    },
+    {
+      "episode_id": "material-025-lift-1",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-025-lift-1",
+      "appearance_seed": 580407714
+    },
+    {
+      "episode_id": "material-025-pull-1",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-025-pull-1",
+      "appearance_seed": 4043563303
+    },
+    {
+      "episode_id": "material-025-lift-2",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-025-lift-2",
+      "appearance_seed": 3213432838
+    },
+    {
+      "episode_id": "material-025-pull-2",
+      "material_id": "material-025",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-025-pull-2",
+      "appearance_seed": 3828988086
+    },
+    {
+      "episode_id": "material-026-lift-0",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-026-lift-0",
+      "appearance_seed": 3296729167
+    },
+    {
+      "episode_id": "material-026-pull-0",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-026-pull-0",
+      "appearance_seed": 3790416998
+    },
+    {
+      "episode_id": "material-026-lift-1",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-026-lift-1",
+      "appearance_seed": 2074996469
+    },
+    {
+      "episode_id": "material-026-pull-1",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-026-pull-1",
+      "appearance_seed": 2489823588
+    },
+    {
+      "episode_id": "material-026-lift-2",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-026-lift-2",
+      "appearance_seed": 3327279674
+    },
+    {
+      "episode_id": "material-026-pull-2",
+      "material_id": "material-026",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-026-pull-2",
+      "appearance_seed": 135686906
+    },
+    {
+      "episode_id": "material-027-lift-0",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-027-lift-0",
+      "appearance_seed": 2991771104
+    },
+    {
+      "episode_id": "material-027-pull-0",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-027-pull-0",
+      "appearance_seed": 290141995
+    },
+    {
+      "episode_id": "material-027-lift-1",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-027-lift-1",
+      "appearance_seed": 261477808
+    },
+    {
+      "episode_id": "material-027-pull-1",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-027-pull-1",
+      "appearance_seed": 1653937519
+    },
+    {
+      "episode_id": "material-027-lift-2",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-027-lift-2",
+      "appearance_seed": 2868073419
+    },
+    {
+      "episode_id": "material-027-pull-2",
+      "material_id": "material-027",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-027-pull-2",
+      "appearance_seed": 1410038155
+    },
+    {
+      "episode_id": "material-028-lift-0",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-028-lift-0",
+      "appearance_seed": 2210206512
+    },
+    {
+      "episode_id": "material-028-pull-0",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-028-pull-0",
+      "appearance_seed": 3346323609
+    },
+    {
+      "episode_id": "material-028-lift-1",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-028-lift-1",
+      "appearance_seed": 2718050008
+    },
+    {
+      "episode_id": "material-028-pull-1",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-028-pull-1",
+      "appearance_seed": 3591872533
+    },
+    {
+      "episode_id": "material-028-lift-2",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-028-lift-2",
+      "appearance_seed": 2909702249
+    },
+    {
+      "episode_id": "material-028-pull-2",
+      "material_id": "material-028",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-028-pull-2",
+      "appearance_seed": 1932916984
+    },
+    {
+      "episode_id": "material-029-lift-0",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-029-lift-0",
+      "appearance_seed": 3025099299
+    },
+    {
+      "episode_id": "material-029-pull-0",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-029-pull-0",
+      "appearance_seed": 842030392
+    },
+    {
+      "episode_id": "material-029-lift-1",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 1,
+      "directory": "episodes/material-029-lift-1",
+      "appearance_seed": 3005068046
+    },
+    {
+      "episode_id": "material-029-pull-1",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 1,
+      "directory": "episodes/material-029-pull-1",
+      "appearance_seed": 3646613922
+    },
+    {
+      "episode_id": "material-029-lift-2",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "lift",
+      "repeat": 2,
+      "directory": "episodes/material-029-lift-2",
+      "appearance_seed": 3911664307
+    },
+    {
+      "episode_id": "material-029-pull-2",
+      "material_id": "material-029",
+      "split": "validation",
+      "probe": "pull",
+      "repeat": 2,
+      "directory": "episodes/material-029-pull-2",
+      "appearance_seed": 2675444126
+    },
+    {
+      "episode_id": "material-030-lift-0",
+      "material_id": "material-030",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-030-lift-0",
+      "appearance_seed": 3491908689
+    },
+    {
+      "episode_id": "material-030-pull-0",
+      "material_id": "material-030",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-030-pull-0",
+      "appearance_seed": 1988211935
+    },
+    {
+      "episode_id": "material-031-lift-0",
+      "material_id": "material-031",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-031-lift-0",
+      "appearance_seed": 2237029627
+    },
+    {
+      "episode_id": "material-031-pull-0",
+      "material_id": "material-031",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-031-pull-0",
+      "appearance_seed": 3365883022
+    },
+    {
+      "episode_id": "material-032-lift-0",
+      "material_id": "material-032",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-032-lift-0",
+      "appearance_seed": 3598881923
+    },
+    {
+      "episode_id": "material-032-pull-0",
+      "material_id": "material-032",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-032-pull-0",
+      "appearance_seed": 845840006
+    },
+    {
+      "episode_id": "material-033-lift-0",
+      "material_id": "material-033",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-033-lift-0",
+      "appearance_seed": 3210454858
+    },
+    {
+      "episode_id": "material-033-pull-0",
+      "material_id": "material-033",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-033-pull-0",
+      "appearance_seed": 1256862034
+    },
+    {
+      "episode_id": "material-034-lift-0",
+      "material_id": "material-034",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-034-lift-0",
+      "appearance_seed": 1239391906
+    },
+    {
+      "episode_id": "material-034-pull-0",
+      "material_id": "material-034",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-034-pull-0",
+      "appearance_seed": 311412881
+    },
+    {
+      "episode_id": "material-035-lift-0",
+      "material_id": "material-035",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-035-lift-0",
+      "appearance_seed": 3868408003
+    },
+    {
+      "episode_id": "material-035-pull-0",
+      "material_id": "material-035",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-035-pull-0",
+      "appearance_seed": 1074718738
+    },
+    {
+      "episode_id": "material-036-lift-0",
+      "material_id": "material-036",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-036-lift-0",
+      "appearance_seed": 4281418781
+    },
+    {
+      "episode_id": "material-036-pull-0",
+      "material_id": "material-036",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-036-pull-0",
+      "appearance_seed": 906779793
+    },
+    {
+      "episode_id": "material-037-lift-0",
+      "material_id": "material-037",
+      "split": "test",
+      "probe": "lift",
+      "repeat": 0,
+      "directory": "episodes/material-037-lift-0",
+      "appearance_seed": 1334567641
+    },
+    {
+      "episode_id": "material-037-pull-0",
+      "material_id": "material-037",
+      "split": "test",
+      "probe": "pull",
+      "repeat": 0,
+      "directory": "episodes/material-037-pull-0",
+      "appearance_seed": 2342749413
+    }
+  ]
+}
