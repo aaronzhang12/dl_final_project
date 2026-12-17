@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "mode": "pilot",
+  "actions": {"drop": 0.0, "v02": 0.2, "v04": 0.4, "v06": 0.6, "v08": 0.8},
+  "initial_x_offsets": [-0.01, 0.0, 0.01],
+  "source_probe_pairs": 1,
+  "materials": {
+    "firm": {"stiffness": [0.8, 1.0, 0.9], "split": "pilot"},
+    "bend_soft": {"stiffness": [0.8, 0.03, 0.9], "split": "pilot"}
+  }
+}
